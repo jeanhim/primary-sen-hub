@@ -49,6 +49,7 @@ export function renderToolboxView(container, ctx) {
           <p class="form-hint" style="margin:0.15rem 0 0;">「教師專業專區」已置頂全新三大實戰工具，1 分鐘即開即用。</p>
         </div>
         <div class="flex-wrap-gap">
+          <a href="#teacher/vark" class="btn btn-outline btn-sm">${getIconSvg('eye')}VARK 多感官支援</a>
           <a href="#teacher/subject" class="btn btn-outline btn-sm">${getIconSvg('layers')}學科分層調適</a>
           <a href="#teacher/activities" class="btn btn-outline btn-sm">${getIconSvg('trophy')}全校活動共融</a>
           <a href="#teacher/dictation" class="btn btn-outline btn-sm">${getIconSvg('edit')}默書生成器</a>

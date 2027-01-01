@@ -54,7 +54,8 @@ const DATA_FILES = [
   { key: 'resourcesData', path: './data/resources_links.json' },
   { key: 'teacherToolkits', path: './data/teacher_toolkits.json' },
   { key: 'communicationScripts', path: './data/communication_scripts.json' },
-  { key: 'inclusiveActivities', path: './data/inclusive_activities.json' }
+  { key: 'inclusiveActivities', path: './data/inclusive_activities.json' },
+  { key: 'varkData', path: './data/vark_strategies.json' }
 ];
 
 async function fetchJson(path) {
@@ -151,6 +152,16 @@ export async function loadAllData() {
     venueById.set(vn.id, vn);
   }
 
+  const varkChannelById = new Map();
+  for (const ch of store.varkData?.channels || []) {
+    varkChannelById.set(ch.id, ch);
+  }
+
+  const varkSenCrosswalkById = new Map();
+  for (const cw of store.varkData?.senCrosswalk || []) {
+    varkSenCrosswalkById.set(cw.senId, cw);
+  }
+
   return {
     ...store,
     categoryById,
@@ -164,6 +175,8 @@ export async function loadAllData() {
     teacherScriptById,
     parentScriptById,
     venueById,
+    varkChannelById,
+    varkSenCrosswalkById,
     getSeaLabel(seaCategoryId) {
       if (SEA_CATEGORY_LABELS[seaCategoryId]) return SEA_CATEGORY_LABELS[seaCategoryId];
       if (seaTypeById.has(seaCategoryId)) return seaTypeById.get(seaCategoryId).nameZh;

@@ -1,0 +1,598 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2027-01",
+  "complianceNotice": "本 VARK 多感官課堂支援資料庫僅作教師備課及課堂教學渠道參考，嚴守零學生個人資料（Zero PII）原則，所有觀察快測與備課單輸入僅於本機瀏覽器記憶體即時運算，絕不上傳或寫入 localStorage。",
+  "udlPedagogyNote": {
+    "title": "UDL 專業提示：VARK 是「多模態教學渠道參考」，而非學生的固定標籤",
+    "body": "香港小學融合教育實務及普及學習設計（UDL）均建議避免把學生定型為「只屬單一類型」。多數孩子在不同科目與任務中會同時善用多種感官。本工具協助教師於同一堂課中彈性結合視覺（V）、聽覺（A）、讀寫（R）與動覺（K）渠道，既善用學生優勢，亦避開因感官或學習障礙造成的單一渠道樽頸。"
+  },
+  "channels": [
+    {
+      "id": "V",
+      "code": "V",
+      "nameZh": "視覺型（Visual）",
+      "shortZh": "視覺 V",
+      "icon": "eye",
+      "themeColor": "#0277BD",
+      "tintBg": "#F0F9FF",
+      "borderColor": "#7DD3FC",
+      "coreSummary": "較易透過圖表、流程圖、色彩分層、空間布局及視覺示範掌握概念與步驟。",
+      "classroomSignals": [
+        "看到板書流程圖、圖解或示範影片後，比純口頭講解更快明白要求。",
+        "習慣用顏色筆圈重點、畫箭咀或小插圖幫助自己記住課文與公式。",
+        "當文字版面過於密集或缺少段落分隔時，容易漏行或抗拒閱讀。"
+      ],
+      "profileQuickSupports": [
+        "先給我看流程圖或示範例子",
+        "用不同顏色標示重點步驟",
+        "給我視覺提示卡或時間表"
+      ]
+    },
+    {
+      "id": "A",
+      "code": "A",
+      "nameZh": "聽覺型（Aural）",
+      "shortZh": "聽覺 A",
+      "icon": "ear",
+      "themeColor": "#4F46E5",
+      "tintBg": "#EEF2FF",
+      "borderColor": "#C7D2FE",
+      "coreSummary": "較易透過口頭講解、節奏韻律、雙人討論、自言自語覆述及有聲教材吸收與整理知識。",
+      "classroomSignals": [
+        "口頭對答與分組討論表現積極，但轉成紙筆作答時容易遺漏想法。",
+        "溫習時喜歡讀出聲、編口訣或聽老師／錄音重講重點來加強記憶。",
+        "課室背景雜音、旁人交談或突發響聲較容易打斷其思考與專注。"
+      ],
+      "profileQuickSupports": [
+        "先口頭講解重點再讓我讀文字",
+        "容許我先講出來整理思路",
+        "配對同學互問互答或用錄音溫習"
+      ]
+    },
+    {
+      "id": "R",
+      "code": "R",
+      "nameZh": "讀寫型（Read/Write）",
+      "shortZh": "讀寫 R",
+      "icon": "book-open",
+      "themeColor": "#0F766E",
+      "tintBg": "#F0FDFA",
+      "borderColor": "#99F6E4",
+      "coreSummary": "較易透過條列重點、清晰文字定義、閱讀筆記、關鍵詞彙表及書面整理來思考與記憶。",
+      "classroomSignals": [
+        "收到簡明編號步驟或重點清單（Checklist）後，能較安心獨立完成任務。",
+        "喜歡抄錄關鍵詞、寫簡短筆記、查詞典或自行整理表格作比較。",
+        "純口頭交代多重指令且沒有書面提示時，容易忘記先後次序或細節。"
+      ],
+      "profileQuickSupports": [
+        "把指示寫成簡單編號清單",
+        "先提供關鍵字詞表或句型框",
+        "容許我寫重點筆記幫助思考"
+      ]
+    },
+    {
+      "id": "K",
+      "code": "K",
+      "nameZh": "動覺型（Kinesthetic）",
+      "shortZh": "動覺 K",
+      "icon": "zap",
+      "themeColor": "#B45309",
+      "tintBg": "#FFFBEB",
+      "borderColor": "#FCD34D",
+      "coreSummary": "較易透過實物操作、身體律動、生活情境體驗、角色扮演及動手驗證來建立深刻理解。",
+      "classroomSignals": [
+        "長時間靜坐聽講容易坐立不安，但接觸教具、實驗或派簿活動時立刻專注。",
+        "透過砌積木、數豆、演短劇或觸摸實物，能更快掌握抽象概念。",
+        "喜歡用生活例子或「試做一次」來驗證規則是否成立。"
+      ],
+      "profileQuickSupports": [
+        "用實物教具或親手操作學新概念",
+        "每隔一段時間容許小動作或短暫轉動",
+        "透過遊戲、示範或生活例子理解"
+      ]
+    }
+  ],
+  "stages": [
+    { "id": "input", "labelZh": "教師講解與輸入" },
+    { "id": "practice", "labelZh": "課堂互動與操練" },
+    { "id": "output", "labelZh": "作業與多元表達" }
+  ],
+  "observationChecklist": [
+    {
+      "id": "obs-v1",
+      "channel": "V",
+      "text": "看圖表、流程圖或板書示範後，能明顯更快跟上課堂指令",
+      "hint": "留意相比純口頭指示的反應差異"
+    },
+    {
+      "id": "obs-v2",
+      "channel": "V",
+      "text": "喜歡用顏色筆分類、畫箭咀或小圖案協助自己記憶內容",
+      "hint": "觀察筆記簿、草稿紙與工作紙上的標記習慣"
+    },
+    {
+      "id": "obs-v3",
+      "channel": "V",
+      "text": "對畫面布局敏感，面對密密麻麻文字容易跳行，但圖文並茂表現良好",
+      "hint": "比較長篇純文字閱讀與分段圖解題的完成度"
+    },
+    {
+      "id": "obs-a1",
+      "channel": "A",
+      "text": "口頭回答與講故事常展現深度理解，明顯優於純紙筆作答",
+      "hint": "留意舉手發言、追問及小組分享的內容質素"
+    },
+    {
+      "id": "obs-a2",
+      "channel": "A",
+      "text": "習慣輕聲讀出聲、自言自語覆述步驟，或用節奏口訣記重點",
+      "hint": "常見於默書溫習、計數及解難思考期間"
+    },
+    {
+      "id": "obs-a3",
+      "channel": "A",
+      "text": "對背景雜音或語氣變化敏感，安靜清晰口述時吸收特別好",
+      "hint": "觀察轉堂前後、操場旁課室或開小組討論時的狀態"
+    },
+    {
+      "id": "obs-r1",
+      "channel": "R",
+      "text": "有編號清單（Checklist）或步驟文字提示時，能有條理地完成任務",
+      "hint": "留意是否會邊做邊自行剔除已完成項目"
+    },
+    {
+      "id": "obs-r2",
+      "channel": "R",
+      "text": "喜歡透過書面字卡、表格比較或簡短筆記來確認重點與拼寫",
+      "hint": "常見於自行摘錄生字、問老師「呢個字點寫」"
+    },
+    {
+      "id": "obs-r3",
+      "channel": "R",
+      "text": "純聽口頭多重指令易遺漏細節，但把指示寫在黑板便能準確跟進",
+      "hint": "留意交待家課、帶物資或分組活動時的表現"
+    },
+    {
+      "id": "obs-k1",
+      "channel": "K",
+      "text": "靜坐聽講容易坐立不安，但參與操作教具、實驗或扮演活動時高度投入",
+      "hint": "觀察動手做任務與純抄寫任務的專注時間差異"
+    },
+    {
+      "id": "obs-k2",
+      "channel": "K",
+      "text": "理解抽象概念時喜歡摸實物、數手指、在桌上比劃或用身體示範",
+      "hint": "常見於數學應用題、方向位置與科學概念學習"
+    },
+    {
+      "id": "obs-k3",
+      "channel": "K",
+      "text": "需要「試做一次」或連結真實生活經驗才真正記得穩固",
+      "hint": "單看說明未必立即掌握，親身示範或操作一次便豁然開朗"
+    }
+  ],
+  "senCrosswalk": [
+    {
+      "senId": "spld",
+      "recommendedChannels": ["V", "A", "K"],
+      "cautionChannels": ["R"],
+      "strengthGuidance": "善用色彩形音義連結（V）、口頭講解與錄音預習（A）及部首拼拆／空氣寫字等觸覺操作（K），保留學生思考與表達空間。",
+      "pitfallAlerts": [
+        "切勿長期依賴純 R（大量默抄或無支援長文閱讀）作唯一輸入或評量渠道，以免解碼困難掩蓋真實理解力。",
+        "如使用文字輔助，應配合加大字距、分段及朗讀支援，避免密密麻麻排版增加視覺負荷。"
+      ]
+    },
+    {
+      "senId": "adhd",
+      "recommendedChannels": ["K", "V"],
+      "cautionChannels": ["A", "R"],
+      "strengthGuidance": "以分段操作任務（K）、計時器與高對比步驟圖示（V）維持工作記憶與動機，把靜坐聽講切分為 5–10 分鐘短周期。",
+      "pitfallAlerts": [
+        "避免連續超過 10 分鐘的純口頭講述（A）或長篇抄寫（R），否則極易誘發分心、離座或任務啟動失敗。",
+        "動覺活動須配清晰界線與「靜止暗號」，以免過度興奮難以及時收心。"
+      ]
+    },
+    {
+      "senId": "asd",
+      "recommendedChannels": ["V", "R"],
+      "cautionChannels": ["A", "K"],
+      "strengthGuidance": "以可預測的視覺日程表（V）、清晰簡潔的結構化步驟卡（R）提供安全感，減少推敲隱含語氣與社交線索的壓力。",
+      "pitfallAlerts": [
+        "留意聽覺（A）及觸覺（K）感官過敏：突發尖銳鐘聲、過響擴音器、黏膩材質或意外肢體接觸皆可能觸發焦慮或失控。",
+        "使用口頭指令（A）時須直白具體，避免過度依賴比喻、反話或未解釋的成語。"
+      ]
+    },
+    {
+      "senId": "sli",
+      "recommendedChannels": ["V", "K"],
+      "cautionChannels": ["A", "R"],
+      "strengthGuidance": "運用實物示範（K）、圖示與手勢提示（V）補強口語理解，並提供句型框架與圖卡選項協助學生表達完整意思。",
+      "pitfallAlerts": [
+        "慎用過長、語速快或包含多重從句的純口頭指令（A）；每句應精簡並配合 5 秒等待時間。",
+        "切勿在無詞彙鷹架下要求即時獨立長文寫作（R）或公開朗讀，以免加重言語焦慮。"
+      ]
+    },
+    {
+      "senId": "idd",
+      "recommendedChannels": ["K", "V"],
+      "cautionChannels": ["R"],
+      "strengthGuidance": "強調具體實物操作（K）與清晰生活化圖片（V），把概念拆解成單一步驟並透過反覆真實情境練習鞏固遷移。",
+      "pitfallAlerts": [
+        "避免以抽象純文字講解（R）或長段筆記作主要學習渠道；所有關鍵詞彙宜配實物或相片並降低資訊密度。",
+        "同一課堂宜限制新概念數量，配合即時具體讚賞及一步一核對。"
+      ]
+    },
+    {
+      "senId": "hi",
+      "recommendedChannels": ["V", "K", "R"],
+      "cautionChannels": ["A"],
+      "strengthGuidance": "善用字幕、重點板書與嘴型可見站位（V）、書面關鍵詞彙卡（R）及手勢／實物示範（K），確保資訊接收完整清晰。",
+      "pitfallAlerts": [
+        "嚴禁背向學生邊寫黑板邊講課，亦切勿在沒有字幕或文字稿的情況下播放純音頻／無字幕影片（A）。",
+        "小組討論時應提醒輪流發言，協助聽障學生掌握說話者位置並留意助聽器材／FM 系統運作。"
+      ]
+    },
+    {
+      "senId": "vi",
+      "recommendedChannels": ["A", "K"],
+      "cautionChannels": ["V"],
+      "strengthGuidance": "以清晰具體的口述描述（A）配合立體模型、觸覺標籤或放大高對比器材（K）建立空間與概念表徵；低視能生可按需要配大字高對比電子教材。",
+      "pitfallAlerts": [
+        "切勿以純視覺指示（V，如「看這邊」、「這個紅色的」）取代口頭具體描述；講解圖表或板書時必須同步口述重點。",
+        "涉及點字為學習媒介的學生，使用電腦作中文輸入或閱讀輔助時須留意相關合規配套（例如點字生開啟「顯示相關字詞」法定例外）。"
+      ]
+    },
+    {
+      "senId": "pd",
+      "recommendedChannels": ["V", "A", "R"],
+      "cautionChannels": ["K"],
+      "strengthGuidance": "善用視覺圖解（V）、語音討論／語音輸入（A）與電子鍵盤／選擇題等減負荷書面工具（R），讓學生把精力專注於思考與理解。",
+      "pitfallAlerts": [
+        "避免強制要求高精細或高速手部動作的動覺任務（K，如急速抄寫、細小剪貼或無調適體育動作），應提供輔助器材或安排同伴分工。",
+        "確保課桌高度、活動動線及撤離通道無障礙，並按需要容許中段休息預防疲勞。"
+      ]
+    },
+    {
+      "senId": "mi",
+      "recommendedChannels": ["V", "K", "A"],
+      "cautionChannels": ["R"],
+      "strengthGuidance": "以低壓力的柔和視覺提示（V）、短暫放鬆活動或生活實作（K）與一對一溫和口頭確認（A）維持安全感與課堂參與。",
+      "pitfallAlerts": [
+        "避免高壓公開點名朗讀或突如其來的大量書寫／測驗負荷（R）；應提供「先準備再回答」或選擇性暫停機制。",
+        "注意聲音與人流刺激，於情緒波動期優先減少額外任務要求並連結冷靜計劃卡。"
+      ]
+    },
+    {
+      "senId": "2e",
+      "recommendedChannels": ["V", "A", "K", "R"],
+      "cautionChannels": [],
+      "strengthGuidance": "2E 學生常見「高階思維渠道極強，但某一輸入／輸出渠道卡住」的反差。宜以優勢渠道（如口頭辯論 A、概念圖 V 或變因探究 K）帶動深度挑戰，同時按並存 SEN 類別精簡弱項負荷。",
+      "pitfallAlerts": [
+        "切勿因弱項渠道表現不穩（例如讀寫速度慢）而壓抑其高階資優延伸機會；亦不可因口頭聰明而忽略其並存 SEN 所需的調適。",
+        "提醒：雙重特殊資優並非獨立官方 SEN 分類，正式評估調適須按學生的並存 SEN 類別辦理。"
+      ]
+    }
+  ],
+  "strategies": [
+    {
+      "id": "vark-v01",
+      "channel": "V",
+      "stage": "input",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "adhd", "hi", "sli", "idd"],
+      "title": "右上角固定「三步視覺課堂流程條」",
+      "action": "每堂課開首在黑板固定位置貼出「1. 聆聽講解 → 2. 分組操作 → 3. 完成任務」圖卡，完成一項即打剔或移走磁鐵，讓學生一眼掌握節奏與轉堂預告。",
+      "zeroCostTip": "直接用白板畫三個方格配合磁鐵圓點，免影印即開即用。"
+    },
+    {
+      "id": "vark-v02",
+      "channel": "V",
+      "stage": "input",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "hi", "sli", "2e"],
+      "title": "三色板書編碼法（固定功能配色）",
+      "action": "全學期統一板書顏色功能，例如藍色寫主題、綠色寫步驟方法、紅色只標示關鍵重點或易錯處，避免整板顏色雜亂。",
+      "zeroCostTip": "只限用 2–3 支常用顏色筆，保持全班同一套色彩規約即可。"
+    },
+    {
+      "id": "vark-v03",
+      "channel": "V",
+      "stage": "input",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "sli", "idd", "hi", "2e"],
+      "title": "圖文「先全貌後細節」概念預告圖",
+      "action": "講授新單元前 2 分鐘，先展示一張主幹清晰的單元架構圖（如樹狀圖或時序軸），說明今日重點在整體脈絡中的位置。",
+      "zeroCostTip": "老師直接在白板畫簡筆圓圈與箭咀連結 3 個關鍵詞，無須精美簡報。"
+    },
+    {
+      "id": "vark-v04",
+      "channel": "V",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "mi"],
+      "title": "空白卡紙「閱讀追蹤尺」遮罩操練",
+      "action": "進行課文共讀或長篇應用題分析時，請學生用尺或摺紙遮住未讀到的行數，一次只專注分析一行或一個條件，減少視覺跳行。",
+      "zeroCostTip": "把廢棄彩色 A4 紙剪成長條，每生一張即可重複使用一學年。"
+    },
+    {
+      "id": "vark-v05",
+      "channel": "V",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "sli", "idd", "hi", "2e"],
+      "title": "螢光筆／括號視覺解碼圈詞練習",
+      "action": "讀題前先引導學生「一圈關鍵數值／主角、二畫問號目標、三標轉折詞（但、共、還剩）」，將長句子轉化成清晰視覺訊號。",
+      "zeroCostTip": "沒有螢光筆時，改用鉛筆「圈、波浪線、底線」三種記號一樣有效。"
+    },
+    {
+      "id": "vark-v06",
+      "channel": "V",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "adhd", "mi", "hi"],
+      "title": "「紅綠黃」桌面狀態靜音提示卡",
+      "action": "學生枱角放置紅／黃／綠三色紙卡（綠：明白繼續；黃：有疑問待幫；紅：需要暫停）。老師巡堂時毋須學生當眾舉手即可即時覺察。",
+      "zeroCostTip": "用三塊便利貼或摺疊紙三角自製，零成本保護學生自尊。"
+    },
+    {
+      "id": "vark-v07",
+      "channel": "V",
+      "stage": "output",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "sli", "idd", "hi", "2e"],
+      "title": "以標註連環圖／心智圖代替純長文總結",
+      "action": "容許學生在課堂總結或人文／科學紀錄中，用 3–4 格簡單圖畫配關鍵詞標註因果與步驟，評估重點聚焦理解準確度而非文筆長度。",
+      "zeroCostTip": "直接將白紙對摺兩次分成 4 格，即成漫畫或實驗步驟框架。"
+    },
+    {
+      "id": "vark-v08",
+      "channel": "V",
+      "stage": "output",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "2e", "hi"],
+      "title": "單頁「視覺海報／資訊比較表」專題匯報",
+      "action": "高小單元總結可提供「一頁資訊圖（Infographic）」或雙欄對比表選項，讓學生以圖標、箭咀及精煉標題展示高階分析能力。",
+      "zeroCostTip": "黑板提供固定三區塊模板，學生用鉛筆與兩支顏色筆即可完成。"
+    },
+    {
+      "id": "vark-a01",
+      "channel": "A",
+      "stage": "input",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["vi", "spld", "mi", "2e"],
+      "title": "「30 秒預告＋核心句重覆兩次」開場口述",
+      "action": "開始講解新重點時先壓低語速、提高停頓感，用一句簡明粵語核心句開場並重複兩次（如：「今日只記一條公式⋯⋯」），幫聽覺生鎖定重點。",
+      "zeroCostTip": "純口語節奏調整，注意面向學生保持清晰嘴型以同時照顧聽障生。"
+    },
+    {
+      "id": "vark-a02",
+      "channel": "A",
+      "stage": "input",
+      "grades": ["P1-P3"],
+      "senCategoryIds": ["spld", "sli", "idd", "vi", "adhd"],
+      "title": "粵語節奏口訣／押韻拍手記概念",
+      "action": "將易混淆規則（如進位次序、標點停頓、英文 Phonics 拼讀）改編成 4 句短口訣，搭配輕拍桌面或拍手帶讀 2 次加強記憶痕跡。",
+      "zeroCostTip": "鼓勵學生一起改編搞笑口訣，參與度與記憶保留率即時倍增。"
+    },
+    {
+      "id": "vark-a03",
+      "channel": "A",
+      "stage": "input",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["spld", "vi", "pd", "2e"],
+      "title": "教師「思考出聲法（Think-Aloud）」示範解題",
+      "action": "解數學應用題或閱讀推論題時，老師把內心判斷過程直接講出來（如：「我見到『剩下』，所以我懷疑要減⋯⋯」），讓學生聽見思考路線。",
+      "zeroCostTip": "在黑板旁寫下「我問自己→我搵線索→我檢查」提示自己每次帶出聲。"
+    },
+    {
+      "id": "vark-a04",
+      "channel": "A",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "sli", "2e", "vi"],
+      "title": "Think-Pair-Share「先說 30 秒再動筆」",
+      "action": "寫作或答題前先給 30 秒默想，再與鄰座同學口頭互講想法 1 分鐘；聽覺型與口頭強弱筆試反差大的 2E 學生能先借對話理清結構。",
+      "zeroCostTip": "在黑板寫下 1 個句首提示（如「我認為⋯⋯因為⋯⋯」）減輕表達壓力。"
+    },
+    {
+      "id": "vark-a05",
+      "channel": "A",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "idd", "vi", "adhd"],
+      "title": "「輕聲小回聲」覆述指令檢查法",
+      "action": "派發任務前先抽 1–2 位學生用自己的話把指令重複一次，再讓全班跟鄰座「細聲講一次今日要做邊兩樣」，確保指令真正入腦。",
+      "zeroCostTip": "不單獨點名弱項生，改用全班輕聲同步覆述避免尷尬。"
+    },
+    {
+      "id": "vark-a06",
+      "channel": "A",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "vi", "mi", "pd"],
+      "title": "生字／課文 1 分鐘錄音跟讀預習",
+      "action": "利用學校平板或手機預錄課文難字、英文生詞讀音與釋義短音頻，供學生於課前、課間或居家溫習反覆聆聽減輕拼讀焦慮。",
+      "zeroCostTip": "如無獨立耳機，可改為老師慢速領讀配同儕「一人讀一句」輪流練習。"
+    },
+    {
+      "id": "vark-a07",
+      "channel": "A",
+      "stage": "output",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "pd", "vi", "2e"],
+      "title": "口頭答問／語音錄音替代長篇草稿",
+      "action": "在形成性評估或功課初稿階段，容許學生以 1 分鐘語音錄音或向老師／教學助理口頭回答重點，評估內容深度而非抄寫速度。",
+      "zeroCostTip": "課堂最後 3 分鐘安排「排隊悄悄講重點」，無須器材即可記錄理解度。"
+    },
+    {
+      "id": "vark-a08",
+      "channel": "A",
+      "stage": "output",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "2e", "vi"],
+      "title": "雙人播客問答／小老師 60 秒講解",
+      "action": "邀請學生擔任「60 秒小老師」，用自己的語言向同學解釋一道難題或科學現象；聽覺型與高階思維學生能透過口述完成深度重組。",
+      "zeroCostTip": "如學生怕當眾說話，可先讓他在 2–3 人小組內對談完成。"
+    },
+    {
+      "id": "vark-r01",
+      "channel": "R",
+      "stage": "input",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "hi", "adhd", "2e"],
+      "title": "固定角位「簡短編號任務清單」",
+      "action": "將課堂每個活動拆解成 3–4 行簡短動詞句子（1. 開書 P.12；2. 圈三個詞；3. 完成第 1–3 題），留在白板旁直至任務完結。",
+      "zeroCostTip": "一句不多於 10 個字，保留足夠留白方便學生隨時抬頭對照。"
+    },
+    {
+      "id": "vark-r02",
+      "channel": "R",
+      "stage": "input",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["hi", "sli", "asd", "2e", "pd"],
+      "title": "課前「10 字核心詞彙＋定義小表」",
+      "action": "新課開始前提供包含關鍵字詞、簡單白話解釋及 1 個例句的迷你字表，讓依賴文字確認的學生安心跟進而不必手忙腳亂追抄。",
+      "zeroCostTip": "直接在白板一角列寫 5 個必學詞，配簡單詞性標記減輕抄寫。"
+    },
+    {
+      "id": "vark-r03",
+      "channel": "R",
+      "stage": "input",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["asd", "hi", "2e", "pd"],
+      "title": "「填充式骨架筆記（Guided Notes）」",
+      "action": "派發已印好大綱標題與句幹、只留出關鍵概念空格的筆記紙，讓學生在聽講時只需填寫 3–5 個核心詞，兼顧讀寫整理與專注。",
+      "zeroCostTip": "把教師版講義關鍵詞用白紙遮蓋後影印，5 分鐘內即可製作完成。"
+    },
+    {
+      "id": "vark-r04",
+      "channel": "R",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "hi", "2e", "pd"],
+      "title": "「比較與分類」雙欄文字速查表",
+      "action": "學習易混淆概念（如形近字、面積與周界、天氣與氣候）時，以雙欄或三欄表格讓學生填入關鍵特徵、例子與反例，建立清晰文字索引。",
+      "zeroCostTip": "請學生將簿頁對摺一次畫直線，即成雙欄對照表。"
+    },
+    {
+      "id": "vark-r05",
+      "channel": "R",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "adhd", "sli", "hi"],
+      "title": "文字句型啟動卡（Sentence Starters）",
+      "action": "寫作、科學解釋或價值觀討論時，提供「我覺得……因為…… / 首先……然後……結果……」句式起點，降低「對住白紙唔識開頭」的阻力。",
+      "zeroCostTip": "把常用句型寫在固定 A4 過膠紙貼於壁報板，全年各科共用。"
+    },
+    {
+      "id": "vark-r06",
+      "channel": "R",
+      "stage": "practice",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["asd", "hi", "2e", "pd"],
+      "title": "個人「錯題一句話提醒卡」",
+      "action": "每次小測或練習後，指導學生只挑選 1 題最易錯題，寫下一句「下次我要記住……」，逐步累積屬於自己的高效溫習清單。",
+      "zeroCostTip": "直接寫在課本或作業頁眉右上角，免除額外整理筆記簿。"
+    },
+    {
+      "id": "vark-r07",
+      "channel": "R",
+      "stage": "output",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "hi", "pd", "2e"],
+      "title": "條列要點／簡短「退出券（Exit Ticket）」",
+      "action": "落堂前 2 分鐘請學生以條列形式寫下「1 個今日學會的詞＋1 個疑問」或完成 1 條配對填空，快速收集全班學習證據。",
+      "zeroCostTip": "把廢紙裁成 1/4 張，或直接於練習簿底行標示日期寫兩句。"
+    },
+    {
+      "id": "vark-r08",
+      "channel": "R",
+      "stage": "output",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["asd", "hi", "2e", "pd"],
+      "title": "「選擇題／重組段落＋簡短理由」分層作業",
+      "action": "給予清晰的寫作評分清單與詞庫，容許能力較弱或易焦慮學生先以句子重組配一句理由作答；讀寫強或 2E 學生則延伸寫作小論述。",
+      "zeroCostTip": "同一張工作紙設基礎框與挑戰框，無須另印兩份不同外觀紙張。"
+    },
+    {
+      "id": "vark-k01",
+      "channel": "K",
+      "stage": "input",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "idd", "spld", "sli", "vi"],
+      "title": "「實物傳看＋生活鉤子」3 分鐘開場",
+      "action": "介紹科學、數學或人文新概念時，先出示相關真實物件（如磁鐵、水果、社區舊相片／車票）讓學生摸一摸或猜用途，建立具體經驗再教定義。",
+      "zeroCostTip": "善用課室現成物件（間尺、擦膠、水樽、硬幣）示範比例、質量與容量。"
+    },
+    {
+      "id": "vark-k02",
+      "channel": "K",
+      "stage": "input",
+      "grades": ["P1-P3"],
+      "senCategoryIds": ["adhd", "spld", "sli", "idd", "hi"],
+      "title": "全身手勢與「空氣寫字（Air Writing）」",
+      "action": "教導中文筆順、英文 b/d/p/q 區分或數學大於小於符號時，帶全班用整條手臂在空中畫出動作配口訣，調動大肌肉記憶。",
+      "zeroCostTip": "完全零器材；注意提示肢障生改用目光追蹤或同伴協助示範。"
+    },
+    {
+      "id": "vark-k03",
+      "channel": "K",
+      "stage": "input",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "idd", "mi", "2e"],
+      "title": "微休息「每 10 分鐘 30 秒身體切換」",
+      "action": "長堂或下午課堂於講解轉段落時加入 30 秒有結構動作（如企起身伸展、幫派一次簿、轉換手勢投票），釋放能量並重置專注力。",
+      "zeroCostTip": "搭配清晰「1-2-3 返位坐直」拍手節奏，避免變成無序吵鬧。"
+    },
+    {
+      "id": "vark-k04",
+      "channel": "K",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "idd", "spld", "vi", "2e"],
+      "title": "CPA 具體實物操作（計數粒／詞卡拼貼）",
+      "action": "數學運算用萬用積木／飲管，語文造句用可移動詞語卡，科學變因用實物分類盒，讓學生先「親手移一移」確認關係，再寫下算式或句子。",
+      "zeroCostTip": "把舊紙剪成詞卡或用鈕扣、瓶蓋替代商業教具一樣好用。"
+    },
+    {
+      "id": "vark-k05",
+      "channel": "K",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "hi", "sli", "idd"],
+      "title": "「舉手指／站兩邊」動作即時投票",
+      "action": "核對是非題、道德兩難立場或英文 Phonics 分類時，改由學生「舉 1／2 隻手指」或「向左邊／右邊微轉身體」表達選擇，即時全班參與。",
+      "zeroCostTip": "比逐個點名更快掌握全班理解情況，並減輕怕答錯舉手的壓力。"
+    },
+    {
+      "id": "vark-k06",
+      "channel": "K",
+      "stage": "practice",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "spld", "sli", "2e", "idd"],
+      "title": "桌面角色扮演／迷你課堂攤位（Stations）",
+      "action": "把 3 道題目或 3 個角色情境設於課室不同角落，讓小組限時 3 分鐘輪轉完成（留意預告聲響與動線，兼顧 ASD 與肢障需要）。",
+      "zeroCostTip": "只用 3 張白紙標貼 1／2／3 號放課室前後枱即可成微型學習站。"
+    },
+    {
+      "id": "vark-k07",
+      "channel": "K",
+      "stage": "output",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "idd", "spld", "2e", "sli"],
+      "title": "模型示範／短劇重演／實作驗收",
+      "action": "人文科社區情境、科學小實驗或中文故事理解，容許學生以 1 分鐘操作示範或 2 人短劇演出關鍵過程，作為多元學習證據。",
+      "zeroCostTip": "直接在原位借用筆袋、間尺當道具演出，不增加任何材料費用。"
+    },
+    {
+      "id": "vark-k08",
+      "channel": "K",
+      "stage": "output",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["adhd", "2e", "idd", "spld"],
+      "title": "「走訪生活／動手搵例子」微任務功課",
+      "action": "把部分重複紙筆操練改為「在家找 2 件利用磁力／節能／幾何對稱的物件，畫下或拍照口述原理」，將抽象知識真實扣連生活。",
+      "zeroCostTip": "沒有打印機或平板的家庭，只需在作業角畫簡單圖樣或隔天口頭分享。"
+    }
+  ]
+}

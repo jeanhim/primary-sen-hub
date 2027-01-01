@@ -328,3 +328,24 @@
     border: 2px solid #15803D !important;
   }
 }
+
+@media print {
+  /* VARK Multi-sensory UDL Lesson Blueprint (A4) */
+  body[data-print-mode="vark-lesson-a4"] #app-main * { visibility: hidden; }
+  body[data-print-mode="vark-lesson-a4"] #vark-lesson-sheet,
+  body[data-print-mode="vark-lesson-a4"] #vark-lesson-sheet * { visibility: visible; }
+  body[data-print-mode="vark-lesson-a4"] #vark-lesson-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    padding: 8mm !important;
+    background: #FFFFFF !important;
+    border: 2px solid #15803D !important;
+  }
+  body[data-print-mode="vark-lesson-a4"] .print-only-block { display: block !important; }
+  body[data-print-mode="profile-a4"] .profile-vark-strip {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

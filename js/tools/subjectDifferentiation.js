@@ -15,8 +15,16 @@ export function renderSubjectDifferentiation(container, ctx) {
   const strategies = sd.strategies || [];
   const categories = data.senData?.categories || [];
 
+  const VARK_META = [
+    { id: 'V', shortZh: '視覺 V', icon: 'eye' },
+    { id: 'A', shortZh: '聽覺 A', icon: 'ear' },
+    { id: 'R', shortZh: '讀寫 R', icon: 'book-open' },
+    { id: 'K', shortZh: '動覺 K', icon: 'zap' }
+  ];
+
   let activeSubject = subjects[0]?.id || 'chinese';
   let activeGrade = 'all';
+  let activeVark = 'all';
   let activeDifficulty = 'all';
   let activeSen = 'all';
   let keyword = '';
@@ -28,6 +36,7 @@ export function renderSubjectDifferentiation(container, ctx) {
     return strategies.filter((st) => {
       if (st.subjectId !== activeSubject) return false;
       if (activeGrade !== 'all' && !(st.grades || []).includes(activeGrade)) return false;
+      if (activeVark !== 'all' && !(st.varkChannels || []).includes(activeVark)) return false;
       if (activeDifficulty !== 'all' && !(st.difficultyIds || []).includes(activeDifficulty)) return false;
       if (activeSen !== 'all' && !(st.senCategoryIds || []).includes(activeSen)) return false;
       if (q) {
@@ -54,7 +63,8 @@ export function renderSubjectDifferentiation(container, ctx) {
       lines.push(`■ ${stage.labelZh}`);
       group.forEach((p, idx) => {
         const sub = data.subjectById.get(p.subjectId);
-        lines.push(`${idx + 1}. [${sub ? sub.nameZh : p.subjectId}] ${p.title}`);
+        const varkTag = Array.isArray(p.varkChannels) && p.varkChannels.length > 0 ? ` [${p.varkChannels.join('+')}]` : '';
+        lines.push(`${idx + 1}. [${sub ? sub.nameZh : p.subjectId}]${varkTag} ${p.title}`);
         lines.push(`   - 做法：${p.action}`);
         if (p.exampleTip) lines.push(`   - 貼士：${p.exampleTip}`);
       });
@@ -165,6 +175,17 @@ export function renderSubjectDifferentiation(container, ctx) {
               <button type="button" class="chip chip-sm" data-sub-grade="P4-P6" aria-pressed="${activeGrade === 'P4-P6'}">P4-P6 高小</button>
             </div>
           </div>
+          <div class="filter-track-header mt-1">
+            <span class="filter-track-label">VARK 感官渠道</span>
+            <div class="chip-row" role="group" aria-label="VARK 感官渠道">
+              <button type="button" class="chip chip-sm" data-sub-vark="all" aria-pressed="${activeVark === 'all'}">全部渠道</button>
+              ${VARK_META.map((vm) => `
+                <button type="button" class="chip chip-sm" data-sub-vark="${escapeAttr(vm.id)}" aria-pressed="${activeVark === vm.id}">
+                  ${getIconSvg(vm.icon)}<span>${escapeHtml(vm.shortZh)}</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
         </div>
 
         <div class="filter-track">
@@ -200,7 +221,7 @@ export function renderSubjectDifferentiation(container, ctx) {
 
       <div class="results-meta">
         <span>${escapeHtml(currentSubject ? currentSubject.nameZh : '')}共找到 <strong>${filtered.length}</strong> 項分層調適策略（可跨科目同時勾選加入上方備課單）</span>
-        ${(activeGrade !== 'all' || activeDifficulty !== 'all' || activeSen !== 'all' || keyword) ? `
+        ${(activeGrade !== 'all' || activeVark !== 'all' || activeDifficulty !== 'all' || activeSen !== 'all' || keyword) ? `
           <button type="button" id="sd-reset-filters" class="btn btn-outline btn-sm">${getIconSvg('refresh')}重設篩選</button>
         ` : ''}
       </div>
@@ -220,6 +241,11 @@ export function renderSubjectDifferentiation(container, ctx) {
                   .map((id) => data.categoryById.get(id)?.officialNameZh)
                   .filter(Boolean)
                   .slice(0, 3);
+                const varkPills = (st.varkChannels || []).map((code) => {
+                  const meta = VARK_META.find((m) => m.id === code);
+                  if (!meta) return '';
+                  return `<span class="vark-pill vark-pill-sm vark-pill-${code.toLowerCase()}" title="${escapeAttr(meta.shortZh)}">${getIconSvg(meta.icon)}<span>${escapeHtml(code)}</span></span>`;
+                }).join('');
                 return `
                   <article class="diff-card ${checked ? 'is-selected' : ''}">
                     <label class="diff-card-check" for="st-${escapeAttr(st.id)}">
@@ -227,6 +253,7 @@ export function renderSubjectDifferentiation(container, ctx) {
                       <span class="diff-card-title">${escapeHtml(st.title)}</span>
                     </label>
                     <div class="cat-badges mb-1">
+                      ${varkPills}
                       ${(st.grades || []).map((g) => `<span class="badge badge-neutral">${escapeHtml(g)}</span>`).join('')}
                       ${senLabels.map((lbl) => `<span class="badge badge-tier">${escapeHtml(lbl)}</span>`).join('')}
                     </div>
@@ -295,6 +322,12 @@ export function renderSubjectDifferentiation(container, ctx) {
         render();
       });
     });
+    container.querySelectorAll('[data-sub-vark]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeVark = btn.dataset.subVark;
+        render();
+      });
+    });
     const diffSel = container.querySelector('#sd-difficulty');
     if (diffSel) diffSel.addEventListener('change', () => { activeDifficulty = diffSel.value; render(); });
     const senSel = container.querySelector('#sd-sen');
@@ -316,6 +349,7 @@ export function renderSubjectDifferentiation(container, ctx) {
     if (resetBtn) {
       resetBtn.addEventListener('click', () => {
         activeGrade = 'all';
+        activeVark = 'all';
         activeDifficulty = 'all';
         activeSen = 'all';
         keyword = '';

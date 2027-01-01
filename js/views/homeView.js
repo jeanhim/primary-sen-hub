@@ -51,7 +51,7 @@ export function renderHomeView(container, ctx) {
         <button type="button" class="role-cta-card role-cta-teacher" id="home-btn-teacher">
           <span class="role-cta-icon">${getIconSvg('teacher')}</span>
           <span class="role-cta-title">我是教師</span>
-          <p class="role-cta-desc">三大任務主軸：日常教學與活動（含體育／視藝／旅行共融）、行為與家校溝通話術庫，以及評估合規工具。</p>
+          <p class="role-cta-desc">三大任務主軸：日常教學與活動（含 VARK 多感官支援、5 科分層及體育／視藝／旅行共融）、行為與家校溝通話術庫，以及評估合規工具。</p>
           <span class="role-cta-arrow">進入教師專業專區 ${getIconSvg('arrow-right')}</span>
         </button>
 
@@ -102,13 +102,17 @@ export function renderHomeView(container, ctx) {
         </div>
       </div>
       <div class="grid-3">
+        <a href="#teacher/vark" class="tool-mini-card">
+          <strong>${getIconSvg('eye')} VARK 多感官課堂支援（含觀察快測）</strong>
+          <span>12 項課堂觀察快測、10 類 SEN/2E 避坑對照與 32 項策略，即時生成 A4 多感官備課單。</span>
+        </a>
         <a href="#teacher/activities" class="tool-mini-card">
           <strong>${getIconSvg('trophy')} 非學術與全校活動共融（5 大場景）</strong>
           <span>涵蓋體育課與陸運會、視藝、音樂集會、旅行及小息午膳，附安全紅線與零成本貼士。</span>
         </a>
         <a href="#teacher/subject" class="tool-mini-card">
           <strong>${getIconSvg('layers')} 學科分層調適（5 科）</strong>
-          <span>涵蓋中、英、數、小學人文科及科學科，勾選即匯出 A4 備課單或複製純文字。</span>
+          <span>涵蓋中、英、數、小學人文科及科學科，支援 VARK 感官篩選與 A4 備課單匯出。</span>
         </a>
         <a href="#teacher/dictation" class="tool-mini-card">
           <strong>${getIconSvg('edit')} 默書調適方案生成器</strong>
@@ -120,7 +124,7 @@ export function renderHomeView(container, ctx) {
         </a>
         <a href="#tools/profile" class="tool-mini-card">
           <strong>${getIconSvg('users')} 一頁檔案（One Page Profile）</strong>
-          <span>內置可愛 SVG 頭像與暱稱欄位，右側即時預覽並一鍵列印 A4 PDF。</span>
+          <span>內置可愛 SVG 頭像與 VARK 學習偏好徽章，右側即時預覽並一鍵列印 A4 PDF。</span>
         </a>
         <a href="#tools/calm" class="tool-mini-card">
           <strong>${getIconSvg('heart-handshake')} 以人為本冷靜計劃卡</strong>

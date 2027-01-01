@@ -1113,6 +1113,10 @@ html[data-theme="high-contrast"] .chip-dot {
   position: relative;
   flex: 1 1 280px;
 }
+.form-field .search-input-wrap {
+  flex: 0 0 auto;
+  width: 100%;
+}
 .search-input-wrap .icon-svg {
   position: absolute;
   left: 0.85rem;
@@ -2990,4 +2994,417 @@ html[data-theme="high-contrast"] .zero-cost-tip {
   background: #052014;
   color: #FFE600;
   border-color: #FFE600;
+}
+
+/* =========================================================
+   VARK Multi-sensory Classroom Support Styles
+   WCAG 2.1 AA · Sky Blue / Ivory / High Contrast Ready
+   ========================================================= */
+
+.vark-udl-banner {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  background: var(--primary-tint);
+  border: 1px solid var(--primary-border);
+  border-left: 5px solid var(--primary);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.05rem;
+  color: var(--text-body);
+  font-size: 0.94rem;
+  line-height: 1.55;
+  min-width: 0;
+  max-width: 100%;
+}
+.vark-udl-banner-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+html[data-theme="high-contrast"] .vark-udl-banner {
+  background: #0D0D0D;
+  border-color: #FFE600;
+  color: #FFFFFF;
+}
+html[data-theme="high-contrast"] .vark-udl-banner-icon {
+  background: #1F1F00;
+  color: #FFE600;
+}
+
+/* Channel Pills */
+.vark-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.22rem 0.58rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.25;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+.vark-pill .icon-svg {
+  width: 14px;
+  height: 14px;
+}
+.vark-pill-sm {
+  padding: 0.16rem 0.48rem;
+  font-size: 0.76rem;
+}
+.vark-pill-sm .icon-svg {
+  width: 12px;
+  height: 12px;
+}
+.vark-pill-v {
+  background: #E0F2FE;
+  color: #075985;
+  border-color: #7DD3FC;
+}
+.vark-pill-a {
+  background: #E0E7FF;
+  color: #3730A3;
+  border-color: #A5B4FC;
+}
+.vark-pill-r {
+  background: #CCFBF1;
+  color: #115E59;
+  border-color: #5EEAD4;
+}
+.vark-pill-k {
+  background: #FEF3C7;
+  color: #92400E;
+  border-color: #FCD34D;
+}
+html[data-theme="high-contrast"] .vark-pill-v,
+html[data-theme="high-contrast"] .vark-pill-a,
+html[data-theme="high-contrast"] .vark-pill-r,
+html[data-theme="high-contrast"] .vark-pill-k {
+  background: #1A1A00;
+  color: #FFE600;
+  border-color: #FFE600;
+}
+
+/* VARK toggle chips in One Page Profile */
+.vark-chip-v[aria-pressed="true"] { background: #0277BD; border-color: #0277BD; color: #FFFFFF; }
+.vark-chip-a[aria-pressed="true"] { background: #4F46E5; border-color: #4F46E5; color: #FFFFFF; }
+.vark-chip-r[aria-pressed="true"] { background: #0F766E; border-color: #0F766E; color: #FFFFFF; }
+.vark-chip-k[aria-pressed="true"] { background: #B45309; border-color: #B45309; color: #FFFFFF; }
+html[data-theme="high-contrast"] .vark-chip-v[aria-pressed="true"],
+html[data-theme="high-contrast"] .vark-chip-a[aria-pressed="true"],
+html[data-theme="high-contrast"] .vark-chip-r[aria-pressed="true"],
+html[data-theme="high-contrast"] .vark-chip-k[aria-pressed="true"] {
+  background: #FFE600;
+  border-color: #FFE600;
+  color: #000000;
+}
+
+/* Collapsible Quick-Check Observation Panel */
+.vark-obs-toggle {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  color: var(--text-main);
+  font-family: inherit;
+  min-height: 44px;
+}
+.vark-obs-toggle-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  flex: 1 1 240px;
+  min-width: 0;
+}
+.vark-obs-toggle-title > .icon-svg {
+  color: var(--primary);
+  margin-top: 0.15rem;
+  flex: 0 0 auto;
+}
+.vark-obs-toggle[aria-expanded="true"] .accordion-chevron {
+  transform: rotate(180deg);
+}
+.vark-obs-body {
+  margin-top: 0.9rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border-color);
+  min-width: 0;
+  max-width: 100%;
+}
+.vark-obs-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+.vark-obs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+  min-width: 0;
+}
+@media (min-width: 640px) {
+  .vark-obs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .vark-obs-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.vark-obs-col {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--ch-color, var(--primary));
+  border-radius: var(--radius-md);
+  padding: 0.7rem;
+  min-width: 0;
+}
+.vark-obs-col-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.55rem;
+}
+.vark-obs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.vark-obs-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.55rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+  min-height: 44px;
+}
+.vark-obs-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 0.15rem;
+  flex: 0 0 auto;
+  accent-color: var(--primary);
+}
+.vark-obs-item.is-checked {
+  border-color: var(--ch-color, var(--primary));
+  background: var(--ch-tint, var(--primary-tint));
+}
+html[data-theme="high-contrast"] .vark-obs-item.is-checked {
+  background: #1A1A00;
+  border-color: #FFE600;
+}
+.vark-obs-text {
+  display: block;
+  font-size: 0.86rem;
+  line-height: 1.42;
+  color: var(--text-main);
+}
+.vark-obs-hint {
+  display: block;
+  font-size: 0.77rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+  margin-top: 0.18rem;
+}
+
+/* Quick-Check Results & Percentage Meters */
+.vark-result-summary {
+  margin-top: 0.95rem;
+  padding: 0.95rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--primary-border);
+  border-radius: var(--radius-md);
+  min-width: 0;
+}
+.vark-result-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.vark-meters {
+  display: grid;
+  gap: 0.55rem;
+}
+.vark-meter-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.65rem;
+}
+.vark-meter-track {
+  height: 12px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  min-width: 0;
+}
+.vark-meter-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  transition: width 220ms ease;
+}
+.vark-fill-v { background: #0277BD; }
+.vark-fill-a { background: #4F46E5; }
+.vark-fill-r { background: #0F766E; }
+.vark-fill-k { background: #B45309; }
+html[data-theme="high-contrast"] .vark-meter-fill {
+  background: #FFE600;
+}
+.vark-meter-val {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.vark-meter-row.is-recommended .vark-meter-val {
+  color: var(--text-main);
+}
+
+/* SEN Crosswalk Card */
+.vark-sen-card {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-left: 5px solid var(--cat-color, var(--primary));
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.vark-channel-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+.vark-channel-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+.vark-channel-group-label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+/* Collapsible UDL Lesson Plan Coverage Bar */
+.vark-plan-shell {
+  min-width: 0;
+  max-width: 100%;
+}
+.vark-plan-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.vark-plan-head-copy {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+.vark-plan-head h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.vark-cov-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-top: 0.45rem;
+}
+.vark-cov-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.vark-cov-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.5rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: 700;
+  border: 1px dashed var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-subtle);
+  opacity: 0.8;
+}
+.vark-cov-pill.is-covered {
+  opacity: 1;
+  border-style: solid;
+}
+.vark-cov-pill.is-covered.vark-pill-v { background: #E0F2FE; color: #075985; border-color: #0277BD; }
+.vark-cov-pill.is-covered.vark-pill-a { background: #E0E7FF; color: #3730A3; border-color: #4F46E5; }
+.vark-cov-pill.is-covered.vark-pill-r { background: #CCFBF1; color: #115E59; border-color: #0F766E; }
+.vark-cov-pill.is-covered.vark-pill-k { background: #FEF3C7; color: #92400E; border-color: #B45309; }
+html[data-theme="high-contrast"] .vark-cov-pill.is-covered {
+  background: #FFE600;
+  color: #000000;
+  border-color: #FFE600;
+}
+.vark-cov-status {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+.vark-lesson-sheet {
+  padding: 1rem;
+  border: 1.5px solid var(--primary-border);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+}
+.vark-plan-body .prep-stage-group li {
+  line-height: 1.55;
+  margin-bottom: 0.55rem;
+}
+.vark-plan-body .prep-stage-group li .vark-pill {
+  vertical-align: middle;
+  margin-right: 0.35rem;
+}
+
+/* One Page Profile VARK Strip */
+.profile-vark-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.75rem;
+  margin-bottom: 0.85rem;
+  background: var(--sheet-tint, #F0F9FF);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+.profile-vark-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--sheet-accent, var(--primary));
 }

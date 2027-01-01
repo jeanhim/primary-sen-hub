@@ -50,12 +50,20 @@ const SUGGESTIONS = {
   supports: ['把指令拆成小步驟', '先作口頭預告', '給予 5 秒等待時間', '使用視覺提示卡', '讓我用電腦或畫圖表達']
 };
 
+const VARK_FALLBACK = [
+  { id: 'V', shortZh: '視覺 V', icon: 'eye', profileQuickSupports: ['先給我看流程圖或示範例子', '用不同顏色標示重點步驟', '給我視覺提示卡或時間表'] },
+  { id: 'A', shortZh: '聽覺 A', icon: 'ear', profileQuickSupports: ['先口頭講解重點再讓我讀文字', '容許我先講出來整理思路', '配對同學互問互答或用錄音溫習'] },
+  { id: 'R', shortZh: '讀寫 R', icon: 'book-open', profileQuickSupports: ['把指示寫成簡單編號清單', '先提供關鍵字詞表或句型框', '容許我寫重點筆記幫助思考'] },
+  { id: 'K', shortZh: '動覺 K', icon: 'zap', profileQuickSupports: ['用實物教具或親手操作學新概念', '每隔一段時間容許小動作或短暫轉動', '透過遊戲、示範或生活例子理解'] }
+];
+
 function createEmptyState() {
   return {
     nickname: '',
     gradeBand: 'P1-P3 初小',
     avatarId: 'star',
     themeId: 'sky',
+    varkPrefs: [],
     strengths: '',
     interests: '',
     challenges: '',
@@ -64,9 +72,16 @@ function createEmptyState() {
   };
 }
 
-export function renderOnePageProfile(container) {
+export function renderOnePageProfile(container, ctx = {}) {
   // In-memory only — NEVER persisted to localStorage / sessionStorage
   let form = createEmptyState();
+  const varkChannels = (ctx?.data?.varkData?.channels || []).length > 0
+    ? ctx.data.varkData.channels
+    : VARK_FALLBACK;
+
+  function getVarkChannel(code) {
+    return varkChannels.find((c) => c.id === code) || VARK_FALLBACK.find((c) => c.id === code);
+  }
 
   function getTheme() {
     return THEME_OPTIONS.find((t) => t.id === form.themeId) || THEME_OPTIONS[0];
@@ -75,6 +90,44 @@ export function renderOnePageProfile(container) {
   function getAvatarSvg() {
     const found = AVATARS.find((a) => a.id === form.avatarId) || AVATARS[0];
     return found.svg;
+  }
+
+  function updateVarkSupportChips() {
+    const wrap = container.querySelector('#pf-vark-support-chips');
+    if (!wrap) return;
+    if (form.varkPrefs.length === 0) {
+      wrap.hidden = true;
+      wrap.innerHTML = '';
+      return;
+    }
+    const items = [];
+    const seen = new Set();
+    for (const code of form.varkPrefs) {
+      const ch = getVarkChannel(code);
+      if (!ch) continue;
+      for (const tip of (ch.profileQuickSupports || [])) {
+        if (!seen.has(tip)) {
+          seen.add(tip);
+          items.push({ code, tip });
+        }
+      }
+    }
+    wrap.hidden = false;
+    wrap.innerHTML = `
+      <span class="form-hint" style="display:block;width:100%;margin-bottom:0.15rem;">根據已選 VARK 偏好推薦的快捷支援語（點一下加入上方）：</span>
+      ${items.map((it) => `<button type="button" class="chip chip-sm vark-chip-${it.code.toLowerCase()}" data-append="helpfulSupports" data-val="${escapeAttr(it.tip)}">+ [${escapeHtml(it.code)}] ${escapeHtml(it.tip)}</button>`).join('')}
+    `;
+    wrap.querySelectorAll('[data-append]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.append;
+        const val = btn.dataset.val;
+        const current = form[key].trim();
+        form[key] = current ? (current.includes(val) ? current : `${current}、${val}`) : val;
+        const textarea = container.querySelector('#pf-supports');
+        if (textarea) textarea.value = form[key];
+        updatePreview();
+      });
+    });
   }
 
   function updatePreview() {
@@ -87,6 +140,17 @@ export function renderOnePageProfile(container) {
     const displayName = form.nickname.trim() || '（請填寫暱稱／代號）';
     const textOrFallback = (val, placeholder) => val.trim() ? escapeHtml(val.trim()) : placeholder;
 
+    const varkStripHtml = form.varkPrefs.length > 0 ? `
+      <div class="profile-vark-strip" aria-label="學習感官偏好徽章">
+        <span class="profile-vark-label">學習感官偏好：</span>
+        ${form.varkPrefs.map((code) => {
+          const ch = getVarkChannel(code);
+          return `<span class="vark-pill vark-pill-sm vark-pill-${code.toLowerCase()}">${getIconSvg(ch?.icon || 'sparkles')}<span>${escapeHtml(ch?.shortZh || code)}</span></span>`;
+        }).join('')}
+        ${form.varkPrefs.length >= 2 ? `<span class="badge badge-neutral">多模態偏好</span>` : ''}
+      </div>
+    ` : '';
+
     sheet.innerHTML = `
       <div class="profile-sheet-header">
         <div class="profile-avatar-frame">${getAvatarSvg()}</div>
@@ -95,6 +159,8 @@ export function renderOnePageProfile(container) {
           <p class="profile-sheet-subtitle">我的一頁檔案（One Page Profile） · ${escapeHtml(form.gradeBand)}</p>
         </div>
       </div>
+
+      ${varkStripHtml}
 
       <div class="profile-sheet-grid">
         <div class="profile-box">
@@ -180,6 +246,21 @@ export function renderOnePageProfile(container) {
           </div>
 
           <div class="form-field">
+            <label>學習感官偏好（VARK・選填，可複選多模態）</label>
+            <div class="chip-row" role="group" aria-label="VARK 學習偏好選擇">
+              ${varkChannels.map((ch) => {
+                const active = form.varkPrefs.includes(ch.id);
+                return `
+                  <button type="button" class="chip chip-sm vark-chip-${ch.id.toLowerCase()}" data-vark-pref="${escapeAttr(ch.id)}" aria-pressed="${active}">
+                    ${getIconSvg(ch.icon || 'sparkles')}<span>${escapeHtml(ch.shortZh || ch.id)}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+            <span class="form-hint" style="display:block;margin-top:0.25rem;">僅作課堂輔助偏好參考，避免標籤化；可複選多模態或留空。</span>
+          </div>
+
+          <div class="form-field">
             <label for="pf-strengths">強項與優點</label>
             <textarea id="pf-strengths" class="textarea" placeholder="我擅長甚麼？大家讚賞我的地方…">${escapeHtml(form.strengths)}</textarea>
             <div class="chip-row mt-1">
@@ -203,6 +284,7 @@ export function renderOnePageProfile(container) {
             <div class="chip-row mt-1">
               ${SUGGESTIONS.supports.map((s) => `<button type="button" class="chip chip-sm" data-append="helpfulSupports" data-val="${escapeAttr(s)}">+ ${escapeHtml(s)}</button>`).join('')}
             </div>
+            <div id="pf-vark-support-chips" class="chip-row mt-1" hidden></div>
           </div>
 
           <div class="form-field">
@@ -223,6 +305,7 @@ export function renderOnePageProfile(container) {
     `;
 
     updatePreview();
+    updateVarkSupportChips();
     bindPreviewJumpBars(container);
 
     const bindInput = (id, key) => {
@@ -264,6 +347,23 @@ export function renderOnePageProfile(container) {
           b.innerHTML = active ? getIconSvg('check') : '';
         });
         updatePreview();
+      });
+    });
+
+    container.querySelectorAll('[data-vark-pref]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const code = btn.dataset.varkPref;
+        const order = ['V', 'A', 'R', 'K'];
+        if (form.varkPrefs.includes(code)) {
+          form.varkPrefs = form.varkPrefs.filter((c) => c !== code);
+        } else {
+          form.varkPrefs = [...form.varkPrefs, code].sort((a, b) => order.indexOf(a) - order.indexOf(b));
+        }
+        container.querySelectorAll('[data-vark-pref]').forEach((b) => {
+          b.setAttribute('aria-pressed', form.varkPrefs.includes(b.dataset.varkPref) ? 'true' : 'false');
+        });
+        updatePreview();
+        updateVarkSupportChips();
       });
     });
 
