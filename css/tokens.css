@@ -105,12 +105,20 @@
   --transition-fast: 150ms ease;
   --transition-base: 220ms ease;
 
-  /* Accent defaults for teacher / parent cards */
-  --teacher-accent: #0277BD;
-  --teacher-tint: #F0F9FF;
-  --parent-accent: #B45309;
-  --parent-tint: #FFFBEB;
-  --parent-border: #FDE68A;
+  /* Accent palettes for Teacher (Green) & Parent (Orange) perspectives */
+  --teacher-accent: #15803D;
+  --teacher-hover: #166534;
+  --teacher-soft: #DCFCE7;
+  --teacher-tint: #F0FDF4;
+  --teacher-border: #86EFAC;
+  --teacher-focus: #16A34A;
+
+  --parent-accent: #C2410C;
+  --parent-hover: #9A3412;
+  --parent-soft: #FFEDD5;
+  --parent-tint: #FFF7ED;
+  --parent-border: #FDBA74;
+  --parent-focus: #EA580C;
 }
 
 /* =========================================================
@@ -154,8 +162,8 @@ html[data-theme="ivory"] {
 
   --primary-tint: #EEF5FA;
   --secondary-tint: #F1F2FA;
-  --teacher-tint: #EEF5FA;
-  --parent-tint: #F9F0D8;
+  --teacher-tint: #EEF6EE;
+  --parent-tint: #FBF0E4;
   --pii-bg: #EDF4F9;
   --shadow-sm: 0 2px 6px rgba(35, 31, 26, 0.06);
   --shadow-md: 0 6px 18px rgba(35, 31, 26, 0.08);
@@ -233,13 +241,81 @@ html[data-theme="high-contrast"] {
   --dont-border: #FFE600;
 
   --teacher-accent: #FFE600;
+  --teacher-hover: #FFF066;
+  --teacher-soft: #1F1F00;
   --teacher-tint: #141400;
+  --teacher-border: #FFE600;
+  --teacher-focus: #FFFFFF;
+
   --parent-accent: #FFE600;
+  --parent-hover: #FFF066;
+  --parent-soft: #1F1F00;
   --parent-tint: #141400;
   --parent-border: #FFE600;
+  --parent-focus: #FFFFFF;
 
   --shadow-xs: none;
   --shadow-sm: none;
   --shadow-md: none;
   --shadow-lg: none;
 }
+
+/* =========================================================
+   Role & Dedicated Zone Scoped Palettes
+   (Shared routes follow data-role; dedicated zones always win)
+   ========================================================= */
+html:not([data-theme="high-contrast"])[data-role="teacher"] #app-main {
+  --primary: var(--teacher-accent);
+  --primary-hover: var(--teacher-hover);
+  --primary-soft: var(--teacher-soft);
+  --primary-tint: var(--teacher-tint);
+  --primary-border: var(--teacher-border);
+  --focus-ring: var(--teacher-focus);
+  --pii-bg: var(--teacher-tint);
+  --pii-text: var(--teacher-hover);
+  --pii-border: var(--teacher-border);
+}
+
+html:not([data-theme="high-contrast"])[data-role="parent"] #app-main {
+  --primary: var(--parent-accent);
+  --primary-hover: var(--parent-hover);
+  --primary-soft: var(--parent-soft);
+  --primary-tint: var(--parent-tint);
+  --primary-border: var(--parent-border);
+  --focus-ring: var(--parent-focus);
+  --pii-bg: var(--parent-tint);
+  --pii-text: var(--parent-hover);
+  --pii-border: var(--parent-border);
+}
+
+html:not([data-theme="high-contrast"])[data-role] #app-main[data-zone="teacher"],
+html:not([data-theme="high-contrast"]) #app-main[data-zone="teacher"] {
+  --primary: var(--teacher-accent);
+  --primary-hover: var(--teacher-hover);
+  --primary-soft: var(--teacher-soft);
+  --primary-tint: var(--teacher-tint);
+  --primary-border: var(--teacher-border);
+  --focus-ring: var(--teacher-focus);
+  --pii-bg: var(--teacher-tint);
+  --pii-text: var(--teacher-hover);
+  --pii-border: var(--teacher-border);
+}
+
+html:not([data-theme="high-contrast"])[data-role] #app-main[data-zone="parent"],
+html:not([data-theme="high-contrast"]) #app-main[data-zone="parent"] {
+  --primary: var(--parent-accent);
+  --primary-hover: var(--parent-hover);
+  --primary-soft: var(--parent-soft);
+  --primary-tint: var(--parent-tint);
+  --primary-border: var(--parent-border);
+  --focus-ring: var(--parent-focus);
+  --pii-bg: var(--parent-tint);
+  --pii-text: var(--parent-hover);
+  --pii-border: var(--parent-border);
+  --secondary: #B45309;
+  --secondary-hover: #92400E;
+  --secondary-soft: #FEF3C7;
+  --secondary-tint: #FFFBEB;
+  --secondary-border: #FCD34D;
+}
+

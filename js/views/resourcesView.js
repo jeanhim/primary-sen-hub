@@ -74,7 +74,7 @@ export function renderResourcesView(container, ctx) {
               <div class="flex-wrap-gap" style="justify-content:space-between;">
                 <span class="badge badge-conditional">${escapeHtml(item.category)}</span>
                 <div class="flex-wrap-gap">
-                  ${(item.audience || []).map((a) => `<span class="badge badge-neutral">${a === 'teacher' ? '教師' : '家長'}</span>`).join('')}
+                  ${(item.audience || []).map((a) => `<span class="badge ${a === 'teacher' ? 'badge-teacher' : 'badge-parent'}">${a === 'teacher' ? '教師' : '家長'}</span>`).join('')}
                 </div>
               </div>
               <h3>${escapeHtml(item.nameZh)}</h3>

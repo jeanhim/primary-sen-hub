@@ -113,9 +113,9 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
     const title = isTeacher ? '教師面談／陽光電話 3 分鐘準備單' : '家長面談 3 分鐘備忘卡';
     const textOrHint = (val, hint) => val.trim() ? escapeHtml(val.trim()) : `<span style="color:#64748B;">${escapeHtml(hint)}</span>`;
     return `
-      <div class="profile-sheet-header" style="--sheet-accent:${isTeacher ? '#0277BD' : '#B45309'};--sheet-tint:${isTeacher ? '#F0F9FF' : '#FFFBEB'};">
+      <div class="profile-sheet-header" style="--sheet-accent:${isTeacher ? '#15803D' : '#C2410C'};--sheet-tint:${isTeacher ? '#F0FDF4' : '#FFF7ED'};">
         <div>
-          <h3 style="margin:0;color:${isTeacher ? '#0277BD' : '#92400E'};">${escapeHtml(title)}</h3>
+          <h3 style="margin:0;color:${isTeacher ? '#15803D' : '#9A3412'};">${escapeHtml(title)}</h3>
           <p style="margin:0.2rem 0 0;font-size:0.88rem;color:#475569;">
             學生代號：<strong>${escapeHtml(prep.studentCode.trim() || '（只填暱稱／代號）')}</strong>　｜　
             溝通形式：<strong>${escapeHtml(prep.channel)}</strong>　｜　
@@ -124,7 +124,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
         </div>
       </div>
 
-      <div class="profile-sheet-grid" style="--sheet-accent:${isTeacher ? '#0277BD' : '#B45309'};">
+      <div class="profile-sheet-grid" style="--sheet-accent:${isTeacher ? '#15803D' : '#C2410C'};">
         <div class="profile-box">
           <h4>1. ${isTeacher ? '先肯定的 1 項具體優點' : '先感謝老師／肯定孩子的優點'}</h4>
           <p>${textOrHint(prep.strengthFirst, '例如：主動舉手派簿、口頭講解很有創意…')}</p>
@@ -316,7 +316,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
                   </div>
                 </div>
                 <div id="comm-prep-copy-toast" class="copy-toast" role="status" aria-live="polite" hidden></div>
-                <div id="comm-prep-sheet" class="profile-sheet"></div>
+                <div id="comm-prep-sheet" class="profile-sheet" style="--sheet-accent:${isTeacher ? '#15803D' : '#C2410C'};--sheet-tint:${isTeacher ? '#F0FDF4' : '#FFF7ED'};"></div>
               </div>
             </div>
           </div>

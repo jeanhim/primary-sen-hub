@@ -139,9 +139,9 @@ export function renderInclusiveActivities(container, ctx) {
     }).join('');
 
     return `
-      <div class="profile-sheet-header" style="--sheet-accent:#0277BD;--sheet-tint:#F0F9FF;">
+      <div class="profile-sheet-header" style="--sheet-accent:#15803D;--sheet-tint:#F0FDF4;">
         <div>
-          <h3 style="margin:0;color:#0277BD;">活動共融預案與安全檢核單（A4）</h3>
+          <h3 style="margin:0;color:#15803D;">活動共融預案與安全檢核單（A4）</h3>
           <p style="margin:0.2rem 0 0;font-size:0.88rem;color:#475569;">
             活動：<strong>${escapeHtml(planMeta.eventName.trim() || '（活動名稱）')}</strong>　｜　
             日期：<strong>${escapeHtml(planMeta.eventDate.trim() || '（待定）')}</strong>　｜　
@@ -151,7 +151,7 @@ export function renderInclusiveActivities(container, ctx) {
       </div>
 
       ${planMeta.staffRoles.trim() ? `
-        <div class="profile-box full mb-2" style="--sheet-accent:#0277BD;">
+        <div class="profile-box full mb-2" style="--sheet-accent:#15803D;">
           <h4>隨團老師／教學助理安全分工備忘</h4>
           <p>${escapeHtml(planMeta.staffRoles.trim())}</p>
         </div>
@@ -273,7 +273,7 @@ export function renderInclusiveActivities(container, ctx) {
                 </div>
               </div>
               <div id="act-copy-toast" class="copy-toast" role="status" aria-live="polite" hidden></div>
-              <div id="activity-plan-sheet" class="profile-sheet"></div>
+              <div id="activity-plan-sheet" class="profile-sheet" style="--sheet-accent:#15803D;--sheet-tint:#F0FDF4;"></div>
             </div>
           </div>
         </section>

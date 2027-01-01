@@ -56,6 +56,7 @@ function updateNavActive(route) {
 }
 
 function syncRoleButtons() {
+  document.documentElement.dataset.role = APP_STATE.role;
   document.querySelectorAll('[data-role-switch]').forEach((btn) => {
     btn.setAttribute('aria-pressed', btn.dataset.roleSwitch === APP_STATE.role ? 'true' : 'false');
   });
@@ -143,6 +144,7 @@ function renderCurrentRoute({ keepScroll = false } = {}) {
   APP_STATE.params = parsed.params;
 
   updateNavActive(APP_STATE.route);
+  main.dataset.zone = APP_STATE.route === 'teacher' ? 'teacher' : APP_STATE.route === 'parent' ? 'parent' : 'default';
   document.title = `${ROUTE_TITLES[APP_STATE.route]}｜小學全校參與融合教育支援平台`;
 
   const ctx = {
@@ -190,6 +192,7 @@ function renderCurrentRoute({ keepScroll = false } = {}) {
 
 async function bootstrap() {
   initUdlToolbar();
+  syncRoleButtons();
 
   // Wire persistent role switcher
   document.querySelectorAll('[data-role-switch]').forEach((btn) => {

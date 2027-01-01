@@ -93,9 +93,9 @@ export function renderClassroomCrisisCards(container, ctx) {
       : '<span style="color:#64748B;">（未選取）</span>';
 
     return `
-      <div class="profile-sheet-header" style="--sheet-accent:#0277BD;--sheet-tint:#F0F9FF;">
+      <div class="profile-sheet-header" style="--sheet-accent:#15803D;--sheet-tint:#F0FDF4;">
         <div>
-          <h3 style="margin:0;color:#0277BD;">事後 ABC 行為觀察速記表（交 SENCO／輔導組）</h3>
+          <h3 style="margin:0;color:#15803D;">事後 ABC 行為觀察速記表（交 SENCO／輔導組）</h3>
           <p style="margin:0.2rem 0 0;font-size:0.88rem;color:#475569;">
             學生代號：<strong>${escapeHtml(abcState.studentCode.trim() || '（請填代號）')}</strong>　｜　
             情境：<strong>${escapeHtml(abcState.context || '（未選）')}</strong>　｜　
@@ -104,7 +104,7 @@ export function renderClassroomCrisisCards(container, ctx) {
         </div>
       </div>
 
-      <div class="profile-sheet-grid" style="--sheet-accent:#0277BD;">
+      <div class="profile-sheet-grid" style="--sheet-accent:#15803D;">
         <div class="profile-box">
           <h4>A・前因（發生前出現甚麼？）</h4>
           ${listOrDash(ants)}
@@ -307,7 +307,7 @@ export function renderClassroomCrisisCards(container, ctx) {
                   ${renderBackToFormButton('.tool-form-panel')}
                   <button type="button" id="abc-print-btn" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印 A4 速記表</button>
                 </div>
-                <div id="abc-preview-sheet" class="profile-sheet" style="--sheet-accent:#0277BD;--sheet-tint:#F0F9FF;"></div>
+                <div id="abc-preview-sheet" class="profile-sheet" style="--sheet-accent:#15803D;--sheet-tint:#F0FDF4;"></div>
               </div>
             </div>
           </div>

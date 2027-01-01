@@ -295,6 +295,24 @@ html[data-theme="high-contrast"] .site-header {
   color: var(--primary-contrast);
   box-shadow: var(--shadow-xs);
 }
+html:not([data-theme="high-contrast"]) .role-pill[data-role-switch="teacher"]:hover {
+  color: var(--teacher-accent);
+}
+html:not([data-theme="high-contrast"]) .role-pill[data-role-switch="teacher"][aria-pressed="true"] {
+  background: var(--teacher-accent);
+  color: var(--primary-contrast);
+}
+html:not([data-theme="high-contrast"]) .role-pill[data-role-switch="parent"]:hover {
+  color: var(--parent-accent);
+}
+html:not([data-theme="high-contrast"]) .role-pill[data-role-switch="parent"][aria-pressed="true"] {
+  background: var(--parent-accent);
+  color: var(--primary-contrast);
+}
+html[data-theme="high-contrast"] .role-pill[aria-pressed="true"] {
+  background: #FFE600;
+  color: #000000;
+}
 
 /* Primary Navigation */
 .primary-nav {
@@ -343,6 +361,46 @@ html[data-theme="high-contrast"] .site-header {
   height: 3px;
   border-radius: 3px 3px 0 0;
   background: var(--primary);
+}
+html:not([data-theme="high-contrast"])[data-role="teacher"] .nav-link[aria-current="page"] {
+  background: var(--teacher-tint);
+  color: var(--teacher-accent);
+}
+html:not([data-theme="high-contrast"])[data-role="teacher"] .nav-link[aria-current="page"]::after {
+  background: var(--teacher-accent);
+}
+html:not([data-theme="high-contrast"])[data-role="parent"] .nav-link[aria-current="page"] {
+  background: var(--parent-tint);
+  color: var(--parent-accent);
+}
+html:not([data-theme="high-contrast"])[data-role="parent"] .nav-link[aria-current="page"]::after {
+  background: var(--parent-accent);
+}
+html:not([data-theme="high-contrast"]) .nav-link[data-nav="teacher"]:hover {
+  background: var(--teacher-tint);
+  color: var(--teacher-accent);
+}
+html:not([data-theme="high-contrast"]) .nav-link[data-nav="teacher"][aria-current="page"],
+html:not([data-theme="high-contrast"])[data-role] .nav-link[data-nav="teacher"][aria-current="page"] {
+  background: var(--teacher-tint);
+  color: var(--teacher-accent);
+}
+html:not([data-theme="high-contrast"]) .nav-link[data-nav="teacher"][aria-current="page"]::after,
+html:not([data-theme="high-contrast"])[data-role] .nav-link[data-nav="teacher"][aria-current="page"]::after {
+  background: var(--teacher-accent);
+}
+html:not([data-theme="high-contrast"]) .nav-link[data-nav="parent"]:hover {
+  background: var(--parent-tint);
+  color: var(--parent-accent);
+}
+html:not([data-theme="high-contrast"]) .nav-link[data-nav="parent"][aria-current="page"],
+html:not([data-theme="high-contrast"])[data-role] .nav-link[data-nav="parent"][aria-current="page"] {
+  background: var(--parent-tint);
+  color: var(--parent-accent);
+}
+html:not([data-theme="high-contrast"]) .nav-link[data-nav="parent"][aria-current="page"]::after,
+html:not([data-theme="high-contrast"])[data-role] .nav-link[data-nav="parent"][aria-current="page"]::after {
+  background: var(--parent-accent);
 }
 html[data-theme="high-contrast"] .nav-link[aria-current="page"] {
   background: #FFE600;
@@ -610,10 +668,35 @@ html[data-theme="high-contrast"] .btn-danger-outline:hover {
   color: var(--primary);
   border-color: var(--primary-border);
 }
-html[data-theme="high-contrast"] .badge-tier {
+.badge-teacher {
+  background: var(--teacher-tint);
+  color: var(--teacher-accent);
+  border-color: var(--teacher-border);
+}
+.badge-parent {
+  background: var(--parent-tint);
+  color: var(--parent-accent);
+  border-color: var(--parent-border);
+}
+.role-card-teacher {
+  border-top: 4px solid var(--teacher-accent);
+  background: linear-gradient(180deg, var(--teacher-tint) 0%, var(--bg-surface) 42%);
+}
+.role-card-parent {
+  border-top: 4px solid var(--parent-accent);
+  background: linear-gradient(180deg, var(--parent-tint) 0%, var(--bg-surface) 42%);
+}
+html[data-theme="high-contrast"] .badge-tier,
+html[data-theme="high-contrast"] .badge-teacher,
+html[data-theme="high-contrast"] .badge-parent {
   background: #141400;
   color: #FFE600;
   border-color: #FFE600;
+}
+html[data-theme="high-contrast"] .role-card-teacher,
+html[data-theme="high-contrast"] .role-card-parent {
+  background: #0D0D0D;
+  border-top-color: #FFE600;
 }
 
 /* Red Left-Border Compliance Alert Box */
@@ -789,8 +872,8 @@ html[data-theme="high-contrast"] .hero-panel {
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
 }
-.role-cta-teacher { border-color: var(--primary-border); background: var(--teacher-tint); }
-.role-cta-teacher:hover { border-color: var(--primary); }
+.role-cta-teacher { border-color: var(--teacher-border); background: var(--teacher-tint); }
+.role-cta-teacher:hover { border-color: var(--teacher-accent); }
 .role-cta-parent { border-color: var(--parent-border); background: var(--parent-tint); }
 .role-cta-parent:hover { border-color: var(--parent-accent); }
 
@@ -803,8 +886,9 @@ html[data-theme="high-contrast"] .hero-panel {
   border-radius: 12px;
   font-size: 1.4rem;
 }
-.role-cta-teacher .role-cta-icon { background: var(--primary); color: var(--primary-contrast); }
+.role-cta-teacher .role-cta-icon { background: var(--teacher-accent); color: #FFFFFF; }
 .role-cta-parent .role-cta-icon { background: var(--parent-accent); color: #FFFFFF; }
+html[data-theme="high-contrast"] .role-cta-teacher .role-cta-icon,
 html[data-theme="high-contrast"] .role-cta-parent .role-cta-icon { color: #000000; }
 
 .role-cta-title { font-size: 1.2rem; font-weight: 700; color: var(--text-main); }
@@ -818,6 +902,7 @@ html[data-theme="high-contrast"] .role-cta-parent .role-cta-icon { color: #00000
   align-items: center;
   gap: 0.3rem;
 }
+.role-cta-teacher .role-cta-arrow { color: var(--teacher-accent); }
 .role-cta-parent .role-cta-arrow { color: var(--parent-accent); }
 
 /* 5 Principles */
@@ -974,6 +1059,28 @@ html[data-theme="high-contrast"] .role-cta-parent .role-cta-icon { color: #00000
   background: var(--primary);
   color: var(--primary-contrast);
   border-color: var(--primary);
+}
+html:not([data-theme="high-contrast"]) .chip[data-lib-role="teacher"]:hover,
+html:not([data-theme="high-contrast"]) .chip[data-aud="teacher"]:hover {
+  border-color: var(--teacher-accent);
+  color: var(--teacher-accent);
+}
+html:not([data-theme="high-contrast"]) .chip[data-lib-role="teacher"][aria-pressed="true"],
+html:not([data-theme="high-contrast"]) .chip[data-aud="teacher"][aria-pressed="true"] {
+  background: var(--teacher-accent);
+  border-color: var(--teacher-accent);
+  color: #FFFFFF;
+}
+html:not([data-theme="high-contrast"]) .chip[data-lib-role="parent"]:hover,
+html:not([data-theme="high-contrast"]) .chip[data-aud="parent"]:hover {
+  border-color: var(--parent-accent);
+  color: var(--parent-accent);
+}
+html:not([data-theme="high-contrast"]) .chip[data-lib-role="parent"][aria-pressed="true"],
+html:not([data-theme="high-contrast"]) .chip[data-aud="parent"][aria-pressed="true"] {
+  background: var(--parent-accent);
+  border-color: var(--parent-accent);
+  color: #FFFFFF;
 }
 .chip-sm {
   min-height: 40px;
@@ -2098,6 +2205,9 @@ html[data-theme="high-contrast"] .subject-tab[aria-selected="true"] {
   padding: 0.9rem 1.15rem;
 }
 .subject-focus-banner strong { color: var(--text-main); }
+html[data-theme="high-contrast"] .subject-focus-banner {
+  border-left-color: #FFE600;
+}
 
 .stage-grid {
   display: grid;
@@ -2195,8 +2305,8 @@ html[data-theme="high-contrast"] .subject-tab[aria-selected="true"] {
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.5rem;
-  background: #F0F9FF;
-  border: 1.5px solid #7DD3FC;
+  background: #F0FDF4;
+  border: 1.5px solid #86EFAC;
   border-radius: var(--radius-sm);
   padding: 0.85rem 1rem;
   margin-bottom: 0.85rem;
@@ -2204,13 +2314,13 @@ html[data-theme="high-contrast"] .subject-tab[aria-selected="true"] {
 .dict-sheet-section {
   background: #F8FAFC;
   border: 1px solid #CBD5E1;
-  border-left: 4px solid #0277BD;
+  border-left: 4px solid #15803D;
   border-radius: var(--radius-sm);
   padding: 0.85rem 1rem;
   margin-bottom: 0.85rem;
 }
 .dict-sheet-section h4 {
-  color: #0277BD;
+  color: #15803D;
   margin: 0 0 0.45rem;
   font-size: 0.96rem;
 }
@@ -2361,7 +2471,7 @@ html[data-theme="high-contrast"] .crisis-btn[aria-pressed="true"] .crisis-btn-ta
 }
 .crisis-pocket-card {
   border: 1.5px dashed #475569;
-  border-top: 4px solid var(--sc-color, #0277BD);
+  border-top: 4px solid var(--sc-color, #15803D);
   border-radius: 8px;
   padding: 4mm;
   background: #FFFFFF;
@@ -2509,6 +2619,30 @@ html[data-theme="high-contrast"] .crisis-btn[aria-pressed="true"] .crisis-btn-ta
     font-weight: 700;
     background: var(--primary-tint);
     box-shadow: inset 0 3px 0 var(--primary);
+  }
+  html:not([data-theme="high-contrast"])[data-role="teacher"] .mobile-nav-link[aria-current="page"] {
+    color: var(--teacher-accent);
+    background: var(--teacher-tint);
+    box-shadow: inset 0 3px 0 var(--teacher-accent);
+  }
+  html:not([data-theme="high-contrast"])[data-role="parent"] .mobile-nav-link[aria-current="page"] {
+    color: var(--parent-accent);
+    background: var(--parent-tint);
+    box-shadow: inset 0 3px 0 var(--parent-accent);
+  }
+  html:not([data-theme="high-contrast"]) .mobile-nav-link[data-nav="teacher"]:hover,
+  html:not([data-theme="high-contrast"]) .mobile-nav-link[data-nav="teacher"][aria-current="page"],
+  html:not([data-theme="high-contrast"])[data-role] .mobile-nav-link[data-nav="teacher"][aria-current="page"] {
+    color: var(--teacher-accent);
+    background: var(--teacher-tint);
+    box-shadow: inset 0 3px 0 var(--teacher-accent);
+  }
+  html:not([data-theme="high-contrast"]) .mobile-nav-link[data-nav="parent"]:hover,
+  html:not([data-theme="high-contrast"]) .mobile-nav-link[data-nav="parent"][aria-current="page"],
+  html:not([data-theme="high-contrast"])[data-role] .mobile-nav-link[data-nav="parent"][aria-current="page"] {
+    color: var(--parent-accent);
+    background: var(--parent-tint);
+    box-shadow: inset 0 3px 0 var(--parent-accent);
   }
   .mobile-nav-icon {
     width: 21px;

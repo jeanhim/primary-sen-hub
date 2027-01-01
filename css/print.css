@@ -231,7 +231,7 @@
     left: 0;
     top: 0;
     width: 100% !important;
-    border: 1.5px solid #0277BD !important;
+    border: 1.5px solid #15803D !important;
     padding: 8mm !important;
     background: #FFFFFF !important;
   }
@@ -248,7 +248,7 @@
     width: 100% !important;
     padding: 8mm !important;
     background: #FFFFFF !important;
-    border: 2px solid #0277BD !important;
+    border: 2px solid #15803D !important;
   }
 
   /* 4-Up Crisis Pocket Cards (A4 2x2) */
@@ -277,7 +277,7 @@
     width: 100% !important;
     padding: 8mm !important;
     background: #FFFFFF !important;
-    border: 2px solid #0277BD !important;
+    border: 2px solid #15803D !important;
   }
   body[data-print-mode="abc-a4"] .profile-sheet-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -296,7 +296,7 @@
     width: 100% !important;
     padding: 10mm !important;
     background: #FFFFFF !important;
-    border: 2px solid #0277BD !important;
+    border: 2px solid var(--sheet-accent, #15803D) !important;
   }
   body[data-print-mode="comm-prep-a4"] .profile-sheet-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -325,6 +325,6 @@
     width: 100% !important;
     padding: 8mm !important;
     background: #FFFFFF !important;
-    border: 2px solid #0277BD !important;
+    border: 2px solid #15803D !important;
   }
 }

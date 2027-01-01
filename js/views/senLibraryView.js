@@ -265,7 +265,7 @@ function renderLibraryList(container, ctx) {
 
       <div class="results-meta">
         <span>顯示 <strong>${filtered.length}</strong> / ${categories.length} 個類別${selectedGrade !== 'all' ? ` · 年級：${escapeHtml(selectedGrade)}` : ''}</span>
-        ${state.role === 'teacher' ? '<span class="badge badge-tier">教師視角優先顯示</span>' : state.role === 'parent' ? '<span class="badge badge-exempt">家長視角優先顯示</span>' : ''}
+        ${state.role === 'teacher' ? '<span class="badge badge-teacher">教師視角優先顯示</span>' : state.role === 'parent' ? '<span class="badge badge-parent">家長視角優先顯示</span>' : ''}
       </div>
 
       ${renderCardsHtml(filtered)}
@@ -410,11 +410,11 @@ function renderCategoryDetail(container, ctx, cat) {
       <!-- 概覽與優勢 -->
       <section class="detail-tab-panel" data-print-title="概覽與優勢" ${activeTab !== 'overview' ? 'hidden' : ''}>
         <div class="grid-2 mb-2">
-          <div class="card">
+          <div class="card role-card-teacher">
             <h3 style="color:var(--teacher-accent);">${getIconSvg('teacher')} 給教師的重點概述</h3>
             <p style="margin:0;">${escapeHtml(cat.summaryForTeacher)}</p>
           </div>
-          <div class="card">
+          <div class="card role-card-parent">
             <h3 style="color:var(--parent-accent);">${getIconSvg('home')} 給家長的溫和說明</h3>
             <p style="margin:0;">${escapeHtml(cat.summaryForParent)}</p>
           </div>
