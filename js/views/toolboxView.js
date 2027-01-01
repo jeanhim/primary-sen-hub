@@ -50,6 +50,7 @@ export function renderToolboxView(container, ctx) {
         </div>
         <div class="flex-wrap-gap">
           <a href="#teacher/subject" class="btn btn-outline btn-sm">${getIconSvg('layers')}學科分層調適</a>
+          <a href="#teacher/activities" class="btn btn-outline btn-sm">${getIconSvg('trophy')}全校活動共融</a>
           <a href="#teacher/dictation" class="btn btn-outline btn-sm">${getIconSvg('edit')}默書生成器</a>
           <a href="#teacher/crisis" class="btn btn-primary btn-sm">${getIconSvg('bolt')}30 秒應對卡</a>
         </div>

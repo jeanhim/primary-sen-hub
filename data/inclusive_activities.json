@@ -1,0 +1,405 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2027-01",
+  "complianceNotice": "本非學術與全校活動共融實務指引僅供活動籌備、帶隊及安全支援參考，嚴守零學生個人資料（Zero PII）原則。活動共融預案單只可填寫活動名稱、日期、場地及帶隊人員分工，絕勿輸入學生全名、身分證號碼、學號或詳細醫療診斷。",
+  "stages": [
+    { "id": "pre_activity", "labelZh": "事前準備與場地勘察" },
+    { "id": "during_activity", "labelZh": "現場安全與共融參與" },
+    { "id": "contingency", "labelZh": "突發緩衝與降溫預案" }
+  ],
+  "venues": [
+    {
+      "id": "pe_sports_day",
+      "nameZh": "體育課與陸運會／運動日",
+      "nameEn": "PE & Sports Day",
+      "themeColor": "#EA580C",
+      "icon": "trophy",
+      "summary": "特別加厚涵蓋熱身排隊、球類與跳繩器材調適、跑道視覺／聽覺訊號、肢障及長期病患安全角色、陸運會看台感官緩衝及體育評核豁免合規。",
+      "safetyAlerts": [
+        "【醫療禁忌必核對】進行劇烈跑動、球類或陸運會競賽前，科任及當值老師須透過校內保密檔案核實學生心臟、哮喘、關節或癲癇等醫療指引，切勿公開點名或強迫勉強作賽。",
+        "【聽覺與視覺安全紅線】不可單靠哨聲或口頭起跑指令；聽障學生須配視覺揮旗／舉手訊號，視障或空間感弱學生須淨空跑道雜物並安排明確防撞保護。",
+        "【評核與豁免合規】體育技能若涉改動標準或個別豁免，須按校本個案會議與家長同意書處理（不可自行口頭免考）；如屬呈分試豁免須依法填報教育局學位分配組並於成績表註明。"
+      ]
+    },
+    {
+      "id": "visual_arts",
+      "nameZh": "視藝與手工課",
+      "nameEn": "Visual Arts & Crafts",
+      "themeColor": "#9333EA",
+      "icon": "palette",
+      "summary": "照顧小手肌控制、工具使用安全、ASD 觸覺抗拒顏料或膠水，以及完美主義撕畫焦慮，保留創作樂趣與自我表達。",
+      "safetyAlerts": [
+        "【尖銳工具與化學安全】使用剪刀、美工刀、熱熔膠或清潔溶劑時，衝動控制較弱或小手肌協調差學生須提前改用安全輔助工具並安排視線可及位置。",
+        "【觸覺敏感與過敏確認】部分顏料、泥膠、白膠漿可能觸發極度感官抗拒或皮膚敏感；切忌強迫徒手接觸黏稠物料。"
+      ]
+    },
+    {
+      "id": "music_assembly",
+      "nameZh": "音樂課與禮堂早會／集會",
+      "nameEn": "Music & School Assembly",
+      "themeColor": "#0284C7",
+      "icon": "music",
+      "summary": "兼顧聽障學生的節拍視覺輔助、ASD／焦慮學生的禮堂廣播與強光過載保護，以及靠邊緩衝離場安排。",
+      "safetyAlerts": [
+        "【聲學與突發廣播紅線】火警鐘、高分貝音響或拍掌起鬨容易引發 ASD 及焦慮學生驚恐崩潰；預先知會有大型音響活動的班級應準備邊位座位與降噪耳筒。",
+        "【臨時改動必寫視覺提示】集會或音樂評估的任何臨時指示，絕不可只作廣播口頭宣布，須同步於螢幕／提示牌清晰顯示，照顧聽障及工作記憶弱學生。"
+      ]
+    },
+    {
+      "id": "outing_lwl",
+      "nameZh": "學校旅行／全方位學習日／戶外參觀",
+      "nameEn": "School Outing & Life-wide Learning",
+      "themeColor": "#059669",
+      "icon": "bus",
+      "summary": "透過乘車與行程視覺預告、雙人點名防走失分工、輪椅及無障礙設施預勘，讓所有學生安全安心投入校外學習。",
+      "safetyAlerts": [
+        "【防走失與雙人點名紅線】每次上落旅遊巴、轉場或去洗手間前必須由兩位教職員交叉點名（切忌單靠班長口報）；為易分心或情緒離隊學生預設明確跟隨成人。",
+        "【無障礙與應急勘察】出發前必須實地或致電確認斜道、升降機、無障礙洗手間、陰涼休息區及鄰近急救點，避免輪椅或肢障生到場無法參與。"
+      ]
+    },
+    {
+      "id": "recess_lunch_dismissal",
+      "nameZh": "小息、午膳與放學排隊",
+      "nameEn": "Recess, Lunch & Dismissal",
+      "themeColor": "#0F766E",
+      "icon": "clock",
+      "summary": "在缺乏結構的自由時段提供「有事可做」的共融角、清晰的排隊與衝突緩衝機制，以及安全的放學交接動線。",
+      "safetyAlerts": [
+        "【放學交接安全紅線】衝動走動或溝通困難的學生於放學隊列、校車線及閘口須安排視覺定位並由成人核實接送，切忌讓學生自行折返課室尋物而脫離視線。",
+        "【午膳噎食與過敏注意】須留意校內保密紀錄中的吞嚥／食物過敏事項；情緒激動或哭泣期間切勿催促繼續進食或奔跑。"
+      ]
+    }
+  ],
+  "strategies": [
+    {
+      "id": "pe-01",
+      "venueId": "pe_sports_day",
+      "stage": "pre_activity",
+      "subTopic": "熱身與常規預告",
+      "senCategoryIds": ["asd", "idd", "adhd"],
+      "title": "操場／運動場「視覺站點圖」與規則預告",
+      "action": "出發到操場或陸運會前，在白板展示 4 格流程圖（集合線→熱身→活動項目→喝水休息），並預先指出洗手間、醫療站及安靜區位置，減少開放空間的失序焦慮。",
+      "zeroCostTip": "沒有彩色列印？用粉筆在操場地上畫出清楚圓圈／腳印，並讓學生用手勢覆述「紅線停、綠線行」。"
+    },
+    {
+      "id": "pe-02",
+      "venueId": "pe_sports_day",
+      "stage": "pre_activity",
+      "subTopic": "場地與防撞安全",
+      "senCategoryIds": ["vi", "pd", "hi"],
+      "title": "淨空動線與高對比邊線／起跑視覺標記",
+      "action": "開課或競賽前移開散落雪糕筒與水樽；以高對比顏色膠帶標示轉彎及停步線，並預先帶領視障／肢障學生沿安全動線行一次建立空間地圖。",
+      "zeroCostTip": "直接用老師攜帶的鮮色背心、雨傘或大紙箱作轉折點醒目標記，並在地面多貼兩條鮮色電線膠布。"
+    },
+    {
+      "id": "pe-03",
+      "venueId": "pe_sports_day",
+      "stage": "pre_activity",
+      "subTopic": "評核與豁免準備",
+      "senCategoryIds": ["pd", "vi", "hi", "mi"],
+      "title": "體育技能評核調適及陸運會參與意願預商",
+      "action": "學期初核實個別學生的體育技能調適／豁免方案與家長同意書，並事先與學生確認想參加「競賽／友誼體驗／非競賽服務崗位」哪一種形式。",
+      "zeroCostTip": "準備一張 3 選 1 簡易口頭選擇卡（參加比賽／組隊接力體驗／當小裁判計時員），保護學生自尊。"
+    },
+    {
+      "id": "pe-04",
+      "venueId": "pe_sports_day",
+      "stage": "during_activity",
+      "subTopic": "排隊與輪候管理",
+      "senCategoryIds": ["adhd", "asd", "idd"],
+      "title": "小隊並行＋「等待小任務」減低排隊衝突",
+      "action": "避免長龍久等（易誘發 ADHD 推撞或離隊），將全班分為 4–6 條短隊並行活動；等待輪候時給予明確小動作任務（如幫忙計數、拍手打氣、拿穩下一顆球）。",
+      "zeroCostTip": "在地面貼「第 1 位／預備位／等陣位」三個膠帶記號，清楚界定每人站立界線，免卻無謂爭位。"
+    },
+    {
+      "id": "pe-05",
+      "venueId": "pe_sports_day",
+      "stage": "during_activity",
+      "subTopic": "球類與跳繩器材調適",
+      "senCategoryIds": ["pd", "spld", "vi", "idd"],
+      "title": "輕量／慢速／響聲器材分層選擇",
+      "action": "接傳球改用較大、柔軟且速度慢的海綿球、氣球或絲巾；跳繩困難者先於地面擺平繩索練跨越／節奏跳；視障學生可用鮮色球或鈴鐺球並縮短傳接距離。",
+      "zeroCostTip": "暫無海綿球？用氣球或將報紙搓實再用寬膠紙包成輕身大紙球，既不痛手又方便成功接到。"
+    },
+    {
+      "id": "pe-06",
+      "venueId": "pe_sports_day",
+      "stage": "during_activity",
+      "subTopic": "聽障與專注指令訊號",
+      "senCategoryIds": ["hi", "adhd", "sli"],
+      "title": "「哨聲＋舉旗／手勢」雙軌起跑與停頓訊號",
+      "action": "每次發出開始、停步或換場指令時，同時配合明顯視覺手勢（舉高紅／綠旗或雙手交叉示意停），並站在面向學生且不背光的位置簡短示範。",
+      "zeroCostTip": "沒有旗幟？用鮮紅色／鮮綠色文件夾或體育背心高舉代替，並提前約定「舉起手＝即刻停下來望老師」。"
+    },
+    {
+      "id": "pe-07",
+      "venueId": "pe_sports_day",
+      "stage": "during_activity",
+      "subTopic": "肢障與長期病患共融角色",
+      "senCategoryIds": ["pd", "mi", "vi"],
+      "title": "陸運會「榮譽共融團隊崗位」與規則微調",
+      "action": "若學生不便劇烈奔跑或使用輪椅／助行器，可獲邀擔任正式計時員、起點揮旗手、衝線記錄員、打氣領袖或參加調適距程接力，確保享有同等團隊歸屬感。",
+      "zeroCostTip": "用貼紙自製「官方小助手／計時員」胸牌，配合簡單計時表或畫正字記錄板，學生投入感大增。"
+    },
+    {
+      "id": "pe-08",
+      "venueId": "pe_sports_day",
+      "stage": "contingency",
+      "subTopic": "陸運會看台感官緩衝",
+      "senCategoryIds": ["asd", "mi", "hi"],
+      "title": "看台邊位、降噪保護與「10 分鐘安靜站」",
+      "action": "陸運會廣播聲浪與人流極易造成感官過載；安排學生坐於看台靠走道及陰涼邊位、容許配戴降噪耳筒或太陽眼鏡，並指派一位教職員輪值支援「安靜休息角」。",
+      "zeroCostTip": "用運動場有蓋通道或看台角落擺放 2 張摺凳及一杯水作臨時「補給站」，容許學生自主申請抖 5 分鐘。"
+    },
+    {
+      "id": "pe-09",
+      "venueId": "pe_sports_day",
+      "stage": "contingency",
+      "subTopic": "體能疲勞、中暑與挫敗緩衝",
+      "senCategoryIds": ["pd", "mi", "asd", "2e"],
+      "title": "分段休息暗號與「重參與不重名次」收尾",
+      "action": "約定「覺得氣喘／腳攰／好熱即舉手比 OK 或『休』手勢」，立即安排飲水降溫且絕不扣分；遇輸掉比賽大哭或完美主義崩潰，先帶到陰涼處肯定其完成勇氣。",
+      "zeroCostTip": "備好濕毛巾／紙巾降溫與小紙杯；課尾讚賞具體努力（如「今日你堅持跑畢全段兼幫隊友打氣！」）。"
+    },
+    {
+      "id": "va-01",
+      "venueId": "visual_arts",
+      "stage": "pre_activity",
+      "subTopic": "輔具與空間準備",
+      "senCategoryIds": ["pd", "spld", "vi"],
+      "title": "預備安全彈簧剪、粗柄畫筆與防滑墊",
+      "action": "課前檢查有否小手肌吃力學生，預先準備粗柄蠟筆／水彩筆、彈簧剪刀及寬版紙膠帶固定畫紙於桌面，減少畫紙滑走引致的挫敗與歪線。",
+      "zeroCostTip": "沒有粗柄筆？將廚房紙巾或泡棉條用橡筋捲在普通畫筆／鉛筆桿上，立即加粗易握！"
+    },
+    {
+      "id": "va-02",
+      "venueId": "visual_arts",
+      "stage": "pre_activity",
+      "subTopic": "步驟視覺拆解",
+      "senCategoryIds": ["idd", "asd", "adhd"],
+      "title": "展示 3 格「完成步驟範例版」",
+      "action": "將整個手工／繪畫流程拆成 3–4 個可視化半成品（如①畫輪廓→②剪形狀→③貼裝飾），置於黑板中央供學生隨時對照進度。",
+      "zeroCostTip": "用手機即時拍下老師示範每一步的相片，投影在課室螢幕並加上大號數字 ①②③。"
+    },
+    {
+      "id": "va-03",
+      "venueId": "visual_arts",
+      "stage": "during_activity",
+      "subTopic": "觸覺敏感替代方案",
+      "senCategoryIds": ["asd", "mi"],
+      "title": "抗拒濕黏顏料／白膠漿之乾媒材替代",
+      "action": "容許對手指黏膩極度敏感的學生戴上一次性手套，或改用棉棒、海綿印章、膠水棒及乾粉彩／貼紙拼貼完成相同創作主題，重點放在構圖與創意。",
+      "zeroCostTip": "把膠水裝入細口筆筒或用舊雪條棍沾取，並在桌邊放一條微濕抹手毛巾令學生倍感安心。"
+    },
+    {
+      "id": "va-04",
+      "venueId": "visual_arts",
+      "stage": "during_activity",
+      "subTopic": "創意延伸與去繁就簡",
+      "senCategoryIds": ["2e", "idd", "pd"],
+      "title": "保留開放創作空間＋基礎輪廓模板並行",
+      "action": "基礎支援組可選用已印好淺色參考輪廓的畫紙減輕起稿焦慮；熱愛細節與構想的 2E 學生則給予空白畫紙及額外立體／回收物料盡展創意。",
+      "zeroCostTip": "用鉛筆輕輕點出 3–4 個定位小點（不畫死整個形狀），讓學生自行連點創作兼保成功感。"
+    },
+    {
+      "id": "va-05",
+      "venueId": "visual_arts",
+      "stage": "contingency",
+      "subTopic": "完美主義撕畫降壓",
+      "senCategoryIds": ["2e", "asd", "mi"],
+      "title": "「錯一筆變創意」急救法與備用紙張",
+      "action": "當學生因畫歪或滴到顏料而崩潰欲撕畫時，保持平和先給一張紙巾吸乾，示範如何將污漬變成一朵花、樹葉或小動物，必要時提供貼紙遮蓋或重新給予新紙。",
+      "zeroCostTip": "事前約定「老師袋度永遠有後備紙，唔小心畫錯可以變新設計或貼張色紙覆蓋」，降低焦慮。"
+    },
+    {
+      "id": "va-06",
+      "venueId": "visual_arts",
+      "stage": "contingency",
+      "subTopic": "收拾與洗手過渡",
+      "senCategoryIds": ["adhd", "asd", "pd"],
+      "title": "提早 8 分鐘「分段執拾倒數」與免擠擁洗手",
+      "action": "視藝課收拾最易混亂；提早 8 分鐘響鈴並分批指派角色（收筆組／抹枱組／作品晾乾組），讓感官敏感生優先或稍後錯峰到洗手盆清洗。",
+      "zeroCostTip": "在白板畫上 1 隻大鬧鐘寫下「5 分鐘後停筆收拾」，並提供濕紙巾供學生先於座位抹乾雙手。"
+    },
+    {
+      "id": "mu-01",
+      "venueId": "music_assembly",
+      "stage": "pre_activity",
+      "subTopic": "座位與聲源配置",
+      "senCategoryIds": ["hi", "asd", "pd"],
+      "title": "靠邊緩衝位與聽障近聲源無背光座位",
+      "action": "聽障學生安排坐於面對指揮／老師及喇叭斜前方且光線明亮的位置（避免強光背窗）；ASD 或易焦慮學生安排靠邊走廊位，方便安靜暫離。",
+      "zeroCostTip": "在禮堂座位表固定一個靠邊「呼吸位」，無須當眾解釋，學生需要時點頭即可短暫退後兩步。"
+    },
+    {
+      "id": "mu-02",
+      "venueId": "music_assembly",
+      "stage": "pre_activity",
+      "subTopic": "大型聲響預告",
+      "senCategoryIds": ["asd", "mi", "hi"],
+      "title": "禮堂早會／慶典「拍掌與音響預告卡」",
+      "action": "進行頒獎禮、音樂劇或火警演習等嘈雜集會前，由班主任提前告知大約時長、何時會響喇叭／全場拍掌，並讓學生預先帶備降噪耳筒。",
+      "zeroCostTip": "教導學生如無耳筒可於大聲拍掌時輕輕掩耳或採用「手掌無聲搖手拍手（Silent Clap）」。"
+    },
+    {
+      "id": "mu-03",
+      "venueId": "music_assembly",
+      "stage": "during_activity",
+      "subTopic": "聽障節拍視覺輔助",
+      "senCategoryIds": ["hi", "spld", "idd"],
+      "title": "視覺拍子棒、大字歌詞與震動節奏體驗",
+      "action": "教唱或合奏時同步投影大字歌詞並以指標逐句跟隨；配合清晰手臂揮拍、身體搖擺或輕拍桌面傳遞震動節奏，助聽障及讀字困難生跟上音樂。",
+      "zeroCostTip": "讓學生一隻手輕放於木枱／敲擊樂箱上感受低音節拍震動，並用色塊標示簡譜每小節首拍。"
+    },
+    {
+      "id": "mu-04",
+      "venueId": "music_assembly",
+      "stage": "during_activity",
+      "subTopic": "樂器與小手肌調適",
+      "senCategoryIds": ["pd", "sli", "idd"],
+      "title": "替代敲擊樂器與平等合唱評核",
+      "action": "吹奏牧童笛或按鍵吃力者，可改配大柄沙槌、腕鈴或木魚參與節奏合奏；對口吃或發聲困難生，重視節拍準確與投入態度而非單一音量大小。",
+      "zeroCostTip": "沒有腕鈴？用橡筋將小鈴鐺或兩粒塑膠瓶蓋固定於手背／腳踝套環，輕晃即可發聲參與！"
+    },
+    {
+      "id": "mu-05",
+      "venueId": "music_assembly",
+      "stage": "contingency",
+      "subTopic": "禮堂感官過載離場",
+      "senCategoryIds": ["asd", "mi"],
+      "title": "約定「無聲離場手勢」與後方冷靜緩衝區",
+      "action": "事前與學生及助教約定一個低調手勢（如輕拍胸口或遞出藍色小卡），代表聲響過大需陪同到禮堂門外安靜角落平復 3–5 分鐘，切忌強留現場。",
+      "zeroCostTip": "直接剪一張藍色卡紙放於學生校服袋，只需舉起無須在肅靜早會中開口說話。"
+    },
+    {
+      "id": "mu-06",
+      "venueId": "music_assembly",
+      "stage": "contingency",
+      "subTopic": "集會久坐專注調適",
+      "senCategoryIds": ["adhd", "pd", "idd"],
+      "title": "靜音手部安神小物與合法微活動任務",
+      "action": "長達 30 分鐘以上的集會容許極易扭動的學生握持靜音壓力球或擔任派場刊／整理麥克風小助手，減低離座騷擾鄰座的衝動。",
+      "zeroCostTip": "將一塊軟身膠擦或折好的棉質手帕放於手中輕捏，完全靜音又能提供穩定觸覺安撫。"
+    },
+    {
+      "id": "out-01",
+      "venueId": "outing_lwl",
+      "stage": "pre_activity",
+      "subTopic": "視覺行程預告",
+      "senCategoryIds": ["asd", "mi", "idd"],
+      "title": "出發前「一頁圖文路線與返校時間單」",
+      "action": "出行前數天派發配相片流程單（幾點集合→坐邊款車→去邊幾個站→邊度食嘢／去廁所→幾點幾分返學校），與家長共同先看一次消除未知恐懼。",
+      "zeroCostTip": "直接將目的地網頁地圖與實景相片貼在一張黑白紙上印製，學生自己用螢光筆沿線剔除已完成站點。"
+    },
+    {
+      "id": "out-02",
+      "venueId": "outing_lwl",
+      "stage": "pre_activity",
+      "subTopic": "無障礙設施勘察",
+      "senCategoryIds": ["pd", "vi"],
+      "title": "事前確認斜道、輪椅位、洗手間與休息點",
+      "action": "落實旅遊巴輪椅上落或低地台安排、核實場地升降機運作、無障礙洗手間鎖匙與陰涼長椅位置；並預留足夠慢行及休息時間。",
+      "zeroCostTip": "致電場地查詢當日有否工程封閉通道，並準備 1 個輕便摺疊座墊供體力弱學生隨時坐下休息。"
+    },
+    {
+      "id": "out-03",
+      "venueId": "outing_lwl",
+      "stage": "during_activity",
+      "subTopic": "防走失與雙人清點",
+      "senCategoryIds": ["adhd", "idd", "asd"],
+      "title": "鮮色辨識＋「夾心隊形」與雙人交叉點名",
+      "action": "每次上落車及轉場均由前後兩位教職員交叉點名；易分心或衝動跑走的學生安排於「老師前／後夾心位置」，並確認攜帶學校聯絡牌（無個人私隱）。",
+      "zeroCostTip": "為全組學生於手腕或書包綁上同一色絲帶／貼紙，於人多景點一眼辨認，免卻大聲叫學生全名。"
+    },
+    {
+      "id": "out-04",
+      "venueId": "outing_lwl",
+      "stage": "during_activity",
+      "subTopic": "旅遊巴與陌生感官",
+      "senCategoryIds": ["asd", "mi", "pd"],
+      "title": "前排減暈車座位與靜音安撫袋",
+      "action": "安排易焦慮、暈車或服藥易疲勞的學生坐旅遊巴較前且靠窗／靠老師位置，備妥降噪耳筒、水樽及嘔吐袋，並提前說明預計車程分鐘數。",
+      "zeroCostTip": "用手機計時器或讓學生數算經過幾條隧道／幾個站，把漫長車程具體化。"
+    },
+    {
+      "id": "out-05",
+      "venueId": "outing_lwl",
+      "stage": "contingency",
+      "subTopic": "失散與突發情緒應急",
+      "senCategoryIds": ["asd", "idd", "adhd", "mi"],
+      "title": "預設「一級急救與安靜會合點」",
+      "action": "開團前於隨團教師通訊群組鎖定 1 個顯眼陰涼會合點及 1 位後備支援老師；一旦學生情緒崩潰需停步，由後備老師一對一安撫，其餘同學照常安全行進。",
+      "zeroCostTip": "教導全班：「如果唔小心搵唔到同學，企喺原地望實大樹／保安亭，絕對唔好自己跑周圍搵。」"
+    },
+    {
+      "id": "out-06",
+      "venueId": "outing_lwl",
+      "stage": "contingency",
+      "subTopic": "天氣突變與臨時改行程",
+      "senCategoryIds": ["asd", "pd", "mi"],
+      "title": "落雨／延誤備案「即時視覺改版通知」",
+      "action": "遇突然下雨、交通擠塞或展館關閉，立即用簡單短句向學生解釋「因落雨，改去室內展廳，返學時間一樣」，避免無聲改動觸發焦慮哭鬧。",
+      "zeroCostTip": "隨身帶一支白板筆與過膠空白卡，臨時寫下「舊行程 ✗ → 新行程 ✓」即刻清晰展示！"
+    },
+    {
+      "id": "rl-01",
+      "venueId": "recess_lunch_dismissal",
+      "stage": "pre_activity",
+      "subTopic": "結構化小息環境",
+      "senCategoryIds": ["asd", "idd", "mi"],
+      "title": "設置「安靜共融小息角」與清晰活動選項",
+      "action": "自由小息對不擅社交或怕嘈學生特別難捱；在校內圖書館或固定課室開放安靜棋類、畫畫或閱讀任務卡，讓學生有安全有尊嚴的去處。",
+      "zeroCostTip": "在課室一角放 2 套 UNO／砌圖／填色紙並貼上「靜音小息站」，零額外開支即能建立友善角落。"
+    },
+    {
+      "id": "rl-02",
+      "venueId": "recess_lunch_dismissal",
+      "stage": "pre_activity",
+      "subTopic": "放學交接動線設計",
+      "senCategoryIds": ["adhd", "idd", "vi", "pd"],
+      "title": "分流排隊地標與「漏帶嘢不折返」安全規則",
+      "action": "放學隊伍按校車／步行／安親清晰以顏色區分；若學生發現漏帶課本，必須先由成人記低及陪同，嚴禁自行逆流跑回樓上課室。",
+      "zeroCostTip": "使用舊彩色卡紙貼於雨傘架或柱子上作集合顏色旗，大幅減少排錯隊混亂。"
+    },
+    {
+      "id": "rl-03",
+      "venueId": "recess_lunch_dismissal",
+      "stage": "during_activity",
+      "subTopic": "小息朋輩互動鷹架",
+      "senCategoryIds": ["asd", "sli", "idd"],
+      "title": "配對「小息友善大使」與簡單開場句提示",
+      "action": "訓練具包容力的高小或同班同學擔任友善大使，帶頭邀請有需要的同學參與簡單規則明確的遊戲（如拋豆袋、猜謎語、桌面棋類）。",
+      "zeroCostTip": "只用 2 句標準開場練習：「可唔可以一齊玩？」與「到你啦！」，降低社交焦慮。"
+    },
+    {
+      "id": "rl-04",
+      "venueId": "recess_lunch_dismissal",
+      "stage": "during_activity",
+      "subTopic": "午膳自理與感官協助",
+      "senCategoryIds": ["pd", "idd", "asd"],
+      "title": "午膳排隊錯峰、防滑輔助與寧靜進食區",
+      "action": "手部協調弱或用輪椅學生可提早 3 分鐘領餐免被推撞，備粗柄餐具或防滑墊；對食物氣味／咀嚼聲極敏感學生安排較少擁擠的座位。",
+      "zeroCostTip": "開飯盒前提供一隻濕紙巾墊在飯盒底，既防滑動又方便即刻清潔桌面。"
+    },
+    {
+      "id": "rl-05",
+      "venueId": "recess_lunch_dismissal",
+      "stage": "contingency",
+      "subTopic": "小息衝突即時緩衝",
+      "senCategoryIds": ["asd", "adhd", "mi", "idd"],
+      "title": "當值老師「30 秒冷靜線」＋稍後釐清",
+      "action": "自由時段起衝突時，先安全分隔雙方並給予 1 分鐘喝水／深呼吸，避免於吵雜操場即場大聲審訊；待回課室後再以簡單畫圖釐清誤解。",
+      "zeroCostTip": "當值老師隨身帶一本便利貼，先幫雙方寫下各自重點，承諾「返課室我公平聽你講」，立即降溫。"
+    },
+    {
+      "id": "rl-06",
+      "venueId": "recess_lunch_dismissal",
+      "stage": "contingency",
+      "subTopic": "衝動推撞與過渡遲到",
+      "senCategoryIds": ["adhd", "asd", "pd"],
+      "title": "響鈴前 2 分鐘「收心提示」與緩衝進班",
+      "action": "由嘈雜興奮的小息瞬間轉回安靜課堂最易失控；於鐘響前 2 分鐘舉牌提示「去廁所＋飲水＋準備排隊」，並以讚賞安靜首排帶動整班降溫。",
+      "zeroCostTip": "用雙手高舉「2」字默數或輕拍三下節奏，取代尖叫喊「靜啲」更有效！"
+    }
+  ]
+}

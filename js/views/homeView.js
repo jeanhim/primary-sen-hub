@@ -51,7 +51,7 @@ export function renderHomeView(container, ctx) {
         <button type="button" class="role-cta-card role-cta-teacher" id="home-btn-teacher">
           <span class="role-cta-icon">${getIconSvg('teacher')}</span>
           <span class="role-cta-title">我是教師</span>
-          <p class="role-cta-desc">1 分鐘直達中／英／數／人文／科學分層調適、默書調適生成器、30 秒突發應對卡、家校面談話術庫及評估合規工具。</p>
+          <p class="role-cta-desc">三大任務主軸：日常教學與活動（含體育／視藝／旅行共融）、行為與家校溝通話術庫，以及評估合規工具。</p>
           <span class="role-cta-arrow">進入教師專業專區 ${getIconSvg('arrow-right')}</span>
         </button>
 
@@ -102,6 +102,10 @@ export function renderHomeView(container, ctx) {
         </div>
       </div>
       <div class="grid-3">
+        <a href="#teacher/activities" class="tool-mini-card">
+          <strong>${getIconSvg('trophy')} 非學術與全校活動共融（5 大場景）</strong>
+          <span>涵蓋體育課與陸運會、視藝、音樂集會、旅行及小息午膳，附安全紅線與零成本貼士。</span>
+        </a>
         <a href="#teacher/subject" class="tool-mini-card">
           <strong>${getIconSvg('layers')} 學科分層調適（5 科）</strong>
           <span>涵蓋中、英、數、小學人文科及科學科，勾選即匯出 A4 備課單或複製純文字。</span>
@@ -113,10 +117,6 @@ export function renderHomeView(container, ctx) {
         <a href="#teacher/crisis" class="tool-mini-card">
           <strong>${getIconSvg('bolt')} 課堂突發 30 秒應對卡</strong>
           <span>9 大高頻場景粵語金句秒讀，附 A4 一頁 4 張小卡與無 PII ABC 速記表。</span>
-        </a>
-        <a href="#tools/iceberg" class="tool-mini-card">
-          <strong>${getIconSvg('compass')} 冰山原則策略配對器</strong>
-          <span>由 40 個可見表徵探索水面下可能成因，即時配對對應類別與第一層策略。</span>
         </a>
         <a href="#tools/profile" class="tool-mini-card">
           <strong>${getIconSvg('users')} 一頁檔案（One Page Profile）</strong>

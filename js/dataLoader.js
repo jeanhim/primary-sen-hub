@@ -53,7 +53,8 @@ const DATA_FILES = [
   { key: 'assessmentRules', path: './data/assessment_rules.json' },
   { key: 'resourcesData', path: './data/resources_links.json' },
   { key: 'teacherToolkits', path: './data/teacher_toolkits.json' },
-  { key: 'communicationScripts', path: './data/communication_scripts.json' }
+  { key: 'communicationScripts', path: './data/communication_scripts.json' },
+  { key: 'inclusiveActivities', path: './data/inclusive_activities.json' }
 ];
 
 async function fetchJson(path) {
@@ -145,6 +146,11 @@ export async function loadAllData() {
     parentScriptById.set(ps.id, ps);
   }
 
+  const venueById = new Map();
+  for (const vn of store.inclusiveActivities?.venues || []) {
+    venueById.set(vn.id, vn);
+  }
+
   return {
     ...store,
     categoryById,
@@ -157,6 +163,7 @@ export async function loadAllData() {
     crisisById,
     teacherScriptById,
     parentScriptById,
+    venueById,
     getSeaLabel(seaCategoryId) {
       if (SEA_CATEGORY_LABELS[seaCategoryId]) return SEA_CATEGORY_LABELS[seaCategoryId];
       if (seaTypeById.has(seaCategoryId)) return seaTypeById.get(seaCategoryId).nameZh;

@@ -1,87 +1,104 @@
 /**
- * teacherZoneView.js — 教師專業專區（雙主軸：課堂與功課實戰 ＋ 評估與考務合規）
- * Defaults to Classroom Practical axis (#teacher/subject) for 1-minute teacher access.
- * Group 1 — 課堂與功課實戰:
- *   - subject: 學科分層調適（中／英／數／小學人文科／小學科學科）
- *   - dictation: 默書調適方案生成器
- *   - crisis: 課堂突發 30 秒應對卡 ＋ 無 PII ABC 速記表
- * Group 2 — 評估與考務合規:
- *   - accommodations: 八大評估調適
- *   - reader: 讀卷員及電腦讀屏器守則
- *   - checklist: 擬卷無障礙 11 項互動核對表
- *   - calculator: 豁免試卷推算分數計算器與小一識別時間軸
+ * teacherZoneView.js — 教師專業專區（3 大任務主軸兩層精簡切換）
+ * Tier 1 Axis Pills:
+ *   1. teaching   — 日常教學與活動 (subject, dictation, activities)
+ *   2. support    — 行為・溝通與交接 (crisis, communication)
+ *   3. assessment — 評估與考務合規 (accommodations, reader, checklist, calculator)
+ * Preserves 100% backward compatibility with all existing #teacher/<tab> hash routes.
  */
 
 import { escapeHtml, escapeAttr, getIconSvg, renderAccommodationBadge, renderComplianceAlerts } from '../utils.js';
 import { renderPaperChecklist, renderProratedCalculator } from '../tools/assessmentTools.js';
 import { renderSubjectDifferentiation } from '../tools/subjectDifferentiation.js';
 import { renderDictationBuilder } from '../tools/dictationBuilder.js';
+import { renderInclusiveActivities } from '../tools/inclusiveActivities.js';
 import { renderClassroomCrisisCards } from '../tools/classroomCrisisCards.js';
 import { renderCommunicationScripts } from '../tools/communicationScripts.js';
 
-const PRACTICAL_TABS = [
-  { id: 'subject', label: '① 學科分層調適', icon: 'layers' },
-  { id: 'dictation', label: '② 默書調適生成器', icon: 'edit' },
-  { id: 'crisis', label: '③ 30 秒突發應對卡', icon: 'bolt' },
-  { id: 'communication', label: '④ 家校面談話術庫', icon: 'heart-handshake' }
+const AXES = [
+  {
+    id: 'teaching',
+    label: '日常教學與活動',
+    icon: 'layers',
+    tabs: [
+      { id: 'subject', label: '學科分層調適 (5 科)', icon: 'book-open' },
+      { id: 'dictation', label: '默書調適生成器', icon: 'edit' },
+      { id: 'activities', label: '非學術與全校活動共融', icon: 'trophy' }
+    ]
+  },
+  {
+    id: 'support',
+    label: '行為・溝通與交接',
+    icon: 'heart-handshake',
+    tabs: [
+      { id: 'crisis', label: '30 秒突發應對卡＋ABC 表', icon: 'bolt' },
+      { id: 'communication', label: '家校面談話術庫 (8 景)', icon: 'message-circle' }
+    ]
+  },
+  {
+    id: 'assessment',
+    label: '評估與考務合規',
+    icon: 'clipboard',
+    tabs: [
+      { id: 'accommodations', label: '八大評估調適', icon: 'shield' },
+      { id: 'reader', label: '讀卷與讀屏守則', icon: 'volume' },
+      { id: 'checklist', label: '擬卷 11 項核對', icon: 'check-circle' },
+      { id: 'calculator', label: '推算計分與時間軸', icon: 'calculator' }
+    ]
+  }
 ];
 
-const ASSESSMENT_TABS = [
-  { id: 'accommodations', label: '⑤ 八大評估調適' },
-  { id: 'reader', label: '⑥ 讀卷與讀屏守則' },
-  { id: 'checklist', label: '⑦ 擬卷 11 項核對' },
-  { id: 'calculator', label: '⑧ 推算計分與時間軸' }
-];
-
-const ALL_TABS = [...PRACTICAL_TABS, ...ASSESSMENT_TABS];
+function findAxisForTab(tabId) {
+  for (const ax of AXES) {
+    if (ax.tabs.some((t) => t.id === tabId)) return ax;
+  }
+  return AXES[0];
+}
 
 export function renderTeacherZoneView(container, ctx) {
   const { data, subRoute } = ctx;
   const rules = data.assessmentRules;
   const legal = rules.legalBasis || {};
-  let activeTab = ALL_TABS.some((t) => t.id === subRoute) ? subRoute : 'subject';
+
+  const initialAxis = findAxisForTab(subRoute);
+  let activeTab = initialAxis.tabs.some((t) => t.id === subRoute) ? subRoute : initialAxis.tabs[0].id;
   const expandedIds = new Set(['extra_time']);
 
-  function isAssessmentTab(id) {
-    return ASSESSMENT_TABS.some((t) => t.id === id);
-  }
-
   function render() {
+    const activeAxis = findAxisForTab(activeTab);
+
     container.innerHTML = `
       <div class="page-header no-print">
         <div class="page-header-copy">
           <h1>教師專業專區</h1>
-          <p class="page-subtitle">雙主軸設計：左邊「課堂與功課實戰」助你 1 分鐘備課、應對與面談；右邊完整保留「評估與考務合規」指引。</p>
+          <p class="page-subtitle">按教學現場任務分為三大主軸，先選主軸再選工具，手機與平板永遠清爽俐落。</p>
         </div>
         <div class="page-actions">
           <a href="#library" class="btn btn-outline btn-sm">${getIconSvg('book-open')}SEN 速查庫</a>
         </div>
       </div>
 
-      <nav class="teacher-nav-groups no-print" aria-label="教師專區雙主軸分頁">
-        <div class="teacher-nav-group">
-          <span class="teacher-group-label is-practical">課堂與功課實戰</span>
-          <div class="teacher-group-tabs" role="tablist" aria-label="課堂與功課實戰">
-            ${PRACTICAL_TABS.map((t) => `
-              <button type="button" class="subtab-btn" role="tab" data-tab="${escapeAttr(t.id)}" aria-selected="${activeTab === t.id}">
-                ${getIconSvg(t.icon)}${escapeHtml(t.label)}
-              </button>
-            `).join('')}
-          </div>
+      <nav class="teacher-axis-shell no-print" aria-label="教師專區三大任務主軸導覽">
+        <div class="teacher-axis-bar" role="tablist" aria-label="任務主軸">
+          ${AXES.map((ax) => `
+            <button type="button" class="teacher-axis-pill" role="tab" data-axis="${escapeAttr(ax.id)}" aria-selected="${activeAxis.id === ax.id}">
+              ${getIconSvg(ax.icon)}
+              <span>${escapeHtml(ax.label)}</span>
+              <span class="axis-count">${ax.tabs.length}</span>
+            </button>
+          `).join('')}
         </div>
-        <div class="teacher-nav-group">
-          <span class="teacher-group-label is-assessment">評估與考務合規</span>
-          <div class="teacher-group-tabs" role="tablist" aria-label="評估與考務合規">
-            ${ASSESSMENT_TABS.map((t) => `
-              <button type="button" class="subtab-btn" role="tab" data-tab="${escapeAttr(t.id)}" aria-selected="${activeTab === t.id}">
-                ${escapeHtml(t.label)}
-              </button>
-            `).join('')}
-          </div>
+
+        <div class="teacher-subtool-bar" role="tablist" aria-label="${escapeAttr(activeAxis.label)}工具">
+          ${activeAxis.tabs.map((t) => `
+            <button type="button" class="subtab-btn" role="tab" data-tab="${escapeAttr(t.id)}" aria-selected="${activeTab === t.id}">
+              ${getIconSvg(t.icon)}<span>${escapeHtml(t.label)}</span>
+            </button>
+          `).join('')}
         </div>
       </nav>
 
-      ${isAssessmentTab(activeTab) ? `
+      ${activeAxis.id === 'assessment' ? `
         <div class="legal-banner">
           <strong>法定依據：${escapeHtml(legal.ordinance || '')}</strong>
           <p>${escapeHtml(legal.corePrinciple || '')}</p>
@@ -97,6 +114,8 @@ export function renderTeacherZoneView(container, ctx) {
       renderSubjectDifferentiation(body, ctx);
     } else if (activeTab === 'dictation') {
       renderDictationBuilder(body, ctx);
+    } else if (activeTab === 'activities') {
+      renderInclusiveActivities(body, ctx);
     } else if (activeTab === 'crisis') {
       renderClassroomCrisisCards(body, ctx);
     } else if (activeTab === 'communication') {
@@ -285,6 +304,16 @@ export function renderTeacherZoneView(container, ctx) {
 
       renderProratedCalculator(body.querySelector('#teacher-calc-mount'), ctx);
     }
+
+    container.querySelectorAll('[data-axis]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const ax = AXES.find((a) => a.id === btn.dataset.axis);
+        if (!ax) return;
+        activeTab = ax.tabs[0].id;
+        window.history.replaceState(null, '', `#teacher/${activeTab}`);
+        render();
+      });
+    });
 
     container.querySelectorAll('[data-tab]').forEach((btn) => {
       btn.addEventListener('click', () => {
