@@ -41,6 +41,20 @@ export function renderToolboxView(container, ctx) {
     </div>
 
     <div id="toolbox-mount"></div>
+
+    <div class="card-subtle mt-3 no-print">
+      <div class="flex-wrap-gap" style="justify-content:space-between;">
+        <div>
+          <strong style="color:var(--text-main);">想找教師備課、默書或課堂突發應對工具？</strong>
+          <p class="form-hint" style="margin:0.15rem 0 0;">「教師專業專區」已置頂全新三大實戰工具，1 分鐘即開即用。</p>
+        </div>
+        <div class="flex-wrap-gap">
+          <a href="#teacher/subject" class="btn btn-outline btn-sm">${getIconSvg('layers')}學科分層調適</a>
+          <a href="#teacher/dictation" class="btn btn-outline btn-sm">${getIconSvg('edit')}默書生成器</a>
+          <a href="#teacher/crisis" class="btn btn-primary btn-sm">${getIconSvg('bolt')}30 秒應對卡</a>
+        </div>
+      </div>
+    </div>
   `;
 
   const mount = container.querySelector('#toolbox-mount');

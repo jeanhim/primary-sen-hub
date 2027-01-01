@@ -1,0 +1,1018 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2027-01",
+  "complianceNotice": "本教師實戰工具庫僅供備課、課堂支援及校本溝通參考，嚴守零學生個人資料（Zero PII）原則，請勿於任何輸入欄填寫學生全名、身分證號碼、學號或詳細醫療診斷紀錄。",
+  "subjectDifferentiation": {
+    "subjects": [
+      {
+        "id": "chinese",
+        "nameZh": "中文科",
+        "nameEn": "Chinese Language",
+        "themeColor": "#0F766E",
+        "icon": "book-open",
+        "curriculumFocus": "聚焦形音義連結、部首結構拆解、閱讀策略鷹架及減輕純抄寫負荷，讓學生保留心力發展表達與理解能力。"
+      },
+      {
+        "id": "english",
+        "nameZh": "英文科",
+        "nameEn": "English Language",
+        "themeColor": "#2563EB",
+        "icon": "message-circle",
+        "curriculumFocus": "強化 Phonics 色彩拼讀、高頻詞視覺字庫（Word Bank）、句型框架及聆聽預覽，協助突破讀音與拼寫樽頸。"
+      },
+      {
+        "id": "math",
+        "nameZh": "數學科",
+        "nameEn": "Mathematics",
+        "themeColor": "#D97706",
+        "icon": "calculator",
+        "curriculumFocus": "貫徹 CPA（具體—圖像—抽象）教學階梯，善用棒形圖、格線對位及「重步驟分輕字跡」原則，消除純閱讀與抄寫障礙。"
+      },
+      {
+        "id": "humanities",
+        "nameZh": "小學人文科",
+        "nameEn": "Primary Humanities",
+        "themeColor": "#9333EA",
+        "icon": "globe",
+        "curriculumFocus": "緊貼香港小學人文科新課綱，運用時序軸與社區變遷圖卡、結構化價值觀討論提示，以及分段專題卡與多元匯報方式。"
+      },
+      {
+        "id": "science",
+        "nameZh": "小學科學科",
+        "nameEn": "Primary Science",
+        "themeColor": "#059669",
+        "icon": "flask",
+        "curriculumFocus": "緊貼香港小學科學科新課綱，以 POE（預測—觀察—解釋）視覺步驟板、實驗安全與感官／肢障分工及標註簡圖替代長篇實驗文字紀錄。"
+      }
+    ],
+    "stages": [
+      { "id": "pre_class", "labelZh": "課前預備" },
+      { "id": "in_class", "labelZh": "課堂講解與活動" },
+      { "id": "homework", "labelZh": "工作紙與家課調適" }
+    ],
+    "difficulties": [
+      { "id": "reading_decoding", "labelZh": "認讀困難／閱讀慢" },
+      { "id": "writing_motor", "labelZh": "書寫吃力／手部協調弱" },
+      { "id": "attention_exec", "labelZh": "容易分心／執行功能弱" },
+      { "id": "memory_processing", "labelZh": "工作記憶弱／反應較慢" },
+      { "id": "sensory_emotion", "labelZh": "感官敏感／焦慮易挫" },
+      { "id": "communication_social", "labelZh": "言語表達／小組溝通困難" },
+      { "id": "gifted_2e", "labelZh": "雙重特殊／需要高階延伸" }
+    ],
+    "strategies": [
+      {
+        "id": "chi-01",
+        "subjectId": "chinese",
+        "stage": "pre_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "hi", "sli", "idd"],
+        "difficultyIds": ["reading_decoding", "memory_processing"],
+        "title": "預教核心詞彙配形音義小卡",
+        "action": "開課前先派發 5–8 個重點字詞圖卡，以紅／藍筆標示部首與易混淆部件，配合朗讀錄音預習，減輕正式授課時的解碼負荷。",
+        "exampleTip": "例：教「清／晴／睛／情」時以顏色突出偏旁，配動作或簡單圖示連結詞義。"
+      },
+      {
+        "id": "chi-02",
+        "subjectId": "chinese",
+        "stage": "in_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "vi"],
+        "difficultyIds": ["reading_decoding", "sensory_emotion"],
+        "title": "分段共讀與閱讀尺視覺追蹤",
+        "action": "將長課文以小標題與空行分段；容許使用閱讀尺或淺黃／淡藍透明膠片逐行追蹤，減少跳行與視覺疲勞，並由教師先示範首段朗讀。",
+        "exampleTip": "版面避免密集排印，行距維持 1.6 倍以上，閱讀理解題目盡量與文章並排。"
+      },
+      {
+        "id": "chi-03",
+        "subjectId": "chinese",
+        "stage": "in_class",
+        "grades": ["P1-P3"],
+        "senCategoryIds": ["spld", "idd", "sli"],
+        "difficultyIds": ["writing_motor", "communication_social"],
+        "title": "部首拆字與口頭造句鷹架",
+        "action": "寫作前先以「人—時—地—事」四格視覺圖板讓學生口述構思，並提供常用動詞／連接詞卡貼在白板上，減低「無從下筆」挫敗。",
+        "exampleTip": "讓學生先用口頭或錄音講一次句子，確認通順後才挑選關鍵詞寫成短句。"
+      },
+      {
+        "id": "chi-04",
+        "subjectId": "chinese",
+        "stage": "in_class",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["2e", "asd", "adhd"],
+        "difficultyIds": ["gifted_2e", "attention_exec"],
+        "title": "以心智圖代替重複抄段落",
+        "action": "對口頭理解佳但抗拒抄寫的高小生及 2E 學生，容許以關鍵詞思維導圖整理段意與主旨，並加設高層次開放式比較題保持挑戰。",
+        "exampleTip": "例：豁免重複抄錄課文中心思想，改由學生口頭辯論角色選擇並記錄 3 個論點。"
+      },
+      {
+        "id": "chi-05",
+        "subjectId": "chinese",
+        "stage": "homework",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "pd", "adhd"],
+        "difficultyIds": ["writing_motor", "attention_exec"],
+        "title": "減抄寫版工作紙（圈選／編號／打字）",
+        "action": "在非考核抄寫的練習中，容許以數字排序重組句子、圈選答案代替全句抄寫，或給予大格紙與充足行距；嚴重手部疲勞者可改用電腦輸入。",
+        "exampleTip": "留意高小銜接公開試要求，須向家長說明哪些日常減抄寫屬課堂學習鷹架。"
+      },
+      {
+        "id": "chi-06",
+        "subjectId": "chinese",
+        "stage": "homework",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "sli", "idd"],
+        "difficultyIds": ["memory_processing", "writing_motor"],
+        "title": "雙重編碼寫作大綱＋句式啟動卡",
+        "action": "作文家課附贈「開始寫第一句」句式框架及 6–8 個情境好詞，並清楚標示寫作重點只選 2 項，不以字數多寡單一評價。",
+        "exampleTip": "例：「首先，我看到＿＿＿；接著，我覺得＿＿＿；最後，我學到＿＿＿。」"
+      },
+      {
+        "id": "chi-07",
+        "subjectId": "chinese",
+        "stage": "pre_class",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["asd", "sli", "hi"],
+        "difficultyIds": ["communication_social", "reading_decoding"],
+        "title": "預先解碼成語與修辭比喻",
+        "action": "針對字面解讀傾向強的自閉症及語障學生，課前先用生活漫畫或簡圖並列「字面意思」與「實際引申義」，避免課堂誤解笑話或反語。",
+        "exampleTip": "例：「畫蛇添足」以兩格漫畫展示「本來贏咗」→「多咗一步反而輸咗」。"
+      },
+      {
+        "id": "eng-01",
+        "subjectId": "english",
+        "stage": "pre_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "sli", "hi"],
+        "difficultyIds": ["reading_decoding", "memory_processing"],
+        "title": "Phonics 色彩拆音與音節標記",
+        "action": "預備詞彙表時用斜線或不同顏色標示母音組合與重音音節（如 el/e/phant），並配合慢速音檔連結聲音與拼寫規律。",
+        "exampleTip": "特別適合初小至高小讀寫困難生建立拆音能力，避免逐個英文字母死背。"
+      },
+      {
+        "id": "eng-02",
+        "subjectId": "english",
+        "stage": "in_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "idd", "sli"],
+        "difficultyIds": ["writing_motor", "memory_processing"],
+        "title": "Word Bank 與 Sentence Frame 即時支援",
+        "action": "課堂造句或口語活動期間，於簡報固定角落保留配圖 Word Bank 及 2–3 個句型框架，讓學生將認知資源集中於文法概念與表達。",
+        "exampleTip": "例：I like ___ because it is ___. / First, ___. Then, ___."
+      },
+      {
+        "id": "eng-03",
+        "subjectId": "english",
+        "stage": "in_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["hi", "adhd", "spld"],
+        "difficultyIds": ["attention_exec", "memory_processing"],
+        "title": "Listening 預覽題目＋關鍵處停頓",
+        "action": "播放聆聽錄音前先預留 30–60 秒讓學生圈出題幹關鍵詞（Who / Where / When），並在每題作答後加插清晰停頓或重點重播。",
+        "exampleTip": "聽障學生必須配合清晰字幕或文字講稿於講解後核對，切忌只依賴擴音器音量。"
+      },
+      {
+        "id": "eng-04",
+        "subjectId": "english",
+        "stage": "in_class",
+        "grades": ["P1-P3"],
+        "senCategoryIds": ["adhd", "idd", "sli"],
+        "difficultyIds": ["attention_exec", "communication_social"],
+        "title": "TPR 動作參與配對高頻詞",
+        "action": "以全身反應法（Total Physical Response）將動詞、介詞（in / on / under）結合手勢動作，讓好動及語障學生以多感官方式邊動邊學。",
+        "exampleTip": "每節加插 2 分鐘「做動作估詞語」快速互動，有效維持專注力。"
+      },
+      {
+        "id": "eng-05",
+        "subjectId": "english",
+        "stage": "homework",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "pd"],
+        "difficultyIds": ["writing_motor", "reading_decoding"],
+        "title": "寬線四格紙與顏色區分 b/d/p/q",
+        "action": "初小或字母鏡像混淆生改用寬線格線紙練習，並提供簡易視覺提示條（如 bed 聯想法）貼於書桌角；減少無意義的 10 次抄寫詞語。",
+        "exampleTip": "每詞改為「看讀 1 次＋描寫 1 次＋默寫 1 次＋造 1 短句」效果更佳。"
+      },
+      {
+        "id": "eng-06",
+        "subjectId": "english",
+        "stage": "homework",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["2e", "spld", "asd"],
+        "difficultyIds": ["gifted_2e", "writing_motor"],
+        "title": "有聲電子書配合語音輸入初稿",
+        "action": "高小閱讀或寫作任務容許學生先聽取有聲讀物理解情節，再用口述錄音／語音轉換文字整理初稿，最後才專注修飾句型。",
+        "exampleTip": "讓具豐富故事創意但拼寫受限的 2E／SpLD 學生維持英文學習自信。"
+      },
+      {
+        "id": "eng-07",
+        "subjectId": "english",
+        "stage": "pre_class",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["asd", "mi", "sli"],
+        "difficultyIds": ["sensory_emotion", "communication_social"],
+        "title": "口語小組活動角色與問答劇本預告",
+        "action": "課前先派發簡單角色卡及開首提示句（如 \"What do you think?\" / \"I agree because...\"），減低突擊開口的焦慮。",
+        "exampleTip": "可先安排與熟悉且包容度高的同學一組練習，再逐步擴展。"
+      },
+      {
+        "id": "math-01",
+        "subjectId": "math",
+        "stage": "pre_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["idd", "spld"],
+        "difficultyIds": ["memory_processing", "reading_decoding"],
+        "title": "CPA 具體—圖像—抽象教具預備",
+        "action": "教分數、小數、時間或進位前先備妥實物教具（積木、紙條、模擬硬幣、時鐘盤）與生活圖片，確認學生掌握具體概念才轉入純算式。",
+        "exampleTip": "例：將紙條對摺塗色比較 1/2 與 1/4，比直接寫通分步驟更易入腦。"
+      },
+      {
+        "id": "math-02",
+        "subjectId": "math",
+        "stage": "in_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "idd", "adhd"],
+        "difficultyIds": ["reading_decoding", "attention_exec"],
+        "title": "應用題三步圈詞與棒形圖（Bar Model）",
+        "action": "教學生先用螢光筆圈出數字與關鍵問句（如「共」、「相差」、「每組」），再畫簡單棒形圖整理數量關係，消除純文字閱讀阻礙。",
+        "exampleTip": "遇複雜應用題時容許教師或讀屏工具先讀題意，避免因認字失分誤評數學能力。"
+      },
+      {
+        "id": "math-03",
+        "subjectId": "math",
+        "stage": "in_class",
+        "grades": ["P1-P3"],
+        "senCategoryIds": ["spld", "pd", "vi"],
+        "difficultyIds": ["writing_motor", "attention_exec"],
+        "title": "大格對位紙與彩色位值欄",
+        "action": "進行多位數直式加減乘除時，提供預印「百／十／個」顏色欄位的方格紙，防止數位錯位及因抄歪數字導致無謂運算錯誤。",
+        "exampleTip": "提醒學生每行只寫一道算式，並留一格空白作為視覺緩衝。"
+      },
+      {
+        "id": "math-04",
+        "subjectId": "math",
+        "stage": "in_class",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["2e", "adhd", "asd"],
+        "difficultyIds": ["gifted_2e", "attention_exec"],
+        "title": "前測濃縮重複操練＋延伸探究題",
+        "action": "開單元前用 3 題快速前測；已精通基本運算的學生可豁免重複十多題練習，直接挑戰一題多解、生活預算或邏輯推理題。",
+        "exampleTip": "有效避免 2E 或高能力 ADHD 學生因覺得沉悶而發呆或擾亂課堂。"
+      },
+      {
+        "id": "math-05",
+        "subjectId": "math",
+        "stage": "homework",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["adhd", "idd", "pd"],
+        "difficultyIds": ["attention_exec", "writing_motor"],
+        "title": "重質減量「星號必做題」分層設計",
+        "action": "將練習分為基礎必做（以星號標示，如 4–6 題涵蓋全部概念）與進階挑戰，讓速度較慢或手部易累學生能完成核心目標並建立成功感。",
+        "exampleTip": "首題保留完整示範例題，減輕回家忘記步驟的挫折。"
+      },
+      {
+        "id": "math-06",
+        "subjectId": "math",
+        "stage": "homework",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "pd", "idd"],
+        "difficultyIds": ["writing_motor", "memory_processing"],
+        "title": "應用題保留步驟分與簡潔答句框架",
+        "action": "明確告知評分重點在於解難步驟正確，不因單位錯別字、字跡欠工整或小運算失誤全題零分；工作紙預留「答：＿＿＿（單位）」填空框。",
+        "exampleTip": "亦可附上「步驟檢查表」（列式→計算→寫單位），培養自我監控習慣。"
+      },
+      {
+        "id": "math-07",
+        "subjectId": "math",
+        "stage": "pre_class",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["vi", "pd", "spld"],
+        "difficultyIds": ["writing_motor", "reading_decoding"],
+        "title": "幾何圖形放大、高對比與實物尺規預備",
+        "action": "涉及角度、面積、棒形圖或閱讀地圖座標的課題，預先放大圖表並加粗關鍵線條，肢體協調弱者改用防滑間尺或數位量角器輔助。",
+        "exampleTip": "視障學生須同時準備觸感／高對比圖及文字描述，不宜僅依賴細小顏色區塊。"
+      },
+      {
+        "id": "hum-01",
+        "subjectId": "humanities",
+        "stage": "pre_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["idd", "asd", "spld"],
+        "difficultyIds": ["reading_decoding", "memory_processing"],
+        "title": "社區與歷史時序軸（Timeline）圖卡預習",
+        "action": "教授香港發展、文化傳承或歷史人物課題前，先派發配真實相片的時序軸與關鍵詞卡（如過去→現在），建立整體時空概念。",
+        "exampleTip": "每節聚焦 3–4 個重要時間點，減少長篇背景文字閱讀負擔。"
+      },
+      {
+        "id": "hum-02",
+        "subjectId": "humanities",
+        "stage": "in_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["asd", "idd", "sli"],
+        "difficultyIds": ["communication_social", "sensory_emotion"],
+        "title": "價值觀與兩難情境「視覺選擇卡」討論",
+        "action": "在品德、守法、環保或人際議題討論時，提供「同意／部分同意／不同意」舉牌卡與理由選項卡，讓不善長篇發言的學生也能平等表達立場。",
+        "exampleTip": "例：討論「社區設施先照顧邊個？」先配對長者、輪椅使用者、小朋友等需求圖卡。"
+      },
+      {
+        "id": "hum-03",
+        "subjectId": "humanities",
+        "stage": "in_class",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["asd", "adhd", "sli"],
+        "difficultyIds": ["communication_social", "attention_exec"],
+        "title": "小組研習明確分工角色與計時提示",
+        "action": "進行社區考察或史料整理時，清晰指派具體低焦慮角色（計時員、圖片整理員、重點記錄員），並每 10 分鐘口頭＋視覺報時。",
+        "exampleTip": "為 ASD 學生預留非隨機分工選項，減少「唔知同邊個做」的社交緊張。"
+      },
+      {
+        "id": "hum-04",
+        "subjectId": "humanities",
+        "stage": "in_class",
+        "grades": ["P1-P3"],
+        "senCategoryIds": ["spld", "idd", "hi"],
+        "difficultyIds": ["reading_decoding", "memory_processing"],
+        "title": "社區變遷對照圖卡與生活訪問句卡",
+        "action": "以「以前 vs 今日」並排實景照片觀察交通、衣食住行轉變，配合口述句型卡（如「以前用＿＿，現在用＿＿」），取代純抄寫課文重點。",
+        "exampleTip": "配合實物展示或短片（必開字幕）效果尤佳。"
+      },
+      {
+        "id": "hum-05",
+        "subjectId": "humanities",
+        "stage": "homework",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["adhd", "spld", "2e", "idd"],
+        "difficultyIds": ["attention_exec", "writing_motor", "gifted_2e"],
+        "title": "專題研習「分段檢核表」與多元匯報選擇",
+        "action": "將大型專題拆成 4 個有日期的小任務（選題→找 2 張圖→寫 3 個重點→分享），並容許以海報、錄音／短片、模型或簡報口述代替長篇報告。",
+        "exampleTip": "2E 學生可選擇深度社區訪問或數碼地圖製作，盡展分析強項。"
+      },
+      {
+        "id": "hum-06",
+        "subjectId": "humanities",
+        "stage": "homework",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["spld", "mi", "pd"],
+        "difficultyIds": ["writing_motor", "sensory_emotion"],
+        "title": "資料題預先標示段落與簡答填空表",
+        "action": "提供結構化比較表（如背景／好處／困難／建議）配合提示問題，容許以短句／條列重點作答，不因非考核書法而扣字跡或錯別字重分。",
+        "exampleTip": "明確區分「抄錄資料」與「個人觀點」，減低工作記憶負擔。"
+      },
+      {
+        "id": "hum-07",
+        "subjectId": "humanities",
+        "stage": "pre_class",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["asd", "mi", "pd"],
+        "difficultyIds": ["sensory_emotion", "attention_exec"],
+        "title": "戶外考察／參觀博物館「路線與感官預告單」",
+        "action": "外出學習前派發圖文流程單（集合→乘車→參觀→洗手間位置→預計聲響與休息點），並提前確認無障礙通道與輪椅座位。",
+        "exampleTip": "預先告知「幾點幾分返學校」能大幅減低焦慮與轉變失控。"
+      },
+      {
+        "id": "sci-01",
+        "subjectId": "science",
+        "stage": "pre_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["asd", "adhd", "pd", "idd"],
+        "difficultyIds": ["sensory_emotion", "attention_exec"],
+        "title": "實驗安全步驟視覺卡與「靜止暗號」",
+        "action": "動手操作前用 3–4 格圖示預告儀器擺放、預期聲音／氣味及安全規則，並約定全班停手暗號（如舉手吹哨／響鈴即雙手離枱）。",
+        "exampleTip": "對聲響或氣味敏感學生可安排遠離發聲源位置或先配戴護目鏡與降噪耳筒。"
+      },
+      {
+        "id": "sci-02",
+        "subjectId": "science",
+        "stage": "in_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "idd", "adhd", "sli"],
+        "difficultyIds": ["memory_processing", "attention_exec", "reading_decoding"],
+        "title": "POE（預測—觀察—解釋）三欄視覺步驟板",
+        "action": "用清楚分欄的 POE 工作板引導科學探究：P 圈選預測結果 → O 記錄看到甚麼 → E 選填簡單原因詞彙，取代一次過給予長串實驗指令。",
+        "exampleTip": "每做完一欄才進入下一欄（Chunk and Freeze），確保全班跟上節奏。"
+      },
+      {
+        "id": "sci-03",
+        "subjectId": "science",
+        "stage": "in_class",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["pd", "vi", "asd"],
+        "difficultyIds": ["writing_motor", "sensory_emotion"],
+        "title": "無障礙實驗器材與感官／肢障伙伴分工",
+        "action": "改用防滑墊、粗柄量杯、大按鈕計時器或高對比刻度貼紙；安排細膩安全分工（如記錄員／計時員／讀數員），避免學生被邊緣化為旁觀者。",
+        "exampleTip": "觸碰液體或粉末令 ASD 學生不適時，容許戴手套或使用夾子／負責觀察拍攝。"
+      },
+      {
+        "id": "sci-04",
+        "subjectId": "science",
+        "stage": "in_class",
+        "grades": ["P4-P6"],
+        "senCategoryIds": ["2e", "adhd"],
+        "difficultyIds": ["gifted_2e", "attention_exec"],
+        "title": "開放式「點解會咁？」變因探究延伸",
+        "action": "對已完成基礎實驗的學生（特別是熱愛科學的 2E 學生），提供「改變一個變因再測試」的進階任務卡，發揮假設與系統思考強項。",
+        "exampleTip": "例：基礎組測試磁鐵能否吸引迴紋針；延伸組探究隔住不同物料厚度對吸力的影響。"
+      },
+      {
+        "id": "sci-05",
+        "subjectId": "science",
+        "stage": "homework",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["spld", "pd", "sli", "idd"],
+        "difficultyIds": ["writing_motor", "communication_social"],
+        "title": "標註簡圖／連環圖替代長篇實驗文字紀錄",
+        "action": "容許學生畫出實驗現象並加上 2–4 個箭嘴關鍵詞（如「沉底」「浮起」「變色」）或貼上平板拍攝的觀察相片配合一句口述解釋。",
+        "exampleTip": "科學評核焦點在觀察準確度與邏輯因果，不應因錯別字或句子長短重扣分數。"
+      },
+      {
+        "id": "sci-06",
+        "subjectId": "science",
+        "stage": "homework",
+        "grades": ["P1-P3", "P4-P6"],
+        "senCategoryIds": ["idd", "spld", "hi"],
+        "difficultyIds": ["reading_decoding", "memory_processing"],
+        "title": "科學術語配對圖鑑與生活例子填空",
+        "action": "家課附贈該單元 4–6 個核心術語迷你圖鑑（如「蒸發」「凝結」「導電體」），練習以生活圖片配對或簡短選擇題鞏固概念。",
+        "exampleTip": "減少學生因忘記專業詞彙寫法而被誤判為不懂科學原理。"
+      },
+      {
+        "id": "sci-07",
+        "subjectId": "science",
+        "stage": "pre_class",
+        "grades": ["P1-P3"],
+        "senCategoryIds": ["vi", "hi", "asd"],
+        "difficultyIds": ["sensory_emotion", "communication_social"],
+        "title": "感官友善預覽與影片字幕準備",
+        "action": "播放涉及爆炸聲、閃燈或動物近鏡的科學影片前，預先告知畫面重點與調細音量，並開啟清晰繁體中文字幕協助聽障及閱讀困難生。",
+        "exampleTip": "遇高強光實驗提醒畏光或視障生調整座位角度。"
+      }
+    ]
+  },
+  "dictationBuilder": {
+    "subjects": [
+      { "id": "chinese", "labelZh": "中文默書" },
+      { "id": "english", "labelZh": "英文默書" }
+    ],
+    "studentNeeds": [
+      {
+        "id": "spld_reading_writing",
+        "labelZh": "讀寫困難／串字困難",
+        "description": "難以死記字形筆畫或拼寫字母，容易漏字、寫錯部首或產生挫敗感。",
+        "defaultOptionIds": {
+          "chinese": ["pre-chi-radical", "pre-advance-list", "dur-slow-read", "dur-wide-grid", "dur-extra-time", "dur-mod-core-words", "post-no-copy-drill", "post-highlight-correct"],
+          "english": ["pre-eng-phonics", "pre-advance-list", "dur-slow-read", "dur-extra-time", "dur-mod-eng-wordbank", "post-no-copy-drill", "post-highlight-correct"]
+        }
+      },
+      {
+        "id": "hi_auditory",
+        "labelZh": "聽力／語音接收困難",
+        "description": "容易聽不清朗讀發音、混淆近音詞或跟不上多人同時報讀。",
+        "defaultOptionIds": {
+          "chinese": ["pre-advance-list", "dur-front-seat", "dur-slow-read", "dur-face-read", "post-highlight-correct"],
+          "english": ["pre-advance-list", "pre-eng-audio", "dur-front-seat", "dur-slow-read", "dur-face-read", "post-highlight-correct"]
+        }
+      },
+      {
+        "id": "pd_motor_fatigue",
+        "labelZh": "手部協調弱／書寫易疲勞",
+        "description": "執筆吃力、寫字慢，難以在時限內抄寫整段默書。",
+        "defaultOptionIds": {
+          "chinese": ["dur-wide-grid", "dur-extra-time", "dur-double-line", "post-no-copy-drill", "post-oral-review"],
+          "english": ["dur-wide-grid", "dur-extra-time", "dur-double-line", "post-no-copy-drill", "post-oral-review"]
+        }
+      },
+      {
+        "id": "adhd_attention",
+        "labelZh": "容易分心／遺漏整句",
+        "description": "朗讀期間易受聲響干擾或忘記剛讀出的句子位置。",
+        "defaultOptionIds": {
+          "chinese": ["pre-chunk-study", "dur-front-seat", "dur-slow-read", "dur-visual-cue", "post-specific-praise"],
+          "english": ["pre-chunk-study", "dur-front-seat", "dur-slow-read", "dur-visual-cue", "post-specific-praise"]
+        }
+      },
+      {
+        "id": "idd_working_memory",
+        "labelZh": "工作記憶弱／記量負荷高",
+        "description": "無法一次記住多個字詞或長句，需要縮小目標以建立成功感。",
+        "defaultOptionIds": {
+          "chinese": ["pre-chunk-study", "pre-chi-radical", "dur-slow-read", "dur-mod-core-words", "dur-mod-positive-score", "post-no-copy-drill", "post-specific-praise"],
+          "english": ["pre-chunk-study", "pre-eng-phonics", "dur-slow-read", "dur-mod-core-words", "dur-mod-positive-score", "post-no-copy-drill", "post-specific-praise"]
+        }
+      },
+      {
+        "id": "asd_anxiety",
+        "labelZh": "完美主義／默書焦慮",
+        "description": "因寫錯一筆或跟不上速度而突然卡死、擦爛紙張或情緒崩潰。",
+        "defaultOptionIds": {
+          "chinese": ["pre-advance-list", "pre-chunk-study", "dur-visual-cue", "dur-allow-skip", "post-specific-praise", "post-no-copy-drill"],
+          "english": ["pre-advance-list", "pre-chunk-study", "dur-visual-cue", "dur-allow-skip", "post-specific-praise", "post-no-copy-drill"]
+        }
+      }
+    ],
+    "options": {
+      "preDictation": [
+        {
+          "id": "pre-advance-list",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "提早 5–7 日派發溫習範圍及字體放大清單",
+          "teacherAction": "於默書前最少 5 日清楚標示目標字詞或段落，避免臨時加默或改動範圍。",
+          "parentGuide": "將範圍貼在顯眼位置，每日只溫習一小部分，避免最後一晚通宵死背。",
+          "complianceType": "standard",
+          "complianceNote": "屬日常教學支援與家校配合，適用所有年級。"
+        },
+        {
+          "id": "pre-chunk-study",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "分段溫習表（每晚 3–4 個字詞）",
+          "teacherAction": "為家長提供按日劃分的微溫習格（Day 1 至 Day 4），協助學生建立起步節奏。",
+          "parentGuide": "用計時器每晚溫習 10 分鐘，完成 3–4 詞即打勾鼓勵，保持正面情緒。",
+          "complianceType": "standard",
+          "complianceNote": "屬良好學習策略，不改變考核性質。"
+        },
+        {
+          "id": "pre-chi-radical",
+          "subjects": ["chinese"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "中文多感官部首拆字與書空認記",
+          "teacherAction": "默前課堂用不同顏色標出重點部首、易漏筆畫及字形結構口訣（如左窄右寬）。",
+          "parentGuide": "與孩子用手在空氣中寫字、用顏色筆描出部首，或用貼紙覆蓋難字再猜寫。",
+          "complianceType": "standard",
+          "complianceNote": "屬多感官識字教學法，適用所有年級。"
+        },
+        {
+          "id": "pre-eng-phonics",
+          "subjects": ["english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "英文 Phonics 色彩拆音與音節分組",
+          "teacherAction": "提供已分音節與標示母音組合的詞彙表，引導學生邊讀音邊拼寫而非逐個字母死記。",
+          "parentGuide": "溫習時先和孩子拍手數音節，讀準發音後再默寫，可把易錯組合塗上螢光色。",
+          "complianceType": "standard",
+          "complianceNote": "屬英語拼讀教學策略，適用所有年級。"
+        },
+        {
+          "id": "pre-eng-audio",
+          "subjects": ["english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "提供慢速標準朗讀音檔予家居預習",
+          "teacherAction": "於校內安全學習平台發放詞語與句子慢速朗讀錄音，確保聽覺與字形同步配對。",
+          "parentGuide": "讓孩子跟讀 2 次再默寫，有助改善發音分辨與聽覺記憶。",
+          "complianceType": "standard",
+          "complianceNote": "屬標準溫習資源支援。"
+        }
+      ],
+      "duringDictation": [
+        {
+          "id": "dur-slow-read",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "配合書寫速度放慢朗讀並增加重複次數",
+          "teacherAction": "觀察學生停筆情況，放慢語速、逐詞停頓，並按相同標準多讀 1 次重點詞組。",
+          "parentGuide": "家居練習時亦用穩定平和的語速，等孩子寫完一詞再讀下一詞。",
+          "complianceType": "standard",
+          "complianceNote": "教育局指引明列之標準評估調適（不改變考核性質）。"
+        },
+        {
+          "id": "dur-wide-grid",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "採用大格／寬行距或護眼象牙色默書紙",
+          "teacherAction": "提供格線較寬或行距較疏的默書紙（象牙色紙可減少反光），並標示每行序號。",
+          "parentGuide": "家居練習可使用相同寬格或象牙色紙張，幫助孩子習慣穩定的空間感。",
+          "complianceType": "standard",
+          "complianceNote": "屬試卷編排標準調適，適用各級及呈分試。"
+        },
+        {
+          "id": "dur-double-line",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "容許隔行書寫及不因字跡欠工整扣分",
+          "teacherAction": "容許學生隔行書寫以免字跡擠迫；只要字詞部件正確可辨認，絕不因美觀或手震扣分。",
+          "parentGuide": "在家默書時先著重「寫對結構／拼法」，切勿因字體不夠漂亮而叫孩子擦掉重寫。",
+          "complianceType": "standard",
+          "complianceNote": "符合無障礙評分公平性原則。"
+        },
+        {
+          "id": "dur-extra-time",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "提供約 25% 額外書寫與覆核時間",
+          "teacherAction": "於默書結束後預留額外時間供學生補全思考及自行覆核漏字／標點。",
+          "parentGuide": "家溫時練習先寫完有信心的詞語，留最後 2 分鐘覆核一次。",
+          "complianceType": "standard",
+          "complianceNote": "屬標準時間調適（呈分試如屬正式評估需按專業建議及校本機制執行）。"
+        },
+        {
+          "id": "dur-front-seat",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "安排坐近教師中間位置／遠離干擾聲源",
+          "teacherAction": "安排免干擾座位並確保關窗減噪，方便學生聽清朗讀及看見口型。",
+          "parentGuide": "在家默書前先清理桌面雜物並關掉電視，營造寧靜環境。",
+          "complianceType": "standard",
+          "complianceNote": "屬考室環境標準調適，成績表不宜註明。"
+        },
+        {
+          "id": "dur-face-read",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "面向學生清楚朗讀，配合簡單嘴型與手勢停頓",
+          "teacherAction": "切忌背向學生或邊行邊讀；聽障學生須確保助聽器／調頻系統正常運作並避免背光。",
+          "parentGuide": "家中練習時坐在孩子對面清晰讀音，讓孩子能配合口型辨音。",
+          "complianceType": "standard",
+          "complianceNote": "屬聽覺友善標準調適。"
+        },
+        {
+          "id": "dur-visual-cue",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "使用輕拍桌面／句號視覺提示協助跟讀位置",
+          "teacherAction": "每讀新一句時於白板標記題號，必要時按約定手勢提醒學生轉入下一句（絕不涉及答案提示）。",
+          "parentGuide": "可用手指輕指默書格位，協助孩子保持專注不漏空。",
+          "complianceType": "standard",
+          "complianceNote": "屬客觀專注提醒標準調適。"
+        },
+        {
+          "id": "dur-allow-skip",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "遇不懂字詞約定畫圈先跳過（稍後再補）",
+          "teacherAction": "事前與學生約定「唔識就畫個小圓圈留空，繼續跟下一句」，防止整段卡死崩潰。",
+          "parentGuide": "提醒孩子「留空唔等於失敗，最重要係完成後面識寫嘅字」。",
+          "complianceType": "standard",
+          "complianceNote": "屬考試情緒管理與作答策略支援。"
+        },
+        {
+          "id": "dur-mod-core-words",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "縮減默書範圍（例如只默核心字詞／半段課文）",
+          "teacherAction": "按學生能力精選核心目標詞彙，維持成功感及學習動機；須記錄於學生支援摘要。",
+          "parentGuide": "與學校協調鎖定同一份核心範圍，集中火力熟記而非全面轟炸。",
+          "complianceType": "modification",
+          "complianceNote": "改動了考核範圍，屬校內進展性調適，不適用於呈分試／公開試；高小須向家長清楚解釋銜接安排。"
+        },
+        {
+          "id": "dur-mod-chi-hints",
+          "subjects": ["chinese"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "中文提供詞庫／供詞填充或首字視覺提示",
+          "teacherAction": "將整段默寫改為「填寫重點字詞」或附干擾項供詞選擇，減輕輸出負荷。",
+          "parentGuide": "在家先練習認讀整句，再試著遮蓋目標字詞自行填充。",
+          "complianceType": "modification",
+          "complianceNote": "改動了考核形式與難度，屬校內專用調適，須經支援會議議決並向家長說明與呈分試之分別。"
+        },
+        {
+          "id": "dur-mod-eng-wordbank",
+          "subjects": ["english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "英文提供首字母提示、字數底線或 Word Bank",
+          "teacherAction": "在默書紙上給予首字母與字母底線（如 a _ _ _ _）或簡易選詞庫，保留詞義與聽音連結。",
+          "parentGuide": "溫習時引導孩子先聽首音與尾音，建立自主猜拼信心。",
+          "complianceType": "modification",
+          "complianceNote": "改動了考核形式與難度，屬校內專用調適，不適用於呈分試／公開試。"
+        },
+        {
+          "id": "dur-mod-positive-score",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "個別改用「給分制」計算（而非全級扣分制）",
+          "teacherAction": "計算寫對字詞給予肯定分數（如每寫對一字加分、錯字不倒扣至零分），避免挫敗。",
+          "parentGuide": "與孩子數算「今次比上次多寫啱幾多個字」，強調進步而非扣咗幾多分。",
+          "complianceType": "modification",
+          "complianceNote": "若僅個別學生用給分制而全級用扣分制，則屬改變評分準則；須按校本政策於成績表註明及不適用呈分試。"
+        }
+      ],
+      "postDictation": [
+        {
+          "id": "post-no-copy-drill",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "免機械式罰抄（改以 1–2 次精準多感官訂正）",
+          "teacherAction": "以「每錯字只訂正 1–2 次＋圈出易錯部位」替代罰抄一整行，保護寫作動機。",
+          "parentGuide": "訂正時陪孩子講出「呢個字邊一劃最容易漏」，用紅筆圈起即可，不作長篇罰抄。",
+          "complianceType": "standard",
+          "complianceNote": "屬正向回饋及有效學習習慣，不影響成績公平性。"
+        },
+        {
+          "id": "post-highlight-correct",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "「先數答對」＋綠色螢光筆肯定正確字詞",
+          "teacherAction": "批改時先以綠色勾號或印章肯定學生寫對或寫對一半的部件，再挑 2–3 個最常見錯字作下週重點。",
+          "parentGuide": "回家檢視默書簿時，先稱讚孩子做對的地方，再一起挑選 1–2 個字做明日小挑戰。",
+          "complianceType": "standard",
+          "complianceNote": "屬正向評估回饋策略。"
+        },
+        {
+          "id": "post-specific-praise",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "具體稱讚努力與策略（紀錄「個人最佳進步」）",
+          "teacherAction": "於默書簿寫上簡短具體評語（如「今日全段無留空、聽詞比上次專心！」），不與全班比較排名。",
+          "parentGuide": "肯定孩子運用過的方法（如「你有用部首法記住呢個字，好叻！」）。",
+          "complianceType": "standard",
+          "complianceNote": "屬促進學習的評估回饋。"
+        },
+        {
+          "id": "post-oral-review",
+          "subjects": ["chinese", "english"],
+          "grades": ["P1-P3", "P4-P6"],
+          "label": "容許以口述拼讀／認字遊戲作錯字重溫",
+          "teacherAction": "對手部易疲勞或書寫焦慮學生，翌週小測可輔以簡短口頭重溫確認已掌握詞義與讀音。",
+          "parentGuide": "用「你讀我寫」或閃卡抽抽樂複習錯字，讓修正過程變得輕鬆。",
+          "complianceType": "standard",
+          "complianceNote": "屬多元化溫習跟進。"
+        }
+      ]
+    }
+  },
+  "classroomCrisis": {
+    "scenarios": [
+      {
+        "id": "sensory_overload_meltdown",
+        "shortTitle": "感官過載／掩耳尖叫",
+        "tagLabel": "感官・情緒",
+        "themeColor": "#0284C7",
+        "immediateActions": [
+          "立即調低聲量、關掉不必要的閃燈／螢幕音效，示意全班安靜進行獨立任務。",
+          "不強行觸碰或拉扯學生，以手勢引導他往較安靜的冷靜角或門邊過渡。",
+          "若情況允許，由教學助理陪同短暫離開嘈雜空間 3–5 分鐘降溫，再按步伐返回。"
+        ],
+        "sayInCantonese": [
+          "「依家係咪太嘈令你好唔舒服？你行去後面坐一下，老師會陪住你。」",
+          "「唔使急住講嘢，你準備好就俾個手勢我，或者指一指張冷靜卡。」",
+          "「我哋慢慢吸氣、吹走蠟燭，而家已經靜返少少啦。」"
+        ],
+        "avoidSaying": [
+          "「冇咁嘈啦，人哋個個都頂得順，做咩你咁誇張！」",
+          "「唔好遮住隻耳，望住我講嘢！」",
+          "「你再叫我就唔俾你去小息！」"
+        ],
+        "afterCareSteps": [
+          "情緒完全平復後才回顧，切忌當眾檢討。",
+          "記錄觸發聲源／光線／氣味，檢視是否需調整座位或備妥降噪耳筒。"
+        ],
+        "relatedIcebergTag": "sensory_overload",
+        "relatedCategoryIds": ["asd", "mi"]
+      },
+      {
+        "id": "transition_refusal",
+        "shortTitle": "轉堂或臨時改動失控",
+        "tagLabel": "轉變・常規",
+        "themeColor": "#0F766E",
+        "immediateActions": [
+          "立即拿出視覺時間表或白板，用箭嘴顯示「原本安排 → 新安排 → 之後做甚麼」。",
+          "給予 2–3 分鐘緩衝與選擇權（如「你想先執好中文書，定係拎住支筆行過去先？」）。",
+          "避免連續催促或圍觀，安排熟悉老師／同學低調協助帶隊轉場。"
+        ],
+        "sayInCantonese": [
+          "「今日行程有少少改動，老師唔好意思遲咗講。睇下呢度，只係呢一節轉咗去禮堂，跟住會照常小息。」",
+          "「我俾你 2 分鐘收埋本書，倒數完我哋一齊行出去。」",
+          "「你想幫手拎呢疊紙過去，定係同小明排隊行先？」"
+        ],
+        "avoidSaying": [
+          "「快啲啦！成班等緊你一個咋！」",
+          "「臨時改咗就改咗囉，點解咁執著啫？」",
+          "「你唔行我唔等你架！」"
+        ],
+        "afterCareSteps": [
+          "日後如遇代課、火警演習或改行程，盡可能提前 10–15 分鐘作視覺與口頭預告。",
+          "讚賞他在轉場中任何微小配合步驟。"
+        ],
+        "relatedIcebergTag": "transition_meltdown",
+        "relatedCategoryIds": ["asd", "mi"]
+      },
+      {
+        "id": "worksheet_rip_perfectionism",
+        "shortTitle": "撕工作紙／完美主義大哭",
+        "tagLabel": "焦慮・挫敗",
+        "themeColor": "#7C3AED",
+        "immediateActions": [
+          "先保持表情平和，不急於責備撕紙行為；平靜地拿一張乾淨新紙（或用膠紙協助暫貼）。",
+          "暫停書寫要求 2 分鐘，引導他喝口水或深呼吸，先處理情緒再談功課。",
+          "將目光從整份工作紙縮細到「只要試做最簡單嗰半題」。"
+        ],
+        "sayInCantonese": [
+          "「我知你好想做到好靚，寫錯咗覺得好忟。呢張紙唔緊要，我哋先停一停飲啖水。」",
+          "「錯誤只係幫大腦搵答案嘅貼士，老師最想見到你肯試，唔需要一百分。」",
+          "「我幫你用膠紙貼返好，等陣你揀一題覺得最易嘅，我同你一齊起頭。」"
+        ],
+        "avoidSaying": [
+          "「點解咁小事就撕爛張紙？你咁樣點得架！」",
+          "「明明咁容易，擦咗重寫咪得囉，喊咩啫！」",
+          "「撕爛咗就要罰你由頭再抄一次！」"
+        ],
+        "afterCareSteps": [
+          "事後與孩子練習「寫錯可以圈走／用修正帶／畫笑臉」的降壓規則。",
+          "留意是否屬 2E 完美主義焦慮，適量減低無謂重複要求。"
+        ],
+        "relatedIcebergTag": "perfectionism_anxiety",
+        "relatedCategoryIds": ["2e", "asd", "mi"]
+      },
+      {
+        "id": "refuse_enter_head_down",
+        "shortTitle": "拒絕入班／伏枱無回應",
+        "tagLabel": "退縮・拒學",
+        "themeColor": "#E11D48",
+        "immediateActions": [
+          "切勿拉扯身體或當眾逼問原因；先降低言語壓力，容許他安靜伏枱或站於門邊緩衝區。",
+          "輕聲留下一張簡單提示卡或便利貼（如「需要幫忙舉一隻手」），讓他保有控制感。",
+          "通知輔導主任／社工／SENST 視乎需要低調支援，避免班內聚焦注視。"
+        ],
+        "sayInCantonese": [
+          "「老師見到你今日好似好攰／有啲緊張。唔使急住答我，你先唞一陣，我陣間返嚟睇你。」",
+          "「你想留喺自己位度坐，定係去門邊張凳唞 5 分鐘？」",
+          "「唔講嘢都冇問題，你點一點頭我就知你聽到。」"
+        ],
+        "avoidSaying": [
+          "「抬起頭望住我！你喺度詐病定扭計呀？」",
+          "「再唔入課室我就打電話叫你阿媽嚟接你！」",
+          "「上緊堂點可以瞓覺，起身！」"
+        ],
+        "afterCareSteps": [
+          "課後私下關心睡眠、用藥情況或是否有校園壓力事件（避免在全班面前追問）。",
+          "如持續超過一週出現拒入課室或軀體不適，應啟動輔導組與家長聯繫。"
+        ],
+        "relatedIcebergTag": "school_avoidance_anxiety",
+        "relatedCategoryIds": ["mi", "asd"]
+      },
+      {
+        "id": "blurting_out_of_seat",
+        "shortTitle": "不斷插嘴／離座干擾",
+        "tagLabel": "專注・衝動",
+        "themeColor": "#D97706",
+        "immediateActions": [
+          "先以非言語信號（靠近桌面輕點兩下／豎起食指提醒「停一停」）維持課堂流暢，避免大聲喝斥。",
+          "派發個人小白板或便利貼，讓他把想講的念頭寫／畫下來，減低「怕唔講就會忘記」的衝動。",
+          "給予合法有目的的班務活動（派工作紙、收簿、抹白板），釋放動覺需要。"
+        ],
+        "sayInCantonese": [
+          "「你個諗法好特別，老師驚你陣間唔記得，你先寫／畫喺張便利貼度，我一陣請你分享！」",
+          "「老師見到你而家好乖舉住手等，多謝你忍住冇插嘴。」",
+          "「可唔可以幫老師將呢疊紙派畀第一行同學？」"
+        ],
+        "avoidSaying": [
+          "「又係你！點解成日咁冇禮貌？」",
+          "「坐好唔好郁！你係咪唔識規矩？」",
+          "「成班因為你一個停晒落嚟啦！」"
+        ],
+        "afterCareSteps": [
+          "記錄插嘴或離座是否集中於長時間單向講授時段，增加每 10 分鐘互動環節。",
+          "私下約定 1 個明確手勢暗號，做到時即時具體讚賞。"
+        ],
+        "relatedIcebergTag": "impulsive_blurting",
+        "relatedCategoryIds": ["adhd"]
+      },
+      {
+        "id": "dictation_exam_freeze",
+        "shortTitle": "默書或測考卡死崩潰",
+        "tagLabel": "評估・卡死",
+        "themeColor": "#2563EB",
+        "immediateActions": [
+          "走到學生身旁低聲提醒「先圈低這題留空，跟住落去寫下一句」，避免停留同一處越焦慮。",
+          "如學生已呼吸急促或落淚，依合規機制給予短暫監督休息（須停筆停止閱卷，記錄時間）。",
+          "確認是否已落實該生應有的合法調適（如寬行距、讀卷員、坐位或延長時間）。"
+        ],
+        "sayInCantonese": [
+          "「冇事架，唔識寫呢個字先畫個細圈留空，我哋跟住聽下一句。」",
+          "「仲有時間嘅，慢慢呼一口氣，先寫你最記得嗰兩個字。」",
+          "「老師陪你抖 2 分鐘飲啖水，跟住再由第 3 題開始好唔好？」"
+        ],
+        "avoidSaying": [
+          "「平時唔溫書，而家喊有咩用呀？」",
+          "「得返 5 分鐘咋，快啲寫啦！」",
+          "（切忌在考室主動讀出答案或暗示某題答錯）"
+        ],
+        "afterCareSteps": [
+          "事後記下卡死位置與原因（認字負荷／時間壓力／完美主義），向 SENCO 反映以檢討調適方案。",
+          "平時於非評估情境先預習「畫圈跳題」技巧。"
+        ],
+        "relatedIcebergTag": "dictation_difficulty",
+        "relatedCategoryIds": ["spld", "asd", "mi", "hi"]
+      },
+      {
+        "id": "peer_conflict_group",
+        "shortTitle": "小組或小息朋輩衝突",
+        "tagLabel": "社交・衝突",
+        "themeColor": "#EA580C",
+        "immediateActions": [
+          "先安全分隔雙方並降溫（不急於即場判斷對錯或強迫即刻講「對唔住」）。",
+          "用圖畫或簡短文字分別聽取「佢見到乜、佢以為乜」，釐清有否誤解社交線索或幽默語氣。",
+          "協助找出雙方都可接受的修復步驟，再清晰列明下一步規則。"
+        ],
+        "sayInCantonese": [
+          "「我見到大家都好嬲，先停一停企開少少。每人輪流講一次發生咗乜事，老師會公平聽。」",
+          "「佢頭先笑可能唔係取笑你，只係講緊另一樣嘢；你係咪覺得畀人誤會好唔開心？」",
+          "「下次如果你唔鍾意人咁做，可以試下講『唔好咁，我唔鍾意』，而唔係推佢，好唔好？」"
+        ],
+        "avoidSaying": [
+          "「你又打人！唔使講嘢，即刻向佢道歉！」",
+          "「大家同學玩下啫，做咩咁小氣？」",
+          "「一定係你搞事在先啦！」"
+        ],
+        "afterCareSteps": [
+          "以「社交故事」形式事後私下拆解表情、語氣與界線。",
+          "檢視小組分工是否清晰，必要時先安排較具包容力的鄰座伙伴。"
+        ],
+        "relatedIcebergTag": "social_cue_weak",
+        "relatedCategoryIds": ["asd", "idd", "adhd"]
+      },
+      {
+        "id": "writing_push_away",
+        "shortTitle": "逃避書寫推開功課",
+        "tagLabel": "書寫・抗拒",
+        "themeColor": "#4F46E5",
+        "immediateActions": [
+          "不爭奪書本或強硬壓低雙手；先給他 1 分鐘冷靜空間並肯定其背後可能是手累或覺得太難。",
+          "用「化整為零（Chunk and Freeze）」將工作紙其他題目先遮起，只露出 1 題。",
+          "示範一起完成第一題的開頭（或容許他口述、教師代筆首句），降低起動門檻。"
+        ],
+        "sayInCantonese": [
+          "「一見到咁多字係咪覺得好似爬大山咁辛苦？老師幫你摺起下面，我哋而家只睇呢一題。」",
+          "「你先用口講俾我聽個答案，原來你係識嘅喎！跟住我哋一齊寫低最關鍵嗰幾個字。」",
+          "「寫完頭兩行就可以停一停，甩一甩隻手唞 1 分鐘。」"
+        ],
+        "avoidSaying": [
+          "「唔准懶惰！唔做完唔准放小息！」",
+          "「呢幾隻字都寫唔到，點升上高小呀？」",
+          "「你係咪存心同老師作對？」"
+        ],
+        "afterCareSteps": [
+          "留意是否涉及讀寫困難、小肌肉疲勞或工作記憶超負荷，檢視是否需轉介職業治療或調整題量。",
+          "鼓勵先口述或用畫圖整理思維再落筆。"
+        ],
+        "relatedIcebergTag": "writing_avoidance",
+        "relatedCategoryIds": ["spld", "pd", "adhd", "asd"]
+      },
+      {
+        "id": "fatigue_anxiety_somatic",
+        "shortTitle": "藥物疲倦／焦慮肚痛",
+        "tagLabel": "身心・健康",
+        "themeColor": "#059669",
+        "immediateActions": [
+          "先重視及接納其身體不適感受，切忌直接指稱「扮病」。",
+          "安排飲水、坐下休息或由專人陪同往醫療室量度體溫／聯絡家長跟進。",
+          "若屬覆診或藥物副作用引致的短暫渴睡／頭暈，酌情減輕即堂抄寫及高壓提問。"
+        ],
+        "sayInCantonese": [
+          "「你個樣好似好唔舒服，係咪肚痛定頭暈？先坐低飲兩啖溫水，話俾老師知有幾辛苦（1 至 10 分）。」",
+          "「放心，唔會扣你分。老師搵位姐姐陪你去醫療室休息一陣好唔好？」",
+          "「呢段筆記你唔使急住抄，陣間老師俾張影印版你睇。」"
+        ],
+        "avoidSaying": [
+          "「一到測驗你就肚痛，又想偷懶唔考？」",
+          "「頂多一陣就落堂啦，唔好咁嬌氣！」",
+          "（切勿當眾提及學生服藥或精神科診斷）"
+        ],
+        "afterCareSteps": [
+          "私下透過校內保密渠道與家長／輔導主任／社工了解近期用藥與作息變化。",
+          "嚴守私隱原則，相關病況紀錄切勿放於公開或班內桌面。"
+        ],
+        "relatedIcebergTag": "fatigue_medication",
+        "relatedCategoryIds": ["mi", "pd"]
+      }
+    ],
+    "abcOptions": {
+      "contexts": ["課堂講授", "個人書寫／工作紙", "默書／測考", "轉堂／換老師", "小組討論", "小息／午膳", "禮堂集會／廣播", "放學排隊"],
+      "antecedents": [
+        "給予較長口頭指令（超過 2 步）",
+        "突然轉變行程或環境嘈雜",
+        "開始紙筆抄寫／默書／限時任務",
+        "被教師當眾糾正或催促",
+        "與同學出現誤會或爭執",
+        "面對困難或擔心寫錯不完美",
+        "未能清楚聽見／看見教學內容",
+        "身體疲倦或出現不適徵兆"
+      ],
+      "behaviours": [
+        "掩耳、低頭或躲於桌底",
+        "哭泣、嘆氣或撕毀／揉皺紙張",
+        "推開課本或拒絕動筆（超過 3 分鐘）",
+        "大聲說話、插嘴或離座走動",
+        "伏枱或完全停止回應",
+        "言語衝突或肢體推撞",
+        "訴說肚痛、頭痛或頭暈",
+        "重複詢問相同規則或堅持原步驟"
+      ],
+      "consequences": [
+        "調低聲量並給予 2–5 分鐘冷靜緩衝",
+        "將任務拆細成單一小步並口頭引導起步",
+        "容許暫時離場由校內人員陪同降溫",
+        "改以選擇卡／口述代替書寫",
+        "協助雙方分隔冷靜後再澄清誤解",
+        "陪同前往醫療室或通知輔導組支援",
+        "即時轉為安靜並重新投入任務",
+        "情緒仍未平復，需課後再作跟進"
+      ],
+      "followUps": [
+        "檢視是否需調整座位或環境感官刺激",
+        "與學生共創或更新「冷靜計劃卡」",
+        "提前給予視覺時間表與轉場預告",
+        "與 SENCO／SENST 商討第二層小組支援",
+        "以正向電話／便條與家長一致跟進",
+        "轉介輔導主任／學校社工私下關心"
+      ]
+    }
+  }
+}

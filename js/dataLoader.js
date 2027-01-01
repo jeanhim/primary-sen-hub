@@ -51,7 +51,8 @@ const DATA_FILES = [
   { key: 'senData', path: './data/sen_categories.json' },
   { key: 'icebergData', path: './data/symptoms_iceberg.json' },
   { key: 'assessmentRules', path: './data/assessment_rules.json' },
-  { key: 'resourcesData', path: './data/resources_links.json' }
+  { key: 'resourcesData', path: './data/resources_links.json' },
+  { key: 'teacherToolkits', path: './data/teacher_toolkits.json' }
 ];
 
 async function fetchJson(path) {
@@ -123,6 +124,16 @@ export async function loadAllData() {
     seaTypeById.set(item.id, item);
   }
 
+  const subjectById = new Map();
+  for (const sub of store.teacherToolkits?.subjectDifferentiation?.subjects || []) {
+    subjectById.set(sub.id, sub);
+  }
+
+  const crisisById = new Map();
+  for (const cr of store.teacherToolkits?.classroomCrisis?.scenarios || []) {
+    crisisById.set(cr.id, cr);
+  }
+
   return {
     ...store,
     categoryById,
@@ -131,6 +142,8 @@ export async function loadAllData() {
     scenarioByTag,
     scenariosByDomain,
     seaTypeById,
+    subjectById,
+    crisisById,
     getSeaLabel(seaCategoryId) {
       if (SEA_CATEGORY_LABELS[seaCategoryId]) return SEA_CATEGORY_LABELS[seaCategoryId];
       if (seaTypeById.has(seaCategoryId)) return seaTypeById.get(seaCategoryId).nameZh;

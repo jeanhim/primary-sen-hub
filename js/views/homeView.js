@@ -51,8 +51,8 @@ export function renderHomeView(container, ctx) {
         <button type="button" class="role-cta-card role-cta-teacher" id="home-btn-teacher">
           <span class="role-cta-icon">${getIconSvg('teacher')}</span>
           <span class="role-cta-title">我是教師</span>
-          <p class="role-cta-desc">優先顯示課堂三層支援、八大評估調適、讀卷守則、擬卷 11 項核對表及豁免試卷推算分數計算器。</p>
-          <span class="role-cta-arrow">進入教師視角與速查庫 ${getIconSvg('arrow-right')}</span>
+          <p class="role-cta-desc">1 分鐘直達中／英／數／人文／科學分層調適、默書調適生成器、30 秒突發應對卡，以及評估調適與考務合規工具。</p>
+          <span class="role-cta-arrow">進入教師專業專區 ${getIconSvg('arrow-right')}</span>
         </button>
 
         <button type="button" class="role-cta-card role-cta-parent" id="home-btn-parent">
@@ -101,22 +101,30 @@ export function renderHomeView(container, ctx) {
           <p>所有個人化卡面僅於瀏覽器即時預覽列印，關閉分頁即自動清除。</p>
         </div>
       </div>
-      <div class="grid-2">
+      <div class="grid-3">
+        <a href="#teacher/subject" class="tool-mini-card">
+          <strong>${getIconSvg('layers')} 學科分層調適（5 科）</strong>
+          <span>涵蓋中、英、數、小學人文科及科學科，勾選即匯出 A4 備課單或複製純文字。</span>
+        </a>
+        <a href="#teacher/dictation" class="tool-mini-card">
+          <strong>${getIconSvg('edit')} 默書調適方案生成器</strong>
+          <span>中英文獨立策略庫、動態切換綠／琥珀合規徽章，一鍵列印家校配合單。</span>
+        </a>
+        <a href="#teacher/crisis" class="tool-mini-card">
+          <strong>${getIconSvg('bolt')} 課堂突發 30 秒應對卡</strong>
+          <span>9 大高頻場景粵語金句秒讀，附 A4 一頁 4 張小卡與無 PII ABC 速記表。</span>
+        </a>
         <a href="#tools/iceberg" class="tool-mini-card">
           <strong>${getIconSvg('compass')} 冰山原則策略配對器</strong>
           <span>由 40 個可見表徵探索水面下可能成因，即時配對對應類別與第一層策略。</span>
         </a>
         <a href="#tools/profile" class="tool-mini-card">
-          <strong>${getIconSvg('users')} 一頁檔案（One Page Profile）生成器</strong>
+          <strong>${getIconSvg('users')} 一頁檔案（One Page Profile）</strong>
           <span>內置可愛 SVG 頭像與暱稱欄位，右側即時預覽並一鍵列印 A4 PDF。</span>
         </a>
         <a href="#tools/calm" class="tool-mini-card">
-          <strong>${getIconSvg('heart-handshake')} 以人為本冷靜計劃卡生成器</strong>
+          <strong>${getIconSvg('heart-handshake')} 以人為本冷靜計劃卡</strong>
           <span>支援切換「A4 牆貼版」或「書桌摺疊小卡版（一頁 2 張）」，iPad 列印保留色塊。</span>
-        </a>
-        <a href="#tools/checklist" class="tool-mini-card">
-          <strong>${getIconSvg('clipboard')} 擬卷無障礙 11 項核對清單</strong>
-          <span>互動勾選進度條、一鍵重置，支援列印具教師／SENCO 簽核欄的 A4 版本。</span>
         </a>
       </div>
     </section>
@@ -124,7 +132,7 @@ export function renderHomeView(container, ctx) {
 
   container.querySelector('#home-btn-teacher').addEventListener('click', () => {
     setRole('teacher', { rerender: false });
-    navigate('#library');
+    navigate('#teacher');
   });
   container.querySelector('#home-btn-parent').addEventListener('click', () => {
     setRole('parent', { rerender: false });

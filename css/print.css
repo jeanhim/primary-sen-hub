@@ -217,3 +217,69 @@
 .print-only-block {
   display: none;
 }
+
+/* =========================================================
+   Scoped Print Modes for Teacher Practical Expansion
+   ========================================================= */
+@media print {
+  /* Lesson Prep Differentiation Sheet (A4) */
+  body[data-print-mode="lesson-prep-a4"] #app-main * { visibility: hidden; }
+  body[data-print-mode="lesson-prep-a4"] #lesson-prep-sheet,
+  body[data-print-mode="lesson-prep-a4"] #lesson-prep-sheet * { visibility: visible; }
+  body[data-print-mode="lesson-prep-a4"] #lesson-prep-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    border: 1.5px solid #0F766E !important;
+    padding: 8mm !important;
+    background: #FFFFFF !important;
+  }
+  body[data-print-mode="lesson-prep-a4"] .print-only-block { display: block !important; }
+
+  /* Dictation Home-School Plan Sheet (A4) */
+  body[data-print-mode="dictation-a4"] #app-main * { visibility: hidden; }
+  body[data-print-mode="dictation-a4"] #dictation-preview-sheet,
+  body[data-print-mode="dictation-a4"] #dictation-preview-sheet * { visibility: visible; }
+  body[data-print-mode="dictation-a4"] #dictation-preview-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    padding: 8mm !important;
+    background: #FFFFFF !important;
+    border: 2px solid #0F766E !important;
+  }
+
+  /* 4-Up Crisis Pocket Cards (A4 2x2) */
+  body[data-print-mode="crisis-4up"] #app-main * { visibility: hidden; }
+  body[data-print-mode="crisis-4up"] #crisis-print-sheet,
+  body[data-print-mode="crisis-4up"] #crisis-print-sheet * { visibility: visible; }
+  body[data-print-mode="crisis-4up"] .print-only-block { display: block !important; }
+  body[data-print-mode="crisis-4up"] #crisis-print-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5mm !important;
+  }
+
+  /* ABC Behaviour Observation Sheet (A4) */
+  body[data-print-mode="abc-a4"] #app-main * { visibility: hidden; }
+  body[data-print-mode="abc-a4"] #abc-preview-sheet,
+  body[data-print-mode="abc-a4"] #abc-preview-sheet * { visibility: visible; }
+  body[data-print-mode="abc-a4"] #abc-preview-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    padding: 8mm !important;
+    background: #FFFFFF !important;
+    border: 2px solid #0F766E !important;
+  }
+  body[data-print-mode="abc-a4"] .profile-sheet-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}

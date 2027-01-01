@@ -2001,3 +2001,394 @@ html[data-theme="high-contrast"] .school-banner {
 .mb-2 { margin-bottom: 1rem; }
 .mb-3 { margin-bottom: 1.5rem; }
 .flex-wrap-gap { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+
+/* =========================================================
+   TEACHER PRACTICAL EXPANSION (Dual-Axis, Subjects, Dictation, Crisis & ABC)
+   ========================================================= */
+.teacher-nav-groups {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: 1fr;
+  margin-bottom: 1.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1rem;
+  box-shadow: var(--shadow-xs);
+}
+@media (min-width: 960px) {
+  .teacher-nav-groups {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    align-items: center;
+  }
+}
+.teacher-nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.teacher-group-label {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius-pill);
+  letter-spacing: 0.02em;
+}
+.teacher-group-label.is-practical {
+  background: var(--primary-tint);
+  color: var(--primary);
+  border: 1px solid var(--primary-border);
+}
+.teacher-group-label.is-assessment {
+  background: var(--secondary-tint);
+  color: var(--secondary);
+  border: 1px solid var(--secondary-border);
+}
+.teacher-group-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* Subject Differentiation Tabs & 3-Stage Columns */
+.subject-tab-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.subject-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 46px;
+  padding: 0.5rem 1.05rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.subject-tab:hover {
+  border-color: var(--sub-color, var(--primary));
+  color: var(--sub-color, var(--primary));
+}
+.subject-tab[aria-selected="true"] {
+  background: var(--sub-color, var(--primary));
+  border-color: var(--sub-color, var(--primary));
+  color: #FFFFFF;
+}
+html[data-theme="high-contrast"] .subject-tab[aria-selected="true"] {
+  background: #FFE600;
+  border-color: #FFE600;
+  color: #000000;
+}
+
+.subject-focus-banner {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 5px solid var(--sub-color, var(--primary));
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.15rem;
+}
+.subject-focus-banner strong { color: var(--text-main); }
+
+.stage-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 960px) {
+  .stage-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+}
+.stage-column {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.stage-column-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid var(--primary-border);
+}
+.diff-card {
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 0.95rem;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+.diff-card.is-selected {
+  border-color: var(--primary);
+  background: var(--primary-tint);
+}
+.diff-card-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  cursor: pointer;
+  margin-bottom: 0.45rem;
+}
+.diff-card-check input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-top: 0.12rem;
+  accent-color: var(--primary);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.diff-card-title {
+  font-weight: 700;
+  color: var(--text-main);
+  font-size: 0.96rem;
+  line-height: 1.35;
+}
+.diff-tip {
+  background: var(--bg-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.65rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.prep-sheet-card {
+  border-left: 5px solid var(--primary);
+}
+.prep-stage-group {
+  margin-top: 0.75rem;
+}
+.prep-stage-group h4 {
+  color: var(--primary);
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+}
+.prep-stage-group ul { margin: 0; padding-left: 1.2rem; }
+.prep-stage-group li { margin-bottom: 0.35rem; font-size: 0.92rem; }
+
+.copy-toast {
+  background: var(--badge-std-bg);
+  color: var(--badge-std-text);
+  border: 1.5px solid var(--badge-std-border);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.85rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin: 0.65rem 0;
+}
+
+/* Dictation Preview Sheet */
+.dict-sheet-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: #F0FDFA;
+  border: 1.5px solid #99F6E4;
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  margin-bottom: 0.85rem;
+}
+.dict-sheet-section {
+  background: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid #0F766E;
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  margin-bottom: 0.85rem;
+}
+.dict-sheet-section h4 {
+  color: #0F766E;
+  margin: 0 0 0.45rem;
+  font-size: 0.96rem;
+}
+.dict-preview-group { margin-bottom: 0.55rem; }
+.dict-preview-group:last-child { margin-bottom: 0; }
+.dict-preview-group h5 {
+  margin: 0 0 0.25rem;
+  font-size: 0.88rem;
+  color: #334155;
+}
+.dict-preview-group ul { margin: 0; padding-left: 1.15rem; font-size: 0.88rem; color: #1E293B; }
+.dict-preview-group li { margin-bottom: 0.3rem; }
+.dict-custom-note {
+  margin: 0.55rem 0 0;
+  padding-top: 0.45rem;
+  border-top: 1px dashed #CBD5E1;
+  font-size: 0.88rem;
+  color: #1E293B;
+}
+
+/* Classroom Crisis 30-Second Flash Cards */
+.crisis-btn-grid {
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (min-width: 768px) {
+  .crisis-btn-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.crisis-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  min-height: 68px;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-color);
+  border-left: 5px solid var(--sc-color, var(--primary));
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+.crisis-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--sc-color, var(--primary));
+}
+.crisis-btn[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--sc-color, var(--primary)) 10%, var(--bg-surface));
+  border-color: var(--sc-color, var(--primary));
+  box-shadow: var(--shadow-sm);
+}
+html[data-theme="high-contrast"] .crisis-btn[aria-pressed="true"] {
+  background: #FFE600;
+  color: #000000;
+  border-color: #FFE600;
+}
+html[data-theme="high-contrast"] .crisis-btn[aria-pressed="true"] .crisis-btn-tag {
+  color: #000000;
+}
+.crisis-btn-tag {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.crisis-btn-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.crisis-flash-card {
+  background: var(--bg-surface);
+  border: 2px solid var(--sc-color, var(--primary));
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-md);
+}
+.crisis-flash-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+.crisis-3col {
+  display: grid;
+  gap: 0.85rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 860px) {
+  .crisis-3col { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.crisis-col {
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.05rem;
+  border: 1.5px solid transparent;
+}
+.crisis-col h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 0.5rem;
+  font-size: 0.98rem;
+}
+.crisis-col ul { margin: 0; padding-left: 1.15rem; font-size: 0.94rem; }
+.crisis-col li { margin-bottom: 0.45rem; font-weight: 500; }
+.crisis-col.col-do {
+  background: var(--secondary-tint);
+  border-color: var(--secondary-border);
+  color: var(--text-main);
+}
+.crisis-col.col-do h4 { color: var(--secondary); }
+.crisis-col.col-say {
+  background: var(--do-bg);
+  border-color: var(--do-border);
+  color: var(--do-text);
+}
+.crisis-col.col-say h4 { color: var(--do-text); }
+.crisis-col.col-avoid {
+  background: var(--dont-bg);
+  border-color: var(--dont-border);
+  color: var(--dont-text);
+}
+.crisis-col.col-avoid h4 { color: var(--dont-text); }
+
+.crisis-aftercare {
+  margin-top: 0.95rem;
+  padding: 0.7rem 0.95rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  font-size: 0.9rem;
+  color: var(--text-body);
+}
+
+/* 4-up A4 Pocket Cards */
+.crisis-print-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5mm;
+}
+.crisis-pocket-card {
+  border: 1.5px dashed #475569;
+  border-top: 4px solid var(--sc-color, #0F766E);
+  border-radius: 8px;
+  padding: 4mm;
+  background: #FFFFFF;
+  color: #0F172A;
+  break-inside: avoid;
+}
+.crisis-pocket-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #CBD5E1;
+  padding-bottom: 2mm;
+  margin-bottom: 2.5mm;
+  font-size: 10.5pt;
+}
+.crisis-pocket-head span { font-size: 8pt; color: #475569; font-weight: 600; }
+.crisis-pocket-block {
+  border-radius: 5px;
+  padding: 2mm 2.5mm;
+  margin-bottom: 2mm;
+  font-size: 8.5pt;
+  line-height: 1.35;
+}
+.crisis-pocket-block:last-child { margin-bottom: 0; }
+.crisis-pocket-block h5 { margin: 0 0 1mm; font-size: 8.5pt; }
+.crisis-pocket-block ul { margin: 0; padding-left: 3.5mm; }
+.crisis-pocket-block li { margin-bottom: 0.8mm; }
+.crisis-pocket-block.do-block { background: #EFF6FF; color: #1E3A8A; }
+.crisis-pocket-block.say-block { background: #ECFDF5; color: #065F46; }
+.crisis-pocket-block.dont-block { background: #FEF2F2; color: #991B1B; }
