@@ -222,3 +222,39 @@ export async function copyTextToClipboard(text) {
     return false;
   }
 }
+
+/**
+ * Mobile / Portrait-Tablet helper bar to jump between form editor & live A4 preview
+ */
+export function renderPreviewJumpBar(previewId, label = '查看即時 A4 預覽 ↓') {
+  return `
+    <div class="mobile-preview-bar no-print">
+      <button type="button" class="btn btn-secondary btn-sm" data-jump-preview="${escapeAttr(previewId)}">
+        ${escapeHtml(label)}
+      </button>
+    </div>
+  `;
+}
+
+export function renderBackToFormButton(formSelector, label = '返回編輯表單 ↑') {
+  return `
+    <button type="button" class="btn btn-outline btn-sm mobile-back-to-form no-print" data-jump-form="${escapeAttr(formSelector)}">
+      ${escapeHtml(label)}
+    </button>
+  `;
+}
+
+export function bindPreviewJumpBars(container) {
+  container.querySelectorAll('[data-jump-preview]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = container.querySelector(`#${btn.dataset.jumpPreview}`) || document.getElementById(btn.dataset.jumpPreview);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+  container.querySelectorAll('[data-jump-form]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = container.querySelector(btn.dataset.jumpForm);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+}

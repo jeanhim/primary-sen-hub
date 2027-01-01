@@ -3,7 +3,7 @@
  * ZERO PII: Pure in-memory state — NEVER writes to localStorage or uploads anywhere.
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
 
 const AVATARS = [
   {
@@ -129,6 +129,7 @@ export function renderOnePageProfile(container) {
   function renderForm() {
     container.innerHTML = `
       ${renderZeroPiiBanner('profile-clear-all')}
+      ${renderPreviewJumpBar('profile-preview-sheet')}
 
       <div class="builder-layout">
         <section class="card tool-form-panel no-print" aria-label="一頁檔案填寫表單">
@@ -213,6 +214,7 @@ export function renderOnePageProfile(container) {
         <section class="preview-sticky" aria-label="一頁檔案即時預覽">
           <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
             <strong style="color:var(--text-main);">即時 A4 預覽</strong>
+            ${renderBackToFormButton('.tool-form-panel')}
             <span class="form-hint">列印時自動隱藏表單與導覽列，保留柔和色塊</span>
           </div>
           <div id="profile-preview-sheet" class="profile-sheet"></div>
@@ -221,6 +223,7 @@ export function renderOnePageProfile(container) {
     `;
 
     updatePreview();
+    bindPreviewJumpBars(container);
 
     const bindInput = (id, key) => {
       const el = container.querySelector(`#${id}`);

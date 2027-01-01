@@ -6,7 +6,7 @@
  * ZERO PII: pure in-memory state — NEVER writes to localStorage.
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
 
 export function renderDictationBuilder(container, ctx) {
   const db = ctx.data.teacherToolkits?.dictationBuilder || {};
@@ -166,6 +166,7 @@ export function renderDictationBuilder(container, ctx) {
   function render() {
     container.innerHTML = `
       ${renderZeroPiiBanner('dict-clear-all')}
+      ${renderPreviewJumpBar('dictation-preview-sheet')}
 
       <div class="builder-layout">
         <section class="card tool-form-panel no-print" aria-label="默書調適方案設定">
@@ -249,6 +250,7 @@ export function renderDictationBuilder(container, ctx) {
         <section class="preview-sticky" aria-label="家校默書配合單即時預覽">
           <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
             <strong style="color:var(--text-main);">即時 A4 預覽（自動偵測合規徽章）</strong>
+            ${renderBackToFormButton('.tool-form-panel')}
             <span class="form-hint">勾選改動範圍或給分制會即時轉為琥珀警示</span>
           </div>
           <div id="dictation-preview-sheet" class="profile-sheet" style="--sheet-accent:#0F766E;--sheet-tint:#F0FDFA;"></div>
@@ -257,6 +259,7 @@ export function renderDictationBuilder(container, ctx) {
     `;
 
     updatePreview();
+    bindPreviewJumpBars(container);
 
     container.querySelectorAll('[data-dict-sub]').forEach((btn) => {
       btn.addEventListener('click', () => {

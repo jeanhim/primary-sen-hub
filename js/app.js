@@ -46,7 +46,7 @@ function parseHash() {
 }
 
 function updateNavActive(route) {
-  document.querySelectorAll('.primary-nav .nav-link').forEach((link) => {
+  document.querySelectorAll('.primary-nav .nav-link, .mobile-bottom-nav .mobile-nav-link').forEach((link) => {
     if (link.dataset.nav === route) {
       link.setAttribute('aria-current', 'page');
     } else {

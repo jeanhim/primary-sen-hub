@@ -4,7 +4,7 @@
  * ZERO PII: Pure in-memory state — NEVER writes to localStorage.
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
 
 const TRIGGERS = [
   '課室很嘈雜', '臨時轉堂／改行程', '功課太多太難', '寫錯字要擦改',
@@ -133,6 +133,7 @@ export function renderCalmPlanCard(container) {
   function render() {
     container.innerHTML = `
       ${renderZeroPiiBanner('calm-clear-all')}
+      ${renderPreviewJumpBar('calm-preview-sheet', '查看即時預覽 ↓')}
 
       <div class="builder-layout">
         <section class="card tool-form-panel no-print" aria-label="冷靜計劃卡設定">
@@ -185,6 +186,7 @@ export function renderCalmPlanCard(container) {
         <section class="preview-sticky" aria-label="冷靜計劃卡預覽">
           <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
             <strong style="color:var(--text-main);">即時預覽（${state.layout === 'desk' ? '書桌摺疊小卡版・一頁 2 張' : 'A4 牆貼版'}）</strong>
+            ${renderBackToFormButton('.tool-form-panel')}
             <span class="form-hint">iPad／桌面列印會自動保留柔和色塊</span>
           </div>
           <div id="calm-preview-sheet" class="calm-preview-shell"></div>
@@ -193,6 +195,7 @@ export function renderCalmPlanCard(container) {
     `;
 
     updatePreview();
+    bindPreviewJumpBars(container);
 
     const bind = (id, key) => {
       const el = container.querySelector(`#${id}`);

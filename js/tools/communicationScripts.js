@@ -11,7 +11,10 @@ import {
   renderZeroPiiBanner,
   copyTextToClipboard,
   triggerScopedPrint,
-  announce
+  announce,
+  renderPreviewJumpBar,
+  renderBackToFormButton,
+  bindPreviewJumpBars
 } from '../utils.js';
 import { speakText } from '../udlToolbar.js';
 
@@ -258,6 +261,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
         ${showPrep ? `
           <div class="mt-2">
             ${renderZeroPiiBanner('comm-clear-all')}
+            ${renderPreviewJumpBar('comm-prep-sheet', '查看準備單 A4 預覽 ↓')}
 
             <div class="builder-layout">
               <div class="tool-form-panel no-print">
@@ -286,7 +290,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
                 <div class="form-field">
                   <div class="flex-wrap-gap" style="justify-content:space-between;margin-bottom:0.25rem;">
                     <label for="cp-opening" style="margin:0;">建議開場句</label>
-                    ${active ? `<button type="button" id="comm-fill-opening" class="btn btn-outline btn-sm" style="min-height:36px;padding:0.2rem 0.65rem;font-size:0.82rem;">帶入此場景建議開場句</button>` : ''}
+                    ${active ? `<button type="button" id="comm-fill-opening" class="btn btn-outline btn-sm">帶入此場景建議開場句</button>` : ''}
                   </div>
                   <textarea id="cp-opening" class="textarea" style="min-height:70px;" placeholder="可直接按右上按鈕帶入上方場景開場句…">${escapeHtml(prep.openingLine)}</textarea>
                 </div>
@@ -305,6 +309,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
               <div class="preview-sticky">
                 <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
                   <strong style="color:var(--text-main);">即時 A4 預覽</strong>
+                  ${renderBackToFormButton('.tool-form-panel')}
                   <div class="flex-wrap-gap">
                     <button type="button" id="comm-prep-copy" class="btn btn-secondary btn-sm">${getIconSvg('copy')}複製純文字</button>
                     <button type="button" id="comm-prep-print" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印 A4</button>
@@ -381,6 +386,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
 
     if (showPrep) {
       updatePrepPreview();
+      bindPreviewJumpBars(container);
       const bind = (id, key) => {
         const el = container.querySelector(`#${id}`);
         if (!el) return;

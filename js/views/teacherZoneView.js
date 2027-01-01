@@ -180,24 +180,24 @@ export function renderTeacherZoneView(container, ctx) {
             </thead>
             <tbody>
               <tr class="row-allowed">
-                <td><strong>${getIconSvg('check-circle')} 容許使用電腦讀屏器</strong></td>
-                <td>
+                <td data-label="項目類別（讀寫困難生適用範圍）"><strong>${getIconSvg('check-circle')} 容許使用電腦讀屏器</strong></td>
+                <td data-label="卷別／部分明細">
                   <ul style="margin:0;">
                     ${(app.screenReaderAllowed || []).map((t) => `<li>${escapeHtml(t)}</li>`).join('')}
                   </ul>
                 </td>
               </tr>
               <tr class="row-allowed">
-                <td><strong>${getIconSvg('check-circle')} 容許真人讀卷／查問字詞讀音</strong></td>
-                <td>
+                <td data-label="項目類別（讀寫困難生適用範圍）"><strong>${getIconSvg('check-circle')} 容許真人讀卷／查問字詞讀音</strong></td>
+                <td data-label="卷別／部分明細">
                   <ul style="margin:0;">
                     ${(app.humanReaderOrAskPronunciationAllowed || []).map((t) => `<li>${escapeHtml(t)}</li>`).join('')}
                   </ul>
                 </td>
               </tr>
               <tr class="row-prohibited">
-                <td><strong>${getIconSvg('x-circle')} 嚴禁使用（會改變考核性質）</strong></td>
-                <td>
+                <td data-label="項目類別（讀寫困難生適用範圍）"><strong>${getIconSvg('x-circle')} 嚴禁使用（會改變考核性質）</strong></td>
+                <td data-label="卷別／部分明細">
                   <ul style="margin:0;">
                     ${(app.strictlyProhibited || []).map((t) => `<li><strong>${escapeHtml(t)}</strong></li>`).join('')}
                   </ul>
@@ -230,16 +230,16 @@ export function renderTeacherZoneView(container, ctx) {
 
       const tiersHtml = (exRules.threeTierClassification || []).map((tier) => `
         <tr>
-          <td>
+          <td data-label="類別與合規徽章">
             <strong>${escapeHtml(tier.labelZh)}</strong>
             <div class="mt-1">${renderAccommodationBadge(tier)}</div>
           </td>
-          <td>
+          <td data-label="典型例子">
             <ul style="margin:0;">
               ${(tier.examples || []).map((ex) => `<li>${escapeHtml(ex)}</li>`).join('')}
             </ul>
           </td>
-          <td>
+          <td data-label="呈分試・成績表・教育局填報">
             <p style="margin:0 0 0.25rem;"><strong>呈分試：</strong>${tier.allowedInSspa === true ? '適用' : tier.allowedInSspa === false ? '不適用' : escapeHtml(tier.allowedInSspa)}</p>
             <p style="margin:0 0 0.25rem;"><strong>成績表註明：</strong>${tier.reportCardNoteRequired ? '必須註明' : '不宜註明'}</p>
             <p style="margin:0;"><strong>教育局填報：</strong>${tier.edbReportingRequired === false ? '無須填報' : escapeHtml(tier.edbReportingRequired)}</p>

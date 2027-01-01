@@ -4,7 +4,7 @@
  * ZERO PII: pure in-memory state — NEVER writes to localStorage.
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
 import { speakText } from '../udlToolbar.js';
 
 export function renderClassroomCrisisCards(container, ctx) {
@@ -254,6 +254,7 @@ export function renderClassroomCrisisCards(container, ctx) {
         ${showAbc ? `
           <div class="mt-2">
             ${renderZeroPiiBanner('abc-clear-all')}
+            ${renderPreviewJumpBar('abc-preview-sheet', '查看 ABC A4 預覽 ↓')}
 
             <div class="builder-layout">
               <div class="tool-form-panel no-print">
@@ -303,6 +304,7 @@ export function renderClassroomCrisisCards(container, ctx) {
               <div class="preview-sticky">
                 <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
                   <strong style="color:var(--text-main);">即時 A4 預覽</strong>
+                  ${renderBackToFormButton('.tool-form-panel')}
                   <button type="button" id="abc-print-btn" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印 A4 速記表</button>
                 </div>
                 <div id="abc-preview-sheet" class="profile-sheet" style="--sheet-accent:#0F766E;--sheet-tint:#F0FDFA;"></div>
@@ -373,6 +375,7 @@ export function renderClassroomCrisisCards(container, ctx) {
 
     if (showAbc) {
       updateAbcPreview();
+      bindPreviewJumpBars(container);
       const bindInput = (id, key) => {
         const el = container.querySelector(`#${id}`);
         if (!el) return;

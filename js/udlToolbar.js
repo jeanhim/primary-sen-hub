@@ -107,23 +107,23 @@ function splitIntoChunks(text, maxLen = 150) {
 
 function updateSpeechUi(statusText = '') {
   if (!toolbarEl) return;
-  const playBtn = toolbarEl.querySelector('[data-tts="play"]');
+  const playBtns = toolbarEl.querySelectorAll('[data-tts="play"]');
   const pauseBtn = toolbarEl.querySelector('[data-tts="pause"]');
   const stopBtn = toolbarEl.querySelector('[data-tts="stop"]');
   const statusEl = toolbarEl.querySelector('#udl-tts-status');
 
   if (!speechSupported) {
-    if (playBtn) playBtn.disabled = true;
+    playBtns.forEach((b) => { b.disabled = true; });
     if (pauseBtn) pauseBtn.disabled = true;
     if (stopBtn) stopBtn.disabled = true;
     if (statusEl) statusEl.textContent = '此瀏覽器不支援語音朗讀';
     return;
   }
 
-  if (playBtn) {
+  playBtns.forEach((playBtn) => {
     playBtn.setAttribute('aria-pressed', speechState === 'speaking' ? 'true' : 'false');
     playBtn.innerHTML = `${getIconSvg('volume')}<span>${speechState === 'speaking' ? '朗讀中' : '朗讀本頁'}</span>`;
-  }
+  });
   if (pauseBtn) {
     pauseBtn.disabled = speechState === 'idle';
     pauseBtn.innerHTML = speechState === 'paused'
@@ -238,6 +238,12 @@ function togglePauseResume() {
   }
 }
 
+const THEME_SHORT_LABELS = {
+  white: '純白',
+  ivory: '象牙色',
+  'high-contrast': '高對比'
+};
+
 function syncPressedButtons() {
   if (!toolbarEl) return;
   toolbarEl.querySelectorAll('[data-font-scale]').forEach((btn) => {
@@ -252,6 +258,10 @@ function syncPressedButtons() {
   toolbarEl.querySelectorAll('[data-rate]').forEach((btn) => {
     btn.setAttribute('aria-pressed', Number(btn.dataset.rate) === prefs.rate ? 'true' : 'false');
   });
+  const summaryEl = toolbarEl.querySelector('#udl-compact-summary');
+  if (summaryEl) {
+    summaryEl.textContent = `${prefs.fontScale}% · ${THEME_SHORT_LABELS[prefs.theme] || '純白'}`;
+  }
 }
 
 export function initUdlToolbar() {
@@ -273,7 +283,18 @@ export function initUdlToolbar() {
   if (!toolbarEl) return;
 
   toolbarEl.innerHTML = `
-    <div class="container udl-inner">
+    <div class="udl-compact-bar">
+      <button type="button" class="udl-btn udl-btn-primary" data-tts="play" aria-pressed="false">
+        ${getIconSvg('volume')}<span>朗讀本頁</span>
+      </button>
+      <span id="udl-compact-summary" class="udl-compact-summary" aria-hidden="true"></span>
+      <button type="button" id="udl-collapse-toggle" class="udl-btn" aria-expanded="false" aria-controls="udl-controls-panel">
+        <span>閱讀設定</span>
+        <span class="udl-toggle-caret" aria-hidden="true">▾</span>
+      </button>
+    </div>
+
+    <div id="udl-controls-panel" class="container udl-inner udl-controls-panel">
       <div class="udl-group" role="group" aria-label="字體大小">
         <span class="udl-label">${getIconSvg('font')}<span>字體</span></span>
         <button type="button" class="udl-btn" data-font-scale="100" aria-pressed="true" aria-label="標準字體 100%">100%</button>
@@ -315,9 +336,27 @@ export function initUdlToolbar() {
   syncPressedButtons();
   updateSpeechUi();
 
+  const toggleBtn = toolbarEl.querySelector('#udl-collapse-toggle');
+  const panelEl = toolbarEl.querySelector('#udl-controls-panel');
+
+  function setPanelOpen(open) {
+    if (!toggleBtn || !panelEl) return;
+    panelEl.classList.toggle('is-open', open);
+    toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggleBtn.innerHTML = open
+      ? `<span>收合設定</span><span class="udl-toggle-caret" aria-hidden="true">▴</span>`
+      : `<span>閱讀設定</span><span class="udl-toggle-caret" aria-hidden="true">▾</span>`;
+  }
+
   toolbarEl.addEventListener('click', (e) => {
     const btn = e.target.closest('button');
     if (!btn) return;
+
+    if (btn.id === 'udl-collapse-toggle') {
+      const nextOpen = !panelEl.classList.contains('is-open');
+      setPanelOpen(nextOpen);
+      return;
+    }
 
     if (btn.dataset.fontScale) {
       prefs.fontScale = btn.dataset.fontScale;
@@ -357,11 +396,17 @@ export function initUdlToolbar() {
     }
   });
 
-  // Keyboard shortcut: Esc stops active TTS
+  // Keyboard shortcut: Esc stops active TTS and closes expanded mobile/tablet UDL drawer
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && speechState !== 'idle') {
-      stopSpeaking();
-      announce('已按 Esc 停止朗讀');
+    if (e.key === 'Escape') {
+      if (speechState !== 'idle') {
+        stopSpeaking();
+        announce('已按 Esc 停止朗讀');
+      }
+      if (panelEl && panelEl.classList.contains('is-open')) {
+        setPanelOpen(false);
+        if (toggleBtn) toggleBtn.focus();
+      }
     }
   });
 

@@ -2,7 +2,7 @@
 <html lang="zh-Hant-HK" data-font-scale="100" data-line-height="1.6" data-theme="white">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="小學全校參與融合教育支援平台（Primary SEN Support Hub）：專為香港小學教師及家長而設的無障礙融合教育資訊、策略配對與實用工具平台，嚴守零學生個人資料（Zero PII）原則。">
   <title>小學全校參與融合教育支援平台 | Primary SEN Support Hub</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%230F766E'/%3E%3Cpath d='M9.5 23.5c2.2-2.6 5.2-3.9 8.5-3.9s6.3 1.3 8.5 3.9' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='13' cy='13.5' r='2.7' fill='%23FFFFFF'/%3E%3Ccircle cx='23' cy='13.5' r='2.7' fill='%2399F6E4'/%3E%3Ccircle cx='18' cy='11.2' r='3' fill='%23FFFFFF'/%3E%3C/svg%3E">
@@ -104,6 +104,34 @@
       <p class="footer-note">純前端靜態應用程式・僅於本機瀏覽器運行・外觀設定保存於 localStorage，互動工具輸入資料不會上傳亦預設不寫入本機儲存。</p>
     </div>
   </footer>
+
+  <!-- 手機底部常駐導覽列（< 768px 顯示） -->
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav no-print" aria-label="手機快速導覽">
+    <a href="#home" class="mobile-nav-link" data-nav="home">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>首頁</span>
+    </a>
+    <a href="#library" class="mobile-nav-link" data-nav="library">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      <span>速查庫</span>
+    </a>
+    <a href="#teacher" class="mobile-nav-link" data-nav="teacher">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      <span>教師</span>
+    </a>
+    <a href="#parent" class="mobile-nav-link" data-nav="parent">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+      <span>家長</span>
+    </a>
+    <a href="#tools" class="mobile-nav-link" data-nav="tools">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      <span>工具</span>
+    </a>
+    <a href="#resources" class="mobile-nav-link" data-nav="resources">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>資源</span>
+    </a>
+  </nav>
 
   <script type="module" src="./js/app.js"></script>
 </body>

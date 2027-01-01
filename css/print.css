@@ -302,3 +302,13 @@
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 }
+
+@media print {
+  /* Hide mobile bottom nav, collapsible UDL compact strip & preview jump helpers */
+  .mobile-bottom-nav,
+  .mobile-preview-bar,
+  .mobile-back-to-form,
+  .udl-compact-bar {
+    display: none !important;
+  }
+}
