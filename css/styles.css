@@ -165,11 +165,11 @@ html[data-theme="high-contrast"] .udl-bar {
   cursor: not-allowed;
 }
 .udl-btn-primary {
-  background: rgba(20, 184, 166, 0.32);
-  border-color: #5EEAD4;
+  background: rgba(56, 189, 248, 0.28);
+  border-color: #7DD3FC;
 }
 .udl-btn-primary:hover {
-  background: rgba(20, 184, 166, 0.52);
+  background: rgba(56, 189, 248, 0.45);
 }
 html[data-theme="high-contrast"] .udl-btn {
   border-color: #FFE600;
@@ -731,7 +731,7 @@ html[data-theme="high-contrast"] .badge-tier {
   box-shadow: var(--shadow-sm);
 }
 html[data-theme="ivory"] .hero-panel {
-  background: linear-gradient(135deg, #F0F6F2 0%, #FFFDF7 60%, #F8F1E1 100%);
+  background: linear-gradient(135deg, #EAF4FC 0%, #FFFDF7 60%, #F8F1E1 100%);
 }
 html[data-theme="high-contrast"] .hero-panel {
   background: #0D0D0D;
@@ -1701,8 +1701,8 @@ html[data-theme="high-contrast"] .iceberg-underwater h4 {
 
 /* Live One-Page Profile Sheet (Light, printable card always crisp) */
 .profile-sheet {
-  --sheet-accent: #0F766E;
-  --sheet-tint: #F0FDFA;
+  --sheet-accent: #0277BD;
+  --sheet-tint: #F0F9FF;
   background: #FFFFFF;
   color: #0F172A;
   border: 2px solid var(--sheet-accent);
@@ -2195,8 +2195,8 @@ html[data-theme="high-contrast"] .subject-tab[aria-selected="true"] {
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.5rem;
-  background: #F0FDFA;
-  border: 1.5px solid #99F6E4;
+  background: #F0F9FF;
+  border: 1.5px solid #7DD3FC;
   border-radius: var(--radius-sm);
   padding: 0.85rem 1rem;
   margin-bottom: 0.85rem;
@@ -2204,13 +2204,13 @@ html[data-theme="high-contrast"] .subject-tab[aria-selected="true"] {
 .dict-sheet-section {
   background: #F8FAFC;
   border: 1px solid #CBD5E1;
-  border-left: 4px solid #0F766E;
+  border-left: 4px solid #0277BD;
   border-radius: var(--radius-sm);
   padding: 0.85rem 1rem;
   margin-bottom: 0.85rem;
 }
 .dict-sheet-section h4 {
-  color: #0F766E;
+  color: #0277BD;
   margin: 0 0 0.45rem;
   font-size: 0.96rem;
 }
@@ -2361,7 +2361,7 @@ html[data-theme="high-contrast"] .crisis-btn[aria-pressed="true"] .crisis-btn-ta
 }
 .crisis-pocket-card {
   border: 1.5px dashed #475569;
-  border-top: 4px solid var(--sc-color, #0F766E);
+  border-top: 4px solid var(--sc-color, #0277BD);
   border-radius: 8px;
   padding: 4mm;
   background: #FFFFFF;

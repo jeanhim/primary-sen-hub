@@ -126,7 +126,7 @@ export function renderDictationBuilder(container, ctx) {
     sheet.innerHTML = `
       <div class="dict-sheet-head">
         <div>
-          <h3 style="margin:0;color:#0F766E;">家校${escapeHtml(subjectLabel)}調適配合單（A4）</h3>
+          <h3 style="margin:0;color:#0277BD;">家校${escapeHtml(subjectLabel)}調適配合單（A4）</h3>
           <p style="margin:0.2rem 0 0;font-size:0.88rem;color:#475569;">學生代號：<strong>${escapeHtml(displayName)}</strong>　｜　年級：<strong>${escapeHtml(gradeBand)}</strong></p>
         </div>
         ${picked.some((o) => o.complianceType === 'modification')
@@ -253,7 +253,7 @@ export function renderDictationBuilder(container, ctx) {
             ${renderBackToFormButton('.tool-form-panel')}
             <span class="form-hint">勾選改動範圍或給分制會即時轉為琥珀警示</span>
           </div>
-          <div id="dictation-preview-sheet" class="profile-sheet" style="--sheet-accent:#0F766E;--sheet-tint:#F0FDFA;"></div>
+          <div id="dictation-preview-sheet" class="profile-sheet" style="--sheet-accent:#0277BD;--sheet-tint:#F0F9FF;"></div>
         </section>
       </div>
     `;

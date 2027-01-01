@@ -4,19 +4,19 @@
    ========================================================= */
 
 :root {
-  /* Brand Palette — Warm Inclusive Teal & Trust Blue */
-  --primary: #0F766E;
-  --primary-hover: #115E59;
-  --primary-soft: #CCFBF1;
-  --primary-tint: #F0FDFA;
-  --primary-border: #99F6E4;
+  /* Brand Palette — Clear Sky Blue & Calm Indigo */
+  --primary: #0277BD;
+  --primary-hover: #01579B;
+  --primary-soft: #E0F2FE;
+  --primary-tint: #F0F9FF;
+  --primary-border: #7DD3FC;
   --primary-contrast: #FFFFFF;
 
-  --secondary: #2563EB;
-  --secondary-hover: #1D4ED8;
-  --secondary-soft: #DBEAFE;
-  --secondary-tint: #EFF6FF;
-  --secondary-border: #BFDBFE;
+  --secondary: #4F46E5;
+  --secondary-hover: #4338CA;
+  --secondary-soft: #E0E7FF;
+  --secondary-tint: #EEF2FF;
+  --secondary-border: #C7D2FE;
   --secondary-contrast: #FFFFFF;
 
   /* Neutral Surfaces (Default Pure White Theme) */
@@ -35,7 +35,7 @@
 
   --border-color: #E2E8F0;
   --border-strong: #CBD5E1;
-  --focus-ring: #2563EB;
+  --focus-ring: #0284C7;
   --focus-ring-offset: #FFFFFF;
 
   /* Semantic Compliance Badges & Guardrails */
@@ -60,9 +60,9 @@
   --alert-border: #FCA5A5;
   --alert-accent: #B91C1C;
 
-  --pii-bg: #F0FDFA;
-  --pii-text: #115E59;
-  --pii-border: #5EEAD4;
+  --pii-bg: #F0F9FF;
+  --pii-text: #075985;
+  --pii-border: #7DD3FC;
 
   --do-bg: #ECFDF5;
   --do-text: #065F46;
@@ -106,8 +106,8 @@
   --transition-base: 220ms ease;
 
   /* Accent defaults for teacher / parent cards */
-  --teacher-accent: #0F766E;
-  --teacher-tint: #F0FDFA;
+  --teacher-accent: #0277BD;
+  --teacher-tint: #F0F9FF;
   --parent-accent: #B45309;
   --parent-tint: #FFFBEB;
   --parent-border: #FDE68A;
@@ -152,10 +152,11 @@ html[data-theme="ivory"] {
   --border-strong: #CEC2A9;
   --focus-ring-offset: #FBF8F1;
 
-  --primary-tint: #EFF6F2;
-  --secondary-tint: #F0F3F8;
+  --primary-tint: #EEF5FA;
+  --secondary-tint: #F1F2FA;
+  --teacher-tint: #EEF5FA;
   --parent-tint: #F9F0D8;
-  --pii-bg: #EEF6F2;
+  --pii-bg: #EDF4F9;
   --shadow-sm: 0 2px 6px rgba(35, 31, 26, 0.06);
   --shadow-md: 0 6px 18px rgba(35, 31, 26, 0.08);
 }

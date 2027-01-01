@@ -39,8 +39,8 @@ const AVATARS = [
 ];
 
 const THEME_OPTIONS = [
+  { id: 'sky', label: '晴朗天藍', accent: '#0277BD', tint: '#F0F9FF' },
   { id: 'teal', label: '溫潤青綠', accent: '#0F766E', tint: '#F0FDFA' },
-  { id: 'blue', label: '平靜海洋藍', accent: '#0369A1', tint: '#F0F9FF' },
   { id: 'amber', label: '陽光暖橙', accent: '#B45309', tint: '#FFFBEB' },
   { id: 'indigo', label: '柔和星辰紫', accent: '#4338CA', tint: '#EEF2FF' }
 ];
@@ -55,7 +55,7 @@ function createEmptyState() {
     nickname: '',
     gradeBand: 'P1-P3 初小',
     avatarId: 'star',
-    themeId: 'teal',
+    themeId: 'sky',
     strengths: '',
     interests: '',
     challenges: '',
