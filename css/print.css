@@ -1,0 +1,219 @@
+/* =========================================================
+   print.css — A4 & 2-Up Foldable Desk Card Print Styles
+   Preserves soft pastel backgrounds on iPad & Desktop print
+   ========================================================= */
+
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@media print {
+  *, *::before, *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  html, body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+    font-size: 12pt !important;
+    line-height: 1.45 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    min-height: auto !important;
+  }
+
+  /* Hide navigation, UDL bar, footer, controls & non-print chrome */
+  .no-print,
+  #udl-toolbar,
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .subtabs,
+  .filter-panel,
+  .pii-banner,
+  .tool-form-panel,
+  .page-actions,
+  button,
+  .btn {
+    display: none !important;
+  }
+
+  .app-main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Ensure cards never awkwardly split */
+  .card,
+  .strategy-card,
+  .acc-item,
+  .compliance-alert-box,
+  .dd-card,
+  .timeline-item,
+  .profile-sheet,
+  .calm-card-sheet,
+  .checklist-item,
+  .signoff-grid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* ---------------------------------------------------------
+     Scoped Print Mode: One Page Profile (A4 Portrait)
+     --------------------------------------------------------- */
+  body[data-print-mode="profile-a4"] #app-main * {
+    visibility: hidden;
+  }
+  body[data-print-mode="profile-a4"] #profile-preview-sheet,
+  body[data-print-mode="profile-a4"] #profile-preview-sheet * {
+    visibility: visible;
+  }
+  body[data-print-mode="profile-a4"] #profile-preview-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    border-width: 2px !important;
+    padding: 12mm !important;
+    background: #FFFFFF !important;
+  }
+  body[data-print-mode="profile-a4"] .profile-sheet-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  /* ---------------------------------------------------------
+     Scoped Print Mode: Calm Plan Card — A4 Wall Poster
+     --------------------------------------------------------- */
+  body[data-print-mode="calm-a4"] #app-main * {
+    visibility: hidden;
+  }
+  body[data-print-mode="calm-a4"] #calm-preview-sheet,
+  body[data-print-mode="calm-a4"] #calm-preview-sheet * {
+    visibility: visible;
+  }
+  body[data-print-mode="calm-a4"] #calm-preview-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    background: #FFFFFF !important;
+  }
+  body[data-print-mode="calm-a4"] .calm-card-sheet {
+    padding: 12mm !important;
+    min-height: 255mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+  body[data-print-mode="calm-a4"] .calm-quad-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6mm !important;
+    flex: 1;
+  }
+  body[data-print-mode="calm-a4"] .calm-quad {
+    padding: 5mm !important;
+  }
+
+  /* ---------------------------------------------------------
+     Scoped Print Mode: Calm Plan Card — 2-Up Foldable Desk Card
+     --------------------------------------------------------- */
+  body[data-print-mode="calm-desk"] #app-main * {
+    visibility: hidden;
+  }
+  body[data-print-mode="calm-desk"] #calm-preview-sheet,
+  body[data-print-mode="calm-desk"] #calm-preview-sheet * {
+    visibility: visible;
+  }
+  body[data-print-mode="calm-desk"] #calm-preview-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    display: flex;
+    flex-direction: column;
+    gap: 5mm;
+  }
+  body[data-print-mode="calm-desk"] .calm-card-sheet.is-desk {
+    padding: 5mm 7mm !important;
+    border: 1.5px solid #0284C7 !important;
+    max-height: 128mm;
+  }
+  body[data-print-mode="calm-desk"] .calm-quad-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 3.5mm !important;
+  }
+  body[data-print-mode="calm-desk"] .calm-quad {
+    padding: 3.5mm !important;
+  }
+  body[data-print-mode="calm-desk"] .calm-pill {
+    font-size: 9pt !important;
+    padding: 1.5mm 3mm !important;
+  }
+
+  /* ---------------------------------------------------------
+     Scoped Print Mode: Paper Design Checklist Sign-Off A4
+     --------------------------------------------------------- */
+  body[data-print-mode="checklist-a4"] #app-main * {
+    visibility: hidden;
+  }
+  body[data-print-mode="checklist-a4"] #checklist-print-area,
+  body[data-print-mode="checklist-a4"] #checklist-print-area * {
+    visibility: visible;
+  }
+  body[data-print-mode="checklist-a4"] #checklist-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    padding: 2mm !important;
+  }
+  body[data-print-mode="checklist-a4"] .checklist-item {
+    padding: 2.5mm 3.5mm !important;
+    margin-bottom: 2mm !important;
+    border-color: #94A3B8 !important;
+  }
+  body[data-print-mode="checklist-a4"] .print-only-block {
+    display: block !important;
+  }
+
+  /* ---------------------------------------------------------
+     Scoped Print Mode: Category Summary
+     --------------------------------------------------------- */
+  body[data-print-mode="category-summary"] .detail-print-section {
+    display: block !important;
+    margin-bottom: 6mm !important;
+  }
+  body[data-print-mode="category-summary"] .detail-tab-panel[hidden] {
+    display: block !important;
+    margin-top: 6mm;
+  }
+  body[data-print-mode="category-summary"] .detail-tab-panel[hidden]::before {
+    content: attr(data-print-title);
+    display: block;
+    font-size: 13pt;
+    font-weight: 700;
+    color: #0F766E;
+    border-bottom: 1.5px solid #0F766E;
+    padding-bottom: 2mm;
+    margin-bottom: 3mm;
+  }
+
+  /* Ensure links look clean on print */
+  a { text-decoration: none; color: inherit; }
+  .preview-sticky { position: static !important; }
+  .builder-layout { display: block !important; }
+}
+
+.print-only-block {
+  display: none;
+}

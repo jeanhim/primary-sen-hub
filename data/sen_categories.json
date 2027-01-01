@@ -1,0 +1,1446 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-01",
+  "complianceNotice": "本資料庫僅供教學與居家支援參考，嚴禁儲存任何學生個人資料（PII）或個別診斷紀錄。",
+  "categories": [
+    {
+      "id": "idd",
+      "officialNameZh": "智力發展障礙",
+      "officialNameEn": "Intellectual Developmental Disorder (IDD)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#0D9488",
+      "icon": "puzzle",
+      "summaryForTeacher": "學生智力功能顯著低於同齡水平，並於概念、社會及實用適應行為有顯著困難；須同時獲第一至第三層支援及訂立「個別學習計劃（IEP）」，並配合課程剪裁、小步子與生活化教學。",
+      "summaryForParent": "孩子的學習步伐與抽象理解較同齡慢，需要多一點時間、具體生活例子及反覆練習。透過家校合訂「個別學習計劃」，循序漸進培養基礎學習與獨立自理能力，孩子同樣能在關愛校園中穩步成長。",
+      "subtypes": [
+        {
+          "id": "idd_core",
+          "nameZh": "整體發展及適應行為困難",
+          "keyFeatures": [
+            "思維較具體，抽象及邏輯思考能力較弱",
+            "記憶力較弱、注意力較短暫，容易分心",
+            "語言表達能力弱、詞彙量有限，或伴隨發音不準",
+            "四肢或手眼協調欠靈活，影響日常自理及社交能力"
+          ]
+        }
+      ],
+      "strengths": [
+        "對具象、生活化及動手操作的任務較易投入",
+        "在清晰常規及持續正向鼓勵下，能穩步建立日常自理與合作習慣"
+      ],
+      "symptomTags": [
+        "abstract_concept_weak",
+        "working_memory_weak",
+        "slow_processing",
+        "fine_motor_weak",
+        "daily_living_support",
+        "social_cue_weak"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [1, 2, 3],
+        "escalationCriteria": "就讀普通學校的智力發展障礙學生於每個學習階段均須同時獲第一至第三層支援並訂立 IEP；若學生能跟隨大部分未經調適的課程，應諮詢校本教育心理學家考慮覆檢。若適應困難甚大，在家長同意下可透過「學校伙伴計劃」安排特殊學校暨資源中心短期暫讀計劃。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "idd-t1-01",
+            "dimension": "課程與分層教學",
+            "title": "課前預習、小步子與圖像解說",
+            "action": "課前提供核心詞彙預習；課堂採用適異教學及分層工作紙，以具體生活例子演繹、為文字配圖像解說、降低閱讀難度並運用鷹架提示，輔以實物及手勢配合口頭指示。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["abstract_concept_weak", "working_memory_weak"]
+          },
+          {
+            "id": "idd-t1-02",
+            "dimension": "環境與多感官參與",
+            "title": "座位調適與多元展示成果",
+            "action": "安排坐近教師及遠離門窗位置提升專注；運用輔助科技提高興趣，並容許學生以說話、畫畫、打字或多媒體等方式展示學習成果，多予具體讚賞。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["fine_motor_weak", "slow_processing"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "idd-t2-01",
+            "title": "學科核心鞏固與社適小組",
+            "action": "透過課後輔導鞏固核心學科知識，並配合社交小組、言語治療及課堂雙教師／教學助理協作，提供適時個人化指導。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "idd-t3-01",
+            "title": "個別學習計劃（IEP）與短期暫讀支援",
+            "action": "基於需要評估訂立最多 3 至 4 項 SMART 短期目標（涵蓋學科進度及社會適應技巧），每年至少檢討兩次，並扣連一對一演練、小組及大班應用；需要時透過「學校伙伴計劃」尋求特殊學校暨資源中心協作。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "將功課拆細為每次 5 至 10 分鐘的小任務，配合具體實物（如用硬幣、積木練數數）協助理解抽象概念。",
+          "建立固定作息及視覺時間表，每天重溫少量核心字詞，以多鼓勵、少責備維持學習動機。"
+        ],
+        "dailyAndEmotion": [
+          "在日常生活中刻意放手讓孩子練習自理步驟（如執書包、穿校服、簡單家務），把步驟化成圖卡張貼。",
+          "積極參與學校每年至少兩次的 IEP 會議，讓家校目標與提示方式保持一致。"
+        ],
+        "dosAndDonts": {
+          "do": "「你今日自己跟住圖卡執齊書包，仲記得帶齊功課袋，好叻好有責任感！」",
+          "dont": "「咁簡單教極都唔明，點解其他同學全部識你仲唔識？」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "配合 IEP 及剪裁課程縮減默書字詞範圍，採用給分制或認讀／配對／填充形式評核核心字詞。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "invigilation_and_layout",
+            "detail": "若應考同級一般試卷，可按功能缺損安排特別座位、提醒專注作答、放大試卷及容許直接在試卷作答。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "severe_functional_support",
+            "detail": "具較嚴重功能缺損者（小肌肉弱、極弱注意力、訊息處理極慢或嚴重溝通困難），經 IEP 會議參考 EP／ST／OT 建議，可安排中段短暫休息、電腦代筆、增加口試備試時間、與熟悉同學／非考生進行小組討論及延長作答時間。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [
+          {
+            "detail": "因大幅度課程剪裁而另設試卷（淺易文字句式、配生活情境及插圖、突顯關鍵詞、以選擇題／填充題／圈圖減少文字書寫要求）。",
+            "allowedInSspa": false,
+            "reportCardNoteRequired": true,
+            "governanceRule": "另設試卷不適用於公開考試、升中呈分試及全港性系統評估（TSA）；校內實施須經個案／IEP 會議議決並讓家長清晰知悉，且須於成績表註明改動部分及所佔分數。"
+          }
+        ],
+        "complianceAlerts": [
+          "官方已於 2025 年起統一採用「智力發展障礙（Intellectual Developmental Disorder）」取代舊稱「智力障礙」。",
+          "若於呈分試因嚴重困難須申請豁免呈報個別科目或卷別分數，必須先諮詢專業人士、取得家長同意存檔並向教育局學位分配組填報。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "小一學生之學習情況量表",
+          "適應行為與課堂持續觀察記錄"
+        ],
+        "assessmentProfessionals": [
+          "教育心理學家",
+          "臨床心理學家",
+          "衛生署／醫院管理局兒童體能智力測驗中心"
+        ]
+      },
+      "officialResources": [
+        "《支援於普通學校就讀有智障的學生：個別學習計劃運作手冊》【小學版】",
+        "《支援於普通學校就讀有智障的學生：學習及適應行為－相關資源》【小學版】",
+        "教育局通函第 116/2025 號「支援有特殊教育需要學生的『學校伙伴計劃』」"
+      ]
+    },
+    {
+      "id": "asd",
+      "officialNameZh": "自閉症",
+      "officialNameEn": "Autism Spectrum Disorder (ASD)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#0284C7",
+      "icon": "compass",
+      "summaryForTeacher": "源於社交溝通互動及偏執重複行為／感官處理兩大核心特徵；學生普遍具較強視覺辨識力，教師宜建立結構化環境、多用視覺提示與轉變預告，並有系統教授社交與情緒調控技巧。",
+      "summaryForParent": "孩子看世界和理解社交規則的方式較獨特，喜歡規律和可預測的安排，部分對聲音或光線較敏感。透過視覺時間表、預告轉變和具體教導情緒表達，能大大減低孩子的焦慮與衝突。",
+      "subtypes": [
+        {
+          "id": "asd_social",
+          "nameZh": "社交溝通及互動困難",
+          "keyFeatures": [
+            "較難解讀他人表情、語氣、身體語言及潛台詞（心智解讀及語用困難）",
+            "不善於理解及表達自身情緒，難以建立或維繫友誼",
+            "部分同時伴隨言語溝通障礙"
+          ]
+        },
+        {
+          "id": "asd_rigid_sensory",
+          "nameZh": "偏執／重複行為、狹隘興趣及感官異常",
+          "keyFeatures": [
+            "偏愛固定規律與特定行事方式，面對突發轉變或陌生環境易焦慮失控",
+            "容易過度專注細節而忽略宏觀重點",
+            "對聲音（如廣播器）、強光、氣味或觸感可能出現過度敏感或過低反應"
+          ]
+        }
+      ],
+      "strengths": [
+        "視覺辨識、圖像組織及記憶力往往較強",
+        "對感興趣的特定主題能展現高度專注、誠實守規及深入鑽研能力"
+      ],
+      "symptomTags": [
+        "transition_meltdown",
+        "sensory_overload",
+        "social_cue_weak",
+        "rigid_routine",
+        "pragmatic_difficulty",
+        "writing_avoidance"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [1, 2],
+        "escalationCriteria": "一般在不同發展階段均需第二層支援（兼具預防、發展及補救作用）。若出現顯著社適困難、嚴重情緒失衡、自傷或傷人行為、嚴重干擾課堂，或經系統化第二層訓練進步有限，諮詢教師、教育心理學家及家長後可提升至第三層支援（IEP）。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "asd-t1-01",
+            "dimension": "環境與感官調適",
+            "title": "結構化常規、轉變預告與感官緩衝",
+            "action": "保持課室有序並訂立清晰行為協約；事前預告火警演習、換老師或調堂等轉變；容許對聲音或強光過敏學生在需要時戴耳塞或按約定前往指定「冷靜區」稍作休息。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["transition_meltdown", "sensory_overload", "rigid_routine"]
+          },
+          {
+            "id": "asd-t1-02",
+            "dimension": "視覺與強項教學",
+            "title": "視覺組織圖、明確指令與多元評核",
+            "action": "運用腦圖、概念圖及課室視覺提示金句解說抽象概念與情緒步驟；指令須簡潔具體；融入學生感興趣的主題元素，並在作文或科學操作課安排教學助理協作。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["writing_avoidance", "social_cue_weak"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "asd-t2-01",
+            "title": "社交溝通與情緒調控小組",
+            "action": "依據《全校參與分層支援有自閉症的學生—學校支援模式》及「賽馬會喜伴同行計劃」資源套，提供個人化目標之小組訓練，教授心智解讀、執行功能及情緒調節。"
+          },
+          {
+            "id": "asd-t2-02",
+            "title": "強項導向朋輩導師角色",
+            "action": "安排學生於遊戲小組擔任朋輩導師（例如協助低年級同學掌握規則），發揮守規強項並將小組所學社交技巧遷移至真實互動。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "asd-t3-01",
+            "title": "個別學習計劃（IEP）與正向行為支援",
+            "action": "針對持續嚴重社適或情緒行為困難，聯同校本教育心理學家及家長訂立 IEP，結合個別行為支援計劃、一對一演練及課堂危機應變流程。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "用圖表或清單清晰標示每天功課次序及預計時間，完成一項即劃掉一項，增加掌控感與可預測性。",
+          "遇上孩子因字體不夠完美而不停擦改時，事前約定「每頁最多擦改次數」或用視覺標準示範何謂「夠整齊」。"
+        ],
+        "dailyAndEmotion": [
+          "外出或行程改動前，提早用相片或日曆預告流程及後備方案；與孩子共同建立「冷靜計劃卡」，在情緒未升溫前練習使用。",
+          "避免用反話或隱晦暗示（如「你咁樣我好失望」），改用直接具體的字眼說明期望行為。"
+        ],
+        "dosAndDonts": {
+          "do": "「今日落雨去唔到公園，我哋改去圖書館睇你最鍾意嘅火車書，3 點半返屋企，好唔好？」",
+          "dont": "「落雨去唔到咪唔好去囉，做咩發咁大脾氣，平時唔係咁講好咩！」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "事前預告默書形式及時間安排；容許在熟悉環境下進行，避免因感官干擾或固執擦改影響表現。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "invigilation_and_venue",
+            "detail": "安排較少感官刺激的座位或獨立考室，特殊情況可由熟悉學生的教師監考；以簡單直接方式複述指示、提醒專注，並耐心引導固執行為（如跳過不懂題目、不必過度擦改字體）。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "breaks_and_oral",
+            "detail": "考試中段給予短暫休息；小組討論口試可安排與較熟悉的同學或非考生同組；如試題含漫畫或複雜圖畫，可加上外形與佈局文字標註（不可解說或闡釋潛在意思）。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "extra_time_conditional",
+            "detail": "若一般調適效果未如理想，經蒐集資料及教育心理學家／職業治療師評估證實因欠彈性、思考欠流暢／處理文字慢或小肌肉弱而持續顯著影響工作速度，可考慮延長作答時間或口試備試時間。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [
+          {
+            "detail": "個別有嚴重溝通困難者，經專業建議及個案會議議決後可豁免全部或部分說話考試項目。",
+            "allowedInSspa": false,
+            "reportCardNoteRequired": true,
+            "governanceRule": "即使豁免計分，學校日常仍應繼續給予學習及參與訓練的機會；如屬呈分試豁免須另行申報，且校內成績表須註明。"
+          }
+        ],
+        "complianceAlerts": [
+          "為自閉症學生延長考試時間前，須先試行一般特別安排（如監考員提醒、獨立房）並確認延長時間確實能幫助學生展示知識，而非僅花更多時間重複擦改。",
+          "為漫畫或圖畫加文字標註時，只可客觀描述外形及佈局，嚴禁闡釋寓意或給予解題提示。",
+          "如學生同時有語用困難，宜一併參考「言語障礙」項下的語用口試調適。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "小一學生之學習情況量表",
+          "全校參與分層支援有自閉症的學生—校本行為與社適觀察工具"
+        ],
+        "assessmentProfessionals": [
+          "精神科醫生",
+          "政府醫療系統（包括衛生署／醫院管理局兒童體能智力測驗中心、學生健康服務）"
+        ]
+      },
+      "officialResources": [
+        "《全校參與分層支援有自閉症的學生：學校支援模式運作手冊》—小學版",
+        "「賽馬會喜伴同行計劃」自閉特色學生小組訓練資源套",
+        "《為有特殊教育需要學生提供校內考試特別安排》（第六章第 6 節流程圖與示例）"
+      ]
+    },
+    {
+      "id": "adhd",
+      "officialNameZh": "注意力不足／過度活躍症",
+      "officialNameEn": "Attention Deficit/Hyperactivity Disorder (ADHD)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#D97706",
+      "icon": "zap",
+      "summaryForTeacher": "學生具好奇心、創意與活力，但因持久專注、活動量及衝動控制困難影響執行功能；宜從「環境調適、教學策略、技巧／強項發展、動機策略及家校合作」五大導向介入。",
+      "summaryForParent": "孩子不是故意曳或坐唔定，而是大腦的「煞車掣」和「專注開關」仍在發展中。善用分段任務、即時具體讚賞、視覺提示及規律作息，能把孩子的充沛精力轉化為學習動力。",
+      "subtypes": [
+        {
+          "id": "adhd_inattentive",
+          "nameZh": "注意力不足表現",
+          "keyFeatures": [
+            "難以長時間專注於重複性或不感興趣的任務，易受外界聲響或視覺干擾",
+            "做事較欠條理、容易遺漏細節或遺失文具手冊"
+          ]
+        },
+        {
+          "id": "adhd_hyperactive_impulsive",
+          "nameZh": "過度活躍及衝動控制表現",
+          "keyFeatures": [
+            "精力充沛，難以長時間安坐和保持安靜，常扭動身體或插嘴",
+            "行動力強但不喜歡等待，常未細想後果或未聽完指示便急於行動"
+          ]
+        }
+      ],
+      "strengths": [
+        "好奇心強、想像力豐富、充滿創造力與活力",
+        "富有冒險精神及行動力，在互動或競賽式任務中往往極具投入度"
+      ],
+      "symptomTags": [
+        "distractible",
+        "fidgety_out_of_seat",
+        "impulsive_blurting",
+        "disorganized_belongings",
+        "task_initiation_weak",
+        "writing_avoidance"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [1, 2],
+        "escalationCriteria": "一般均需第一層及第二層支援。若嘗試第二層支援策略後，學生在情緒調節、行為調節或學習上仍持續甚至惡化、出現極大困難，學校應諮詢專業人員並與家長商討調整至第三層支援（IEP）。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "adhd-t1-01",
+            "dimension": "環境調適",
+            "title": "結構化座位與視覺規則提示",
+            "action": "安排坐於課室較前中間位置、遠離門窗及干擾源，配搭自律朋輩同坐；建立一致課堂常規，以視覺提示卡提醒行為期望，並直接教授整理書桌與物品技巧。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["distractible", "disorganized_belongings"]
+          },
+          {
+            "id": "adhd-t1-02",
+            "dimension": "教學與互動策略",
+            "title": "精簡指令、多元回應與合法活動任務",
+            "action": "給予簡明扼要指令並請學生重述重點；增加互動與非言語回應機會（如舉回應卡、做手勢）；適時委派班務（派簿、抹黑板）提供合法走動及釋放精力渠道。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["fidgety_out_of_seat", "impulsive_blurting"]
+          },
+          {
+            "id": "adhd-t1-03",
+            "dimension": "執行技巧與動機策略",
+            "title": "任務拆細、狀態調控與即時正向回饋",
+            "action": "指導將長任務拆細並配合視覺流程圖；教授深呼吸及伸展調控學習狀態；運用班本／小組獎勵計劃並於出現理想行為時給予即時、具體讚賞。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["task_initiation_weak", "writing_avoidance"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "adhd-t2-01",
+            "title": "執行技巧訓練小組與個別指導計劃",
+            "action": "參考《執行技巧訓練：指導計劃》，以實證為本小組強化抑制衝動、專注運用、情緒調節及組織技巧，並與學生訂立個別獎勵計劃及情緒失衡處理協定。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "adhd-t3-01",
+            "title": "個別學習計劃（IEP）與密集家校行為協作",
+            "action": "針對持續嚴重行為、情緒或學業適應困難，聯同校本教育心理學家、社工及家長訂立 IEP，統一校內外強化物及每日正向行為回饋紀錄。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "清理書桌雜物（只保留當下功課及基本文具），配合計時器採用「15 分鐘專心＋3 至 5 分鐘活動小休」節奏，完成每項功課即給予即時小獎勵。",
+          "建立固定「執書包核對表」貼在書桌前，由家長口頭提示逐步過渡至孩子自行勾選檢查。"
+        ],
+        "dailyAndEmotion": [
+          "每天預留充足體能放電及戶外運動時間，同時保持穩定睡眠作息。",
+          "指令一次只說一至兩步，先取得眼神接觸並請孩子複述一次，減少重覆催促引發親子磨擦。"
+        ],
+        "dosAndDonts": {
+          "do": "「我見到你頭先忍住冇插嘴，等哥哥講完先舉手講自己意見，控制得好好！」",
+          "dont": "「講極都唔聽，坐定五分鐘都做唔到，成日係咁點考得好試？」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "安排免干擾座位並於默書前簡短提示留心聽讀及核對漏字；按需要調整默書節奏，減少因分心漏寫整句。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "venue_and_reminders",
+            "detail": "安排免受環境干擾的座位或寧靜考室；監考員按客觀指標（如停止作答 3 分鐘後輕拍桌面兩下）提醒專注作答、每隔固定時段提醒餘下時間，並提醒小心閱題及核對答案；口試時可重複指示或題目。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "supervised_breaks",
+            "detail": "於較長考試時段安排短暫休息（須於校內事先試行並在監考指示列明休息期間活動，如飲水或伸展）。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "extra_time_conditional",
+            "detail": "僅當學生在注意力持久度、安坐應試或規劃組織表現極大困難，且持續顯著影響工作速度、一般調適無效時，經試行延長時間並徵詢教育心理學家意見後，由學生支援組與家長決定是否提供延長作答時間。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [],
+        "complianceAlerts": [
+          "提醒專注作答須由學校人員執行（不可由家長或朋輩執行），且應於監考指示訂明客觀觸發條件並記錄提醒次數及反應以便檢討。",
+          "切勿單憑 ADHD 診斷報告便自動批出延長考試時間；須按教育局指引流程先審視一般時間與延長時間之表現差異並徵詢專業意見。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "小一學生之學習情況量表",
+          "課堂專注、執行技巧及行為觀察記錄"
+        ],
+        "assessmentProfessionals": [
+          "精神科醫生",
+          "政府醫療系統（包括衛生署／醫院管理局兒童體能智力測驗中心、學生健康服務）"
+        ]
+      },
+      "officialResources": [
+        "《執行技巧訓練－課堂支援模式》",
+        "《提升執行技巧：課堂支援模式之校本支援實例彙編》",
+        "「執行技巧訓練：指導計劃」及《校內考試特別安排》（第六章第 5 節流程圖）"
+      ]
+    },
+    {
+      "id": "mi",
+      "officialNameZh": "精神病",
+      "officialNameEn": "Mental Illness (MI)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#E11D48",
+      "icon": "heart-handshake",
+      "summaryForTeacher": "兒童及青少年常見焦慮症、抑鬱症、強迫症、妥瑞症等；校內由「輔導組」擔當領導角色，學生支援組／SENCO 協作學與教及資源調配，包容病情及藥物副作用並協助重建規律校園生活。",
+      "summaryForParent": "精神健康困擾與身體生病一樣需要專業治療、接納和復原空間。與精神科醫療團隊、學校輔導組及 SENCO 保持互信聯繫，配合合理學習節奏，大多數孩子能逐步康復並重拾校園生活。",
+      "subtypes": [
+        {
+          "id": "mi_emotional_behavioral",
+          "nameZh": "情緒、焦慮及相關精神健康狀況",
+          "keyFeatures": [
+            "常見如焦慮症、抑鬱症、強迫症、對立性反抗症、妥瑞症、飲食失調；較嚴重如思覺失調及鬱躁症",
+            "精神狀態受病情或藥物副作用影響，易疲倦、渴睡、頭暈、眼花、行動緩慢或坐立不安",
+            "常出現遲到、因覆診請假、欠交功課、對事物欠動力或對他人反應敏感",
+            "認知功能如處理訊息速度、注意力、工作記憶及組織力或會短暫下降"
+          ]
+        }
+      ],
+      "strengths": [
+        "對情緒細膩敏感，經適切接納與支持後往往極具同理心與自我覺察力",
+        "大部分過渡性困難經及早治療、輔導及校園配合後可逐步恢復正常生活"
+      ],
+      "symptomTags": [
+        "fatigue_medication",
+        "school_avoidance_anxiety",
+        "emotional_withdrawal",
+        "slow_processing",
+        "transition_meltdown",
+        "working_memory_weak"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [1, 2],
+        "escalationCriteria": "病情尚未穩定時應考慮提供第二層支援，並運用《有精神病患學生的需要評估和支援計劃表》釐訂目標。若病徵顯著持續、出現危及自身或他人安全行為、或大部分時間未能參與校園生活，諮詢專業人員及家長後應提升至第三層支援（IEP 或「醫教社同心協作計劃」之綜合評估及護理計劃）。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "mi-t1-01",
+            "dimension": "安全環境與常規彈性",
+            "title": "安全休息空間與合理期望調節",
+            "action": "預備安全、寧靜地方讓學生有需要時按約定稍作休息減壓；因應覆診或藥物疲倦副作用，彈性調節課業量、交功課期限或小息／午膳安排，協助重建規律校園生活。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["fatigue_medication", "school_avoidance_anxiety"]
+          },
+          {
+            "id": "mi-t1-02",
+            "dimension": "正向關係與減壓教學",
+            "title": "提問預告、精簡指示與書面鼓勵",
+            "action": "提問前先作預告及提示並給予充足思考時間；指示簡潔並在需要時重複；容許多元作答累積成功經驗，主動以溫暖直接語氣關心或寫下鼓勵字句，安排友善朋輩支援。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["emotional_withdrawal", "slow_processing", "working_memory_weak"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "mi-t2-01",
+            "title": "輔導主導小組與課堂協作",
+            "action": "由輔導組與學生支援組協作，提供情緒管理、放鬆減壓、正向思考、解難技巧或學科追進度小組，必要時安排教師或教學助理入班協作。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "mi-t3-01",
+            "title": "跨專業 IEP／「醫教社同心協作計劃」護理計劃",
+            "action": "召開跨專業個案會議（精神科醫生、醫務社工、校本 EP、學校社工、輔導組及 SENCO）訂立 IEP；參與「醫教社同心協作計劃」之學校由精神科護士、專責教師及學校社工共同制定「綜合評估及護理計劃」。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "觀察孩子受藥物影響較清醒的時段安排溫習，將功課與溫習設合理上限；若孩子情緒過度受壓，優先聯繫學校輔導人員及老師商討減量調適。",
+          "避免在睡前或情緒低落時追問學業成績，保持睡眠與飲食作息規律。"
+        ],
+        "dailyAndEmotion": [
+          "按醫護指示準時覆診及服藥，切勿自行加減藥量；留意藥物副作用並主動與醫療團隊及學校溝通。",
+          "多作無批判聆聽，肯定孩子願意起牀上學或嘗試完成小任務的每一小步努力。"
+        ],
+        "dosAndDonts": {
+          "do": "「我知道你今日好攰但仍然好努力返到學校，如果覺得好緊張，記住可以搵社工姑娘或者老師休息陣。」",
+          "dont": "「個個小朋友都要讀書㗎啦，你唔好成日諗埋一邊，振作啲咪無事囉！」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "按學生精神狀態及焦慮程度，與輔導組商討彈性安排補默、減壓環境或分段完成。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "venue_breaks_and_reminders",
+            "detail": "依據專科診斷及精神科醫生、教育／臨床心理學家建議，提供特別考室、特別座位安排、監考教師適時提醒專注作答，以及考試中段短暫休息時間。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [
+          {
+            "detail": "如學生因嚴重病情或住院而無法應考部分試卷或科目，須諮詢專業人員並由個案／IEP 會議議決豁免或補考安排。",
+            "allowedInSspa": false,
+            "reportCardNoteRequired": true,
+            "governanceRule": "豁免評核須審慎評估並記錄存檔，按比例推算分數並於成績表註明；呈分試豁免須另行向教育局學位分配組申報。"
+          }
+        ],
+        "complianceAlerts": [
+          "校內分工原則：輔導組負責領導精神病患學生的情緒、社交及行為支援；學生支援組／SENCO 負責協作學與教調適及資源運用（包括學習支援津貼）。",
+          "處理醫療診斷及精神健康紀錄須嚴守「有需要知道」原則與《個人資料（私隱）條例》，校內知情範圍應嚴格控制並妥善保密。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "《有精神病患學生的需要評估和支援計劃表》",
+          "輔導組及班主任情緒、出勤與行為觀察記錄"
+        ],
+        "assessmentProfessionals": [
+          "精神科醫生",
+          "政府醫療系統（包括衛生署／醫院管理局兒童體能智力測驗中心、學生健康服務、政府醫院）"
+        ]
+      },
+      "officialResources": [
+        "《認識及幫助有精神病患的學生—教師資源手冊》",
+        "《有精神病患學生的需要評估和支援計劃表》",
+        "醫務衛生局、教育局、醫管局及社署「醫教社同心協作計劃」"
+      ]
+    },
+    {
+      "id": "spld",
+      "officialNameZh": "特殊學習困難",
+      "officialNameEn": "Specific Learning Difficulties (SpLD)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#2563EB",
+      "icon": "book-open",
+      "summaryForTeacher": "學生擁有正常智力，但因腦部結構及功能先天差異，在讀寫或動作協調方面出現持續而顯著的困難，預期能力與文字表現存在明顯差距。",
+      "summaryForParent": "孩子並非懶惰或不夠聰明，只是大腦處理文字或控制肌肉的方式不同。透過多感官學習及合適的功課、默書與評估調適，孩子同樣能展現真正實力。",
+      "subtypes": [
+        {
+          "id": "dyslexia",
+          "nameZh": "讀寫困難（讀寫障礙）",
+          "keyFeatures": [
+            "口語表達往往較文字表達為佳",
+            "認讀字詞較弱、速度慢，抄寫中文字時常漏寫、多寫筆畫或部件左右倒轉",
+            "工作記憶較弱，閱讀篇章時較難歸納重點，寫作組織較鬆散",
+            "需付出極大努力處理紙筆功課，容易疲倦及產生挫敗感"
+          ]
+        },
+        {
+          "id": "dcd",
+          "nameZh": "動作協調障礙",
+          "keyFeatures": [
+            "小肌肉控制較弱，執筆、用剪刀、扣鈕或繫鞋帶感困難",
+            "書寫速度緩慢、容易出格或字體不工整",
+            "身體平衡及姿勢控制較弱，易絆倒或在球類、跳繩等運動表現遜色"
+          ]
+        }
+      ],
+      "strengths": [
+        "口語理解與討論能力通常良好",
+        "部分學生具備優秀的圖像思維、創造力、動手解難或立體空間能力"
+      ],
+      "symptomTags": [
+        "writing_avoidance",
+        "dictation_difficulty",
+        "slow_reading",
+        "mirror_writing",
+        "working_memory_weak",
+        "fine_motor_weak"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [1, 2],
+        "escalationCriteria": "若接受第一及第二層有系統支援後，標準化測驗結果仍顯示嚴重困難、成績遠遠落後同級，或伴隨其他 SEN 及顯著學習動機問題，應與教育心理學家及家長商討提升至第三層支援（個別化教學計劃／IEP）。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "spld-t1-01",
+            "dimension": "教學策略",
+            "title": "多感官與部件拆解認字",
+            "action": "用不同顏色突顯中文字形結構、部首及常見易漏筆畫，結合口訣、書空或實物操作，並預教課文關鍵詞彙。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["dictation_difficulty", "mirror_writing"]
+          },
+          {
+            "id": "spld-t1-02",
+            "dimension": "寫作與閱讀鷹架",
+            "title": "視覺組織圖與六何法框架",
+            "action": "教授閱讀推測與歸納策略；寫作前提供六何法表格、腦圖、流程圖及常用詞庫，減少同時構思內容與憶記字形的認知負荷。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["writing_avoidance", "working_memory_weak"]
+          },
+          {
+            "id": "spld-t1-03",
+            "dimension": "課業與動作調適",
+            "title": "減量提質與輔助工具",
+            "action": "減少機械式重複抄寫，提供放大字格、執筆膠或加設桌面防滑墊／圍邊；批改非字體考核項目時重內容而非字體工整度，並容許以電腦輸入或圈選代替長篇抄寫。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["writing_avoidance", "fine_motor_weak"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "spld-t2-01",
+            "title": "初小中文分層支援小組",
+            "action": "參照《香港初小中文分層支援教學模式》，安排每週約 100–150 分鐘小組支援，涵蓋「重點訓練」及「持續訓練（閱讀流暢度、字詞認默策略）」。"
+          },
+          {
+            "id": "spld-t2-02",
+            "title": "讀寫／書寫技巧增補輔導",
+            "action": "透過課後小組或課堂主輔協作教學，加強英語拼音、閱讀理解策略或小肌肉書寫訓練。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "spld-t3-01",
+            "title": "密集個別化教學計劃",
+            "action": "針對嚴重持續困難學生，由專責教師按強弱項訂立個別化教學計劃或 IEP，以更小人數密集鞏固並遷移第一、二層所學語文策略至閱讀及寫作。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "運用「登越功課山」概念，將抄寫與溫習分拆為 10–15 分鐘小段落，中間穿插短暫伸展或飲水休息。",
+          "默書溫習改用多感官法：將字詞按部首分組、用螢光筆標示易錯筆畫，先認讀口拼再書寫，避免反覆罰抄。",
+          "建立每週伴讀習慣，家長可與子女輪流朗讀或配合有聲書，保護閱讀興趣並累積口語詞彙。",
+          "動作協調較弱的子女可練習正確執筆姿勢（善用執筆膠）、使用較大格練習簿，並預留充裕時間處理繫鞋帶、扣鈕等自理訓練。"
+        ],
+        "dailyAndEmotion": [
+          "看見孩子已付出比常人多倍精力，主動肯定努力過程而非只看分數或字體美觀。",
+          "善用口語優勢，先讓孩子口頭說出文章構思或數學解題想法，家長可協助記錄關鍵詞作提示。"
+        ],
+        "dosAndDonts": {
+          "do": "「你今次記得用『六何法』寫齊時間同地點，仲自己檢查咗三個易漏筆畫，好用心！」",
+          "dont": "「個字抄咗十次都仲漏一撇，你根本冇俾心機溫書！」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "採用給分制代替扣分制，或為每部分錯別字設扣分上限",
+          "提早通知默書範圍，並調整朗讀次數及書寫時間",
+          "視需要縮減溫習及默寫範圍（如默寫其中兩段），或改用填充式默書紙（註：若範圍與同級不同，分數難直接比較，可考慮豁免計分）"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "extra_time",
+            "detail": "紙筆及選擇題考試一般延長作答時間 25%；說話考試延長備試閱卷時間；聆聽考試延長停頓時間。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "paper_layout",
+            "detail": "放大字體以普通紙張印製或放大整份試卷、單面印製、容許拆開釘裝、改用象牙色紙張；閱讀文章與問題印於同頁或相鄰頁。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "response_format",
+            "detail": "容許隔行書寫、使用寬行距答題紙或直接在試卷圈填答案；小學階段如「重組句子」可以數字代替抄寫全句（註：高小須逐步銜接公開試做法）。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "reader_or_screen_reader",
+            "detail": "僅限經評估讀字有嚴重困難學生（如標準化讀字測驗低於平均 2 個標準差或以下），於非語文科試卷及語文科寫作、聆聽部分安排電腦讀屏器（如晨光助讀版）、教師讀卷或查問字詞讀音。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "assistive_tech",
+            "detail": "兼有嚴重動作協調障礙並具職業治療師／專科醫生證明者，可考慮以電腦輸入法代替書寫（須關閉拼字檢查、文法檢查、相關字詞及互聯網功能）。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [
+          {
+            "detail": "刪減「重組句子」詞組數目、刪減「供詞填充」干擾詞語、帶詞語簿應考寫作卷或縮短閱讀文章篇幅。",
+            "allowedInSspa": false,
+            "reportCardNoteRequired": true,
+            "governanceRule": "屬改動評估內容／另設試卷，僅限為維持學習動機之校內日常評核使用；須讓家長知悉不適用於呈分試及公開試，並於成績表註明。"
+          }
+        ],
+        "complianceAlerts": [
+          "讀卷、查問字詞讀音及電腦讀屏器「絕不適用」於考核閱讀理解能力、拼音及正確讀音的語文科卷別。",
+          "讀卷員必須由校內人員（教師、輔導人員或教學助理）擔任，不宜由家長或高年級學生讀卷，且「只讀不釋、不加語氣提示」。",
+          "非考核字詞默寫部分（如非語文科、閱讀理解、重組句子）宜設錯別字扣分上限，且不因字體欠工整而扣分。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "小一學生之學習情況量表（12月至1月）",
+          "香港小學生讀寫困難行為量表（第二版）"
+        ],
+        "assessmentProfessionals": [
+          "讀寫障礙：教育心理學家、臨床心理學家",
+          "動作協調障礙：職業治療師、物理治療師"
+        ]
+      },
+      "officialResources": [
+        "《香港初小中文分層支援教學模式（資源綜合版）》",
+        "《為有特殊教育需要學生提供校內考試特別安排》（2025年9月修訂）",
+        "「語音轉換文字軟件」網上自學教材（SENSE）"
+      ]
+    },
+    {
+      "id": "pd",
+      "officialNameZh": "肢體傷殘",
+      "officialNameEn": "Physical Disability (PD)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#4F46E5",
+      "icon": "accessibility",
+      "summaryForTeacher": "涵蓋腦麻痺、脊柱裂、肌肉萎縮症、脆骨症等神經或骨骼肌肉限制；重點在於營造暢通無障礙環境、善用輔助器材與課業調適，同時尊重學生獨立性、避免過分照顧。",
+      "summaryForParent": "在無障礙設施、輔助工具及適度課業與測考調適支援下，肢體限制不會阻礙孩子思考與發展才華。家校攜手在安全前提下鼓勵孩子獨立自理與參與群體，最能建立自信。",
+      "subtypes": [
+        {
+          "id": "pd_motor_mobility",
+          "nameZh": "行動、手部靈巧及體能限制",
+          "keyFeatures": [
+            "常見類別包括腦麻痺（腦癱）、脊柱裂、脊髓性肌肉萎縮症、肌肉萎縮症、截肢、脆骨症及少年類風濕關節炎",
+            "可能影響步行、姿勢維持、手部書寫、說話、體能耐力及參與體育、視藝、音樂或實驗課的能力",
+            "長期病患或體能差異可能影響社交參與及自我概念發展"
+          ]
+        }
+      ],
+      "strengths": [
+        "眾多肢體傷殘學生智力及語言理解完全正常，在思考、創意、數碼科技或學科探究上表現出色",
+        "往往具備高度韌性，獲得合適輔助工具後能展現出色的自主解難能力"
+      ],
+      "symptomTags": [
+        "mobility_barrier",
+        "fine_motor_weak",
+        "fatigue_physical",
+        "pe_experiment_barrier",
+        "writing_avoidance"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [1, 2],
+        "escalationCriteria": "就讀普通學校一般需要第二層支援。若因殘障需要密集人手照顧身體需要或輔助儀器使用，或學習素材須大幅度調節及需教學助理日常協助完成課業，諮詢主診醫生、物理／職業治療師及家長後應上調至第三層支援（IEP）。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "pd-t1-01",
+            "dimension": "無障礙環境與輔具",
+            "title": "暢通座位與書寫輔助裝備",
+            "action": "安排坐近課室門口及預留輪椅／助行器通道；為手部欠靈活學生添置放大方格練習簿、特製書寫夾板、防滑桌面、套膠圈粗筆或合適桌椅（可申請教育局「增補基金」）。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["mobility_barrier", "fine_motor_weak"]
+          },
+          {
+            "id": "pd-t1-02",
+            "dimension": "活動調適與獨立共融",
+            "title": "調節活動形式、班務參與及朋輩互助",
+            "action": "減少機械抄寫，調節體育及科學實驗課形式與要求；安排能力可及的班務建立獨立性與自我形象，避免過分同情或代勞，並安排朋輩協助抄手冊或取遞物品。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["pe_experiment_barrier", "fatigue_physical", "writing_avoidance"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "pd-t2-01",
+            "title": "增補學習與社交壓力調適小組",
+            "action": "因應需要提供學科鞏固、社交解難或壓力應對小組，並透過全校共融活動促進同儕理解與自然互動。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "pd-t3-01",
+            "title": "跨專業個別學習計劃（IEP）",
+            "action": "聯同校本教育心理學家、醫生、物理治療師、職業治療師及家長訂立 IEP，統籌日常護理照顧、輔助科技應用、教學助理協作及教材大幅調適。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "與職業治療師及老師配合，在家使用同樣高度合適的書桌、防滑墊、斜板或平板／電腦輸入工具，減少書寫勞損。",
+          "留意孩子體能耐力，在體力較充沛時完成重點功課，適時中途休息伸展。"
+        ],
+        "dailyAndEmotion": [
+          "在安全範圍內放手讓孩子自己嘗試穿衣、收拾物品及做決定，肯定其能力而非過度保護。",
+          "主動與學校分享覆診、手術或體能變化資訊，方便校方及早調整座位、課室樓層或器材安排。"
+        ],
+        "dosAndDonts": {
+          "do": "「你自己用平板電腦打完篇週記，仲揀咗好貼切嘅形容詞，構思好精彩！」",
+          "dont": "「你隻手唔方便，等媽媽幫你執埋書包同做埋啲手工啦，你坐喺度休息就得。」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "按書寫速度調整朗讀節奏、縮減抄寫份量，或容許手部嚴重困難學生以電腦輸入或口頭拼讀代替紙筆默寫。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "venue_and_equipment",
+            "detail": "安排坐近出入口及單邊輪椅空間，提供特別桌椅及輔助器材；實驗科目評估安排監考員輔助使用儀器。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "extra_time_and_breaks",
+            "detail": "視乎弱能程度並參考醫生、物理或職業治療師建議延長作答時間（筆試加時者聆聽可獲較長停頓、口試獲較長備試時間），並為手部或體能較弱學生安排中段短暫休息。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "response_format_and_tech",
+            "detail": "按專業建議容許電腦輸入代替書寫（須關閉拼字、文法、詞典、相關字詞及上網功能）；嚴重痙攣者可口述由專人代筆；腦損傷（如腦麻痺）並經評估有嚴重閱讀困難者可用電腦讀屏器；手部協調差繪圖欠整齊不應扣分。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "abridged_paper",
+            "detail": "非常嚴重肢體傷殘學生若須同日應考 9 小時或以上試卷（包括延長時間），可安排深淺程度相若、份量約為普通版一半的節略版試卷。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [
+          {
+            "detail": "體育科因肢體傷殘無法參與運動技能及體適能測試，可豁免計算有關部分分數，只評核體育知識與態度。",
+            "allowedInSspa": false,
+            "reportCardNoteRequired": true,
+            "governanceRule": "須諮詢專業意見並經個案／IEP 會議議決存檔，於成績表註明豁免或改動部分。"
+          }
+        ],
+        "complianceAlerts": [
+          "添置特殊桌椅、斜道、輪椅爬樓梯機或輔助電腦設備，可按教育局通告第 8/2015 號申請「增補基金」，宜及早於開學前籌備。",
+          "評分時須緊扣評核目標，手部協調較差學生未能靈活使用繪圖尺時，不應因線條或繪圖欠整齊而扣分。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "《在普通學校支援有肢體傷殘的學生－實用工具》"
+        ],
+        "assessmentProfessionals": [
+          "註冊醫生（並諮詢物理治療師或職業治療師）"
+        ]
+      },
+      "officialResources": [
+        "《在普通學校支援有肢體傷殘的學生－實用工具》",
+        "教育局通告第 8/2015 號「普通學校為殘疾學生購買特殊傢具、器材或進行小型改建工程的增補基金」",
+        "《為有特殊教育需要學生提供校內考試特別安排》（第六章第 3 節）"
+      ]
+    },
+    {
+      "id": "vi",
+      "officialNameZh": "視覺障礙",
+      "officialNameEn": "Visual Impairment (VI)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#059669",
+      "icon": "eye",
+      "summaryForTeacher": "依矯正後較佳眼視力及視野分為輕度、中度（6/18 或更差）、嚴重及完全失明；支援核心為高色彩對比無障礙環境、口述清晰化、教材放大或點字轉譯，以及精準的輔具與測考調適。",
+      "summaryForParent": "透過合適的光線、高對比日常佈置、放大／點字工具及語音科技，視障孩子同樣能自主閱讀和投入校園活動。提早建立定向行走安全習慣與護眼作息，有助長遠獨立生活。",
+      "subtypes": [
+        {
+          "id": "vi_low_vision",
+          "nameZh": "輕度至嚴重視障（低視能）",
+          "keyFeatures": [
+            "經眼鏡、藥物或手術矯正後，較佳眼視覺敏銳度為 6/18 或更差屬中度或以下視障",
+            "閱讀小字體或低對比圖表吃力、容易跳行及視覺疲勞",
+            "部分伴隨視野收窄、畏光、色弱或退化性眼疾（如黃斑病變、視網膜色素病變）"
+          ]
+        },
+        {
+          "id": "vi_blind",
+          "nameZh": "完全失明",
+          "keyFeatures": [
+            "對光線沒有感覺、沒有視覺功能",
+            "依賴點字、觸覺凸圖、語音讀屏軟件及定向行走技巧進行學習與活動"
+          ]
+        }
+      ],
+      "strengths": [
+        "聽覺專注力、語音記憶及觸覺辨識能力經培養後往往十分敏銳",
+        "善用無障礙數碼工具及語音輔助後，具備高度資訊處理與表達潛力"
+      ],
+      "symptomTags": [
+        "visual_reading_barrier",
+        "spatial_orientation_barrier",
+        "fatigue_visual",
+        "diagram_graph_barrier"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [2, 3],
+        "escalationCriteria": "中度至嚴重視障及／或持續學習適應困難一般需第二層支援；嚴重視障至完全失明一般需第三層支援（IEP）。如患退化性眼疾預測視力漸退，或經第二層支援後在課堂參與、點字學習、定向行走、運用剩餘視力閱讀或書寫印刷文字仍有困難，應考慮安排更高層級支援。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "vi-t1-01",
+            "dimension": "環境與光線對比",
+            "title": "無障礙佈局、高對比標示與專屬書桌",
+            "action": "淺色牆地配深色門桌扶手、玻璃門貼鮮明標示並保持通道暢通；安排前排方便進出座位、提供較大可調斜度桌面／閱讀架及鄰近電源插頭放置閉路電視放大器或座檯燈；課室擺設改動前須盡快通知學生。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["spatial_orientation_barrier", "visual_reading_barrier"]
+          },
+          {
+            "id": "vi-t1-02",
+            "dimension": "課堂口述與防疲勞",
+            "title": "清晰口述板書、分段功課與朋輩協助",
+            "action": "講課時同步口述黑板內容及操作示範，提問前先預告並給足回應時間；將功課分拆成細小部分避免視覺過勞；安排盡責朋輩鄰座協助及鼓勵參與校內職務。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["fatigue_visual", "diagram_graph_barrier"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "vi-t2-01",
+            "title": "「為視障學童提供的支援計劃」與教材轉譯",
+            "action": "轉介中度或以下視障學生接受資源教師定期訪校支援，統籌點字版或調適印刷教材轉譯（由香港盲人輔導會中央點字製作中心配合）；在數學測量或科學實驗課安排教學助理協作，並按需要提供社交溝通小組。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "vi-t3-01",
+            "title": "個別學習計劃（IEP）",
+            "action": "針對嚴重視障、完全失明或退化性眼疾學生，聯同資源教師、教育心理學家及家長訂立 IEP，系統化規劃點字媒介、定向行走、輔助科技及課堂協作目標。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "提供柔和充足且不反光的座檯閱讀燈及可調斜度閱讀架，避免低頭貼近書本引致頸背及眼睛疲勞。",
+          "每溫習 20 至 30 分鐘安排遠望或閉目休息，並在家協助熟習放大鏡、點字機或讀屏軟件操作。"
+        ],
+        "dailyAndEmotion": [
+          "家中家具擺放保持固定位置，物件用後歸位；利用高對比顏色膠紙或凸點貼標示日常開關及抽屜。",
+          "上落樓梯鼓勵善用扶手，日常多以具體方位詞（如「你左手邊兩步」）取代「呢度／嗰度」。"
+        ],
+        "dosAndDonts": {
+          "do": "「水杯放喺你右手邊十點鐘方向，枱面已經清乾淨晒，你可以安心摸下。」",
+          "dont": "「水杯咪喺你前面嗰度囉，你望清楚啲就會見到啦！」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "按視覺需要提供放大默書紙、點字打字機或電腦輸入作答，並酌情放寬書寫時間與行距要求。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "extra_time_vi",
+            "detail": "筆試延長時間：中度視障延長 25% 至 33.3%；全失明及嚴重視障延長 33.3% 至 75%（多重弱能按眼科醫生／視光師／心光資源教師建議再適量延長）。說話考試額外準備時間：中度 30%–66%，嚴重／全失明 50%–70%。聆聽測試停頓延長至正常約兩倍。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "breaks_vi",
+            "detail": "全失明或嚴重視障小學生在評估時段中，每 30 分鐘安排休息 5 至 10 分鐘。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "paper_layout_vi",
+            "detail": "提供點字、電子版或放大試卷（通常不大於 A3，宜以較大字體印於普通大小紙減低跳行），另備普通卷供參考（尤重圖形量度題）；簡化圖片或轉凸圖並配文字標籤／描述；容許選擇題寫字母、重組句子寫數字及使用大格／寬行距／點字答題紙。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "assistive_tech_vi",
+            "detail": "容許使用放大鏡、閉路電視放大器、點字顯示器、發聲計算機及電腦讀屏器（如 NVDA 香港版、晨光讀屏軟件），須同時備妥點字版作後備，且用電腦作答時以電子文字檔為準；批改時手寫字體可讀便可，點字／拼音輸入之同音印刷字酌情處理。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [
+          {
+            "detail": "實驗測試豁免考核量度距離及空間判斷之項目（全失明按性質豁免部分或全部實驗）；為色盲或色弱學生提供辨色協助；非常嚴重視障同日應考 9 小時或以上可設節略版試卷。",
+            "allowedInSspa": false,
+            "reportCardNoteRequired": true,
+            "governanceRule": "涉及豁免科目或部分試卷須經專業建議及個案／IEP 會議議決，並於成績表註明改動或豁免部分。"
+          }
+        ],
+        "complianceAlerts": [
+          "關鍵紅線例外：以點字為學習媒介的視障學生因沒有中文字型視覺記憶，使用電腦應考時「必須啟動」中文輸入法的「顯示相關字詞」功能（其他類別學生則須關閉該功能），同時仍須關閉拼字、文法、翻譯、詞典及上網功能。",
+          "使用電腦讀屏器時，擬卷教師須注意讀屏軟件無法讀出純圖像文字及大部分數學公式，亦會讀出隱藏在圖像底層的答案文字，考前務必核對電子檔與點字／印刷版完全一致。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "衛生署學生健康服務視力普查與課堂視覺行為觀察"
+        ],
+        "assessmentProfessionals": [
+          "眼科醫生",
+          "香港盲人輔導會轄下普通眼科及低視能中心"
+        ]
+      },
+      "officialResources": [
+        "教育局「為視障學童提供的支援計劃」（心光學校資源教師及香港盲人輔導會中央點字製作中心）",
+        "《為有特殊教育需要學生提供校內考試特別安排》（第四章第 4 節、第六章第 2 節）",
+        "教育局通告第 8/2015 號「增補基金」"
+      ]
+    },
+    {
+      "id": "hi",
+      "officialNameZh": "聽力障礙",
+      "officialNameEn": "Hearing Impairment (HI)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#EA580C",
+      "icon": "ear",
+      "summaryForTeacher": "聽力閾高於 25 分貝即屬聽障（分輕度至深度五級）；支援關鍵在於降低背景噪音、善用助聽器及無線傳輸系統、面對學生方便唇讀、配合板書與視覺提示，並提供課前新詞預習。",
+      "summaryForParent": "保持助聽儀器電量及良好運作、在光線充足及寧靜環境下自然面對面溝通，並配搭字幕與預習新詞彙，能大大減輕孩子的聆聽疲勞，讓他們在課堂和社交中更有信心發聲。",
+      "subtypes": [
+        {
+          "id": "hi_levels",
+          "nameZh": "五級聽力障礙（輕度至深度）",
+          "keyFeatures": [
+            "輕度（26–40 dB）、中度（41–55 dB）、中度嚴重（56–70 dB）、嚴重（71–90 dB）、深度（91 dB 或以上）",
+            "在嘈吵環境或聆聽輕聲說話、無字幕影音及視線以外發言者時容易聽不清楚",
+            "無助聽儀器時高度依賴唇讀，亦可能影響語音發音及詞彙累積"
+          ]
+        }
+      ],
+      "strengths": [
+        "視覺觀察力強，善於捕捉面部表情、肢體語言及圖像文字重點",
+        "在適當輔聽設備與視覺教學配合下，學科理解與閱讀寫作同樣可達優秀水平"
+      ],
+      "symptomTags": [
+        "auditory_noise_barrier",
+        "missed_verbal_instruction",
+        "dictation_difficulty",
+        "group_discussion_barrier",
+        "speech_clarity_weak"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [2, 3],
+        "escalationCriteria": "中度嚴重／嚴重聽障且有持續學習或適應困難一般需第二層支援；深度聽障、或因聽障未有足夠言語能力建構知識或持續嚴重困難一般需第三層支援（IEP）。接受校本支援後仍有學習及溝通困難者，可在家長同意下轉介教育局「聽障學生增強支援服務」。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "hi-t1-01",
+            "dimension": "聲學環境與助聽配套",
+            "title": "近聲源減噪座位與無線傳輸系統",
+            "action": "安排坐近教學聲源、遠離冷氣機及門口噪音，提醒全班輕移桌椅減噪；提醒持續佩戴助聽儀器並於課堂配戴無線傳輸系統（FM／DM 咪），必要時透過獎勵計劃幫助接納助聽器。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["auditory_noise_barrier", "missed_verbal_instruction"]
+          },
+          {
+            "id": "hi-t1-02",
+            "dimension": "溝通與視覺教學",
+            "title": "面向自然說話、板書不背講與朋輩筆記支援",
+            "action": "站於光線充足處面向學生自然說話（毋須刻意提高聲線、拖慢或誇張口型）；切勿背對學生邊寫黑板邊講解；使用簡短指令並將重點寫於黑板，安排友善同學鄰座提示家課及宣布。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["missed_verbal_instruction", "group_discussion_barrier"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "hi-t2-01",
+            "title": "課前詞彙預習與「聽障學生增強支援服務」",
+            "action": "預先教授新詞彙及提供預習資料，配合小組輔導、教學助理入班支援及社工心理社交跟進；按需要參考《認識形音義 輕鬆學字詞》及《支援聽障有對策 校園生活好輕鬆》，或在家長同意下轉介「聽障學生增強支援服務」。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "hi-t3-01",
+            "title": "個別學習計劃（IEP）",
+            "action": "針對深度聽障或經第二層支援後在聆聽、溝通、學習、心理社交或使用助聽儀器仍有嚴重困難者，聯同聽力服務專業人員、言語治療師及家長訂立 IEP。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "每天上學前檢查助聽器或人工耳蝸電量、耳模及無線傳輸設備，確保校內接收清晰。",
+          "溫習前先預讀下一課生字詞彙，觀看教育影片時開啟中／英文字幕，減少純聽覺負荷。"
+        ],
+        "dailyAndEmotion": [
+          "在家對話前先輕拍或叫名字吸引注意，關掉背景電視噪音並面對面自然交談。",
+          "鼓勵孩子大方表達「我聽唔清楚，請你講多次」，並正向肯定佩戴助聽儀器是聰明保護學習的工具。"
+        ],
+        "dosAndDonts": {
+          "do": "「（行到孩子面前對望）我哋 10 分鐘後食晚飯，你做埋呢兩題數學先洗手吖。」",
+          "dont": "「（喺廚房背住大叫）叫咗你三次洗手食飯都唔應人，係咪扮聽唔到？」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "教師停於學生前方朗讀方便唇讀，酌情調整朗讀次數與時間並提早通知範圍；亦可改用背默或填充方式默寫詞語重點（若內容與同級不同，可豁免計算默書分數）。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "acoustics_and_devices",
+            "detail": "安排在寧靜及無回音房間應考，遠離噪音並坐近聲源；配合助聽器及輔聽儀器（音響、環線或無線調頻系統，考前預先試用）；所有特別宣布及調動必須書寫在黑板上。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "listening_and_oral_hi",
+            "detail": "給予充足時間掌握口頭指示（需要時用顯淺短句面向學生重複）；聆聽評估延長及／或增加停頓（情況許可由教師站於前方朗讀配合唇讀），音樂科可增加拍打節奏次數及力度；說話考試教師坐對面方便唇讀；小組討論讓較佳耳或已戴助聽器耳朵迎向同學。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [
+          {
+            "detail": "中度嚴重或以上聽障無法應付讀默、普通話及音樂科聆聽部分，或嚴重／深度聽障難以應考說話考試者，可豁免應考部分試卷。",
+            "allowedInSspa": false,
+            "reportCardNoteRequired": true,
+            "governanceRule": "須參考專業意見並由教師、學生及家長於個案／IEP 會議議決存檔，以已應考試卷得分按比例推算該科總分，並於成績表註明豁免部分及所佔分數；呈分試豁免須向教育局學位分配組填報。"
+          }
+        ],
+        "complianceAlerts": [
+          "考試或測驗期間任何臨時改動或宣布，切忌只作口頭廣播，必須即時清晰書寫在黑板上。",
+          "校內為鼓勵參與而由教師面對面朗讀聆聽卷的安排與公開考試未必相同，高小階段須讓家長及學生清晰了解公開試安排差異。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "衛生署學生健康服務聽力普查及課堂聆聽表現觀察"
+        ],
+        "assessmentProfessionals": [
+          "耳鼻喉科醫生",
+          "聽力學家",
+          "醫院管理局或衛生署（包括兒童體能智力測驗中心及學生健康服務）"
+        ]
+      },
+      "officialResources": [
+        "《認識形音義 輕鬆學字詞》資源套及《支援聽障有對策 校園生活好輕鬆》資源套",
+        "「促進語言發展 提升溝通能力」支援有聽障的學生網上資源",
+        "教育局「聽障學生增強支援服務」及《校內考試特別安排》（第六章第 1 節）"
+      ]
+    },
+    {
+      "id": "sli",
+      "officialNameZh": "言語障礙",
+      "officialNameEn": "Speech and Language Impairment (SLI)",
+      "isOfficialSenCategory": true,
+      "themeColor": "#9333EA",
+      "icon": "message-circle",
+      "summaryForTeacher": "涵蓋發音（構音）、語言（理解／表達）、流暢（口吃）、聲線及測考層面的語用困難；教師宜透過與校本言語治療師協作，以耐心接納、引導提問、視覺框架及充裕表達時間，將語言策略融入日常課堂。",
+      "summaryForParent": "語言能力是讀寫與思考的基石。在日常生活中放慢對話節奏、給予充裕時間讓孩子說完想法、自然示範正確發音與豐富句子，並定時完成校本言語治療師設計的家居練習，最能幫助技巧類化。",
+      "subtypes": [
+        {
+          "id": "sli_articulation",
+          "nameZh": "發音（構音）問題",
+          "keyFeatures": [
+            "出現代替音、省略音或錯誤發音模式引致語音不清（如「手」讀成「豆」、「羊」讀成「良」）"
+          ]
+        },
+        {
+          "id": "sli_language",
+          "nameZh": "語言理解及／或表達問題",
+          "keyFeatures": [
+            "未能完全理解較長複雜句、成語或課堂指令，容易誤解題目而答非所問",
+            "詞彙較貧乏、句子結構過短或欠條理，影響敘事、閱讀理解及寫作組織"
+          ]
+        },
+        {
+          "id": "sli_fluency",
+          "nameZh": "說話流暢問題（口吃）",
+          "keyFeatures": [
+            "說話時出現字詞重複、音節延長、語塞或開始說話困難，偶伴緊張小動作"
+          ]
+        },
+        {
+          "id": "sli_voice",
+          "nameZh": "聲線問題",
+          "keyFeatures": [
+            "長期聲音沙啞、經常性失聲、聲調聲量控制困難或鼻音過重／過輕"
+          ]
+        },
+        {
+          "id": "sli_pragmatic",
+          "nameZh": "語用困難（常見於社交困難或自閉症）",
+          "keyFeatures": [
+            "較難理解說話深層意思、維持適切話題、解讀語調或運用合宜眼神及身體語言"
+          ]
+        }
+      ],
+      "strengths": [
+        "許多語障學生對概念本身有良好理解，只要獲得圖表框架及充裕時間，便能展現清晰思維",
+        "透過早期介入及校本言語治療配合家居練習，大部分學生均能取得顯著進步甚至達同齡水平"
+      ],
+      "symptomTags": [
+        "speech_clarity_weak",
+        "missed_verbal_instruction",
+        "narrative_organization_weak",
+        "voice_hoarseness",
+        "stuttering_fluency",
+        "pragmatic_difficulty"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [1, 2],
+        "escalationCriteria": "中度或嚴重語障一般需第二層支援（校本言語治療個別／小組治療及入班協作）；若屬嚴重語障且經第一、二層支援後仍嚴重影響溝通、社交及學習，應與校本言語治療師及家長商討提升至第三層支援（IEP）。若能力進步至與同級相若，可經出入組機制回轉至第一層支援鞏固。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "sli-t1-01",
+            "dimension": "接納與表達鷹架",
+            "title": "充裕表達時間、視覺框架與正確示範",
+            "action": "耐心聆聽並給足時間表達，不因發音不清、口吃或聲線沙啞減少其發言機會；遇發音錯誤時自然示範正確發音；鼓勵先用文字、圖表、故事文法（時地人事感）或重點卡組織思考再口語表達。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["speech_clarity_weak", "narrative_organization_weak", "stuttering_fluency"]
+          },
+          {
+            "id": "sli-t1-02",
+            "dimension": "課堂理解與聲線保護",
+            "title": "顯淺句式提問、引導擴展與護聲提醒",
+            "action": "核實學生是否明白指令，需要時改用簡短句式及具體例子解說；以引導性問題（如六何法）協助組織答案；留意有聲線問題學生用聲情況，提醒減少大喊或長時間大聲說話，並教導全班尊重語障同學免生取笑。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["missed_verbal_instruction", "voice_hoarseness", "pragmatic_difficulty"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "sli-t2-01",
+            "title": "校本言語治療與入班協作類化",
+            "action": "安排個別／小組言語治療（發音、敘事、聲線護理、流暢或社交小組）及入班協作教學，並由校本言語治療師培訓朋輩（如溝通小老師）及與教師共同將詞彙與篇章策略融入常規課程。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "sli-t3-01",
+            "title": "個別學習計劃（IEP）與密集跨專業支援",
+            "action": "針對嚴重語障並嚴重影響溝通、社交及學習的學生，由學生支援組、校本言語治療師及家長共同訂立 IEP，緊密結合一對一治療、入班提示及家居訓練以促進技巧類化。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "每週定時陪同完成校本言語治療師派發的家居訓練練習，並主動參與治療觀課或家長諮詢以掌握提示方法。",
+          "運用「時、地、人、事、感受」或「六何法」在日常生活中引導孩子覆述校園見聞，自然擴展詞彙與連接詞。"
+        ],
+        "dailyAndEmotion": [
+          "面對口吃或組織較慢的孩子，保持溫和眼神接觸耐心聽完，切勿催促「講快啲」或搶着代答。",
+          "遇發音錯誤時，以輕鬆自然語氣重複正確說法（如孩子說「睇大凍」，家長自然回應「係呀，我哋去睇大象」），並提醒聲線沙啞的孩子多喝暖水、避免尖叫。"
+        ],
+        "dosAndDonts": {
+          "do": "「你頭先用咗『因為……所以……』講清楚成件事點發生，我一聽就明白晒，慢慢講得好好！」",
+          "dont": "「唔好口窒窒啦，講清楚啲先講，你咁樣冇人聽得明㗎！」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "確保語言理解困難學生事前明白默書指示及詞義；需要時放慢朗讀並輔以清晰語境提示。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "oral_marking_and_time",
+            "detail": "說話考試評分著重主要內容及重點，絕不純粹因發音不清、聲線沙啞失聲或口吃不流暢扣分；延長表達時間及短講／口試前準備時間；容許先以文字、圖表或重點卡輔助思考再口語表達。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "oral_venue_and_pragmatic",
+            "detail": "安排在較寧靜、免分心環境評估；小組評估確保學生有平等及足夠表達機會；語用困難學生可獲體諒間中分心小動作或自言自語，並由監考員間中提點示意作答。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          },
+          {
+            "seaCategoryId": "written_language_support",
+            "detail": "有語言困難學生於筆試可獲時間調適；於進展性評估可加插視覺圖、採用選擇題、以底線或粗體標記題目重點，並容許以重點或短句代替篇章作答。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [
+          {
+            "detail": "經評估評定為有嚴重言語障礙的學生，可考慮豁免說話考試。",
+            "allowedInSspa": false,
+            "reportCardNoteRequired": true,
+            "governanceRule": "須綜合校本言語治療師、教師及家長意見並於個案／IEP 會議議決存檔，按比例推算總分並於成績表註明；若經治療達同齡水平，相關調適應遞減或取消。"
+          }
+        ],
+        "complianceAlerts": [
+          "轉介學生接受校本言語治療師評估前，必須先取得家長書面同意；相關評估報告及治療紀錄須以「限閱」方式妥善存放於學校檔案，絕不可上載至公開網站。",
+          "評分準則紅線：說話考試「內容評分」部分不可因咬字發音欠準確、口吃或聲線問題而扣減分數。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "教育局「小學生語能甄別問卷（教師用）」",
+          "校本言語治療師制訂之校本語能甄別問卷（非華語學生配合《支援有言語障礙的非華語學生—校本識別及支援框架》）"
+        ],
+        "assessmentProfessionals": [
+          "言語治療師（公營小學由校本言語治療師負責評估及跟進）"
+        ]
+      },
+      "officialResources": [
+        "《校本言語治療服務指引》（2026年9月更新版）",
+        "「輕鬆教、輕鬆學」聽說讀寫教學策略資源套及「輕鬆講故事，靈活說句子」教材套",
+        "「理解策略學得快 輕鬆閱讀無疆界」資源套及「鞏固溝通 促進學習」網上資源"
+      ]
+    },
+    {
+      "id": "2e",
+      "officialNameZh": "雙重特殊資優",
+      "officialNameEn": "Twice-Exceptional (2E) Gifted Students",
+      "isOfficialSenCategory": false,
+      "classificationNote": "不屬於獨立的特殊教育需要分類；指同時具備特優智能及一種或多種特殊教育需要（如讀寫困難、自閉症、ADHD）。",
+      "themeColor": "#7C3AED",
+      "icon": "sparkles",
+      "summaryForTeacher": "具「強弱並存」特性，優異能力與障礙容易相互遮蓋；切忌只聚焦補弱而降低認知挑戰，應以強項帶動學習並提供補償策略。",
+      "summaryForParent": "孩子可能思考深度遠超同齡，但書寫、專注或情緒管理卻跟不上（「發展不協調」）。先肯定和滋養其天賦，再一起尋找繞過弱項的聰明方法。",
+      "subtypes": [
+        {
+          "id": "2e_spld",
+          "nameZh": "有讀寫困難的資優生",
+          "keyFeatures": [
+            "口頭分析深刻、解難力強，但紙筆抄寫或默書表現落差極大"
+          ]
+        },
+        {
+          "id": "2e_asd",
+          "nameZh": "有自閉症的資優生",
+          "keyFeatures": [
+            "對特定領域具驚人記憶或專業深度，但社交解讀及情緒調適較弱"
+          ]
+        },
+        {
+          "id": "2e_adhd",
+          "nameZh": "有注意力不足／過度活躍症的資優生",
+          "keyFeatures": [
+            "創意澎湃、思維跳躍，但重複性基礎練習極易分心或虎頭蛇尾"
+          ]
+        }
+      ],
+      "strengths": [
+        "高層次邏輯推理、抽象思考、創造力或特定範疇的深度專注",
+        "經適當引導後，往往能敏銳洞察自身學習模式並掌握補償策略"
+      ],
+      "symptomTags": [
+        "high_oral_low_written",
+        "bored_with_drills",
+        "perfectionism_anxiety",
+        "asynchronous_development"
+      ],
+      "tierGuidance": {
+        "typicalTiers": [1, 2],
+        "escalationCriteria": "需同時配合所屬 SEN 類別支援與資優抽離／增潤課程；若學習、情緒、社交及行為持續出現嚴重困難，可訂立 IEP 跟進。"
+      },
+      "classroomStrategies": {
+        "tier1": [
+          {
+            "id": "2e-t1-01",
+            "dimension": "適異與強項為本",
+            "title": "課程濃縮與高層次探究",
+            "action": "透過前測豁免已精通的重複練習（課程濃縮），改以高層次提問、分層挑戰題或獨立專題研究維持學習動機。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["bored_with_drills"]
+          },
+          {
+            "id": "2e-t1-02",
+            "dimension": "補償策略",
+            "title": "多元成果展示",
+            "action": "與學生共同訂定補償策略，例如容許有讀寫困難的資優生以口頭簡報、模型、電腦或多媒體形式匯報深入探究成果。",
+            "grades": ["P1-P3", "P4-P6"],
+            "tags": ["high_oral_low_written"]
+          }
+        ],
+        "tier2": [
+          {
+            "id": "2e-t2-01",
+            "title": "雙軌抽離培育（展能＋補弱）",
+            "action": "一方面安排校本資優增潤小組或良師計劃發揮潛能，另一方面針對其並存 SEN 弱項提供執行功能、應試策略或社交情緒小組支援。"
+          }
+        ],
+        "tier3": [
+          {
+            "id": "2e-t3-01",
+            "title": "跨組個別學習計劃（IEP）",
+            "action": "當出現嚴重情緒焦慮、拒學或社交行為困難時，聯同資優組、輔導組及教育心理學家訂立兼顧「潛能發展」與「情緒調節」的 IEP。"
+          }
+        ]
+      },
+      "homeSupport": {
+        "homeworkAndStudy": [
+          "避免只針對弱項不斷操練，每天保留專屬時間讓孩子探索感興趣的深度主題，維持自我價值感。",
+          "引導孩子認識自己的強弱項（可配合網站內的「一頁檔案」工具），主動運用電子工具或口述整理草稿。"
+        ],
+        "dailyAndEmotion": [
+          "理解認知高於同齡但情緒仍屬小學生的「發展不協調」，先接納挫敗感與完美主義焦慮，再討論解難方法。"
+        ],
+        "dosAndDonts": {
+          "do": "「你諗出嚟嘅實驗假設好有創意！我哋先錄低你嘅想法，再一齊用電腦打返重點出嚟。」",
+          "dont": "「你咁聰明，點解連咁簡單嘅字都抄錯？一定係唔夠專心！」"
+        }
+      },
+      "assessmentSupport": {
+        "dictationAdjustments": [
+          "按並存 SEN 類別（如讀寫困難）提供對應默書調適，避免因機械默寫挫傷整體學科興趣。"
+        ],
+        "standardAccommodations": [
+          {
+            "seaCategoryId": "based_on_coexisting_sen",
+            "detail": "須按其經確診的並存 SEN 類別（如 SpLD、ASD、ADHD）及實際功能缺損，申請並安排相應的校內評估調適（如延長時間、獨立考室或輔助工具）。",
+            "allowedInSspa": true,
+            "reportCardNoteRequired": false
+          }
+        ],
+        "exemptionsOrModifications": [],
+        "complianceAlerts": [
+          "雙重特殊資優本身不屬獨立 SEN 類別；向考評局或呈分試安排特別考試措施時，須依據其並存 SEN 的專業診斷報告與功能限制理據。"
+        ]
+      },
+      "identificationAndReferral": {
+        "schoolScreeningTools": [
+          "校本資優識別多元指標配合相應 SEN 甄別量表及課堂觀察"
+        ],
+        "assessmentProfessionals": [
+          "按並存 SEN 類別轉介相應專家（如教育心理學家、精神科醫生）作綜合評估"
+        ]
+      },
+      "officialResources": [
+        "教育局小冊子：《雙重特殊資優生：有自閉症的資優生》",
+        "教育局小冊子：《雙重特殊資優生：有注意力不足／過度活躍症的資優生》",
+        "教育局小冊子：《雙重特殊資優生：有讀寫困難的資優生》"
+      ]
+    }
+  ]
+}

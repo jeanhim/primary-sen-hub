@@ -1,0 +1,133 @@
+/**
+ * homeView.js — 首頁（角色分流、全校參與五大原則、6 個常見情景快捷鍵）
+ */
+
+import { escapeHtml, escapeAttr, getIconSvg } from '../utils.js';
+
+const FIVE_PRINCIPLES = [
+  { num: '1', title: '及早識別', desc: '透過小一觀察、量表及日常表現，儘早察覺學生的學習或適應需要。' },
+  { num: '2', title: '及早支援', desc: '無須等待診斷標籤，即時於第一層課堂啟動無障礙設計與調適。' },
+  { num: '3', title: '全校參與', desc: '融合教育是全校責任，由管理層、班主任、科任至支援團隊攜手同行。' },
+  { num: '4', title: '家校合作', desc: '建立雙向互信與一致的溝通語言，讓課堂與居家支援彼此呼應。' },
+  { num: '5', title: '跨界別協作', desc: '與教育心理學家、言語治療師、醫護及社區機構緊密協作跟進。' }
+];
+
+const QUICK_SCENARIOS = [
+  { tag: 'writing_avoidance', shortTitle: '逃避書寫・停筆慢抄' },
+  { tag: 'dictation_difficulty', shortTitle: '默書溫極忘記・漏字' },
+  { tag: 'distractible', shortTitle: '容易分心・難以專注' },
+  { tag: 'transition_meltdown', shortTitle: '轉堂或突變・情緒失控' },
+  { tag: 'missed_verbal_instruction', shortTitle: '聽漏口頭指示・答非所問' },
+  { tag: 'high_oral_low_written', shortTitle: '口頭出色・紙筆落差大 (2E)' }
+];
+
+export function renderHomeView(container, ctx) {
+  const { data, setRole, navigate } = ctx;
+  const catCount = (data.senData.categories || []).length;
+  const scenarioCount = (data.icebergData.scenarios || []).length;
+
+  const shortcutCards = QUICK_SCENARIOS.map((item) => {
+    const sc = data.scenarioByTag.get(item.tag);
+    const dom = sc ? data.domainById.get(sc.domain) : null;
+    if (!sc) return '';
+    return `
+      <a href="#library?tag=${escapeAttr(item.tag)}" class="scenario-shortcut-card">
+        <span class="scenario-shortcut-domain">${escapeHtml(dom ? dom.labelZh : '常見情景')}</span>
+        <p class="scenario-shortcut-text">${escapeHtml(item.shortTitle)}</p>
+        <span class="scenario-shortcut-cta">點選篩選對應表徵與策略 ${getIconSvg('arrow-right')}</span>
+      </a>
+    `;
+  }).join('');
+
+  container.innerHTML = `
+    <section class="hero-panel" aria-labelledby="home-hero-title">
+      <span class="hero-eyebrow">${getIconSvg('heart-handshake')} 香港小學融合教育・無障礙共融平台</span>
+      <h1 id="home-hero-title" class="hero-title">每位孩子都值得被看見、被理解、被支持</h1>
+      <p class="hero-lead">
+        整合官方 9 大特殊教育需要（SEN）類別與雙重特殊資優（2E）指引（共 ${catCount} 類・${scenarioCount} 個冰山觀察表徵）、評估調適紅線及即時列印工具。純本機瀏覽器運行，嚴守<strong>零學生個人資料（Zero PII）</strong>原則。
+      </p>
+
+      <div class="role-entry-grid">
+        <button type="button" class="role-cta-card role-cta-teacher" id="home-btn-teacher">
+          <span class="role-cta-icon">${getIconSvg('teacher')}</span>
+          <span class="role-cta-title">我是教師</span>
+          <p class="role-cta-desc">優先顯示課堂三層支援、八大評估調適、讀卷守則、擬卷 11 項核對表及豁免試卷推算分數計算器。</p>
+          <span class="role-cta-arrow">進入教師視角與速查庫 ${getIconSvg('arrow-right')}</span>
+        </button>
+
+        <button type="button" class="role-cta-card role-cta-parent" id="home-btn-parent">
+          <span class="role-cta-icon">${getIconSvg('home')}</span>
+          <span class="role-cta-title">我是家長</span>
+          <p class="role-cta-desc">以溫和易讀方式查看居家功課支援、正向溝通對話卡、全年家校協作時間軸及銜接注意事項。</p>
+          <span class="role-cta-arrow">進入家長視角與同行專區 ${getIconSvg('arrow-right')}</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="principles-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="principles-heading">全校參與融合教育五大原則</h2>
+          <p>以「三層支援模式」及「以人為本」理念，照顧每位學生的學習多樣性。</p>
+        </div>
+        <a href="#resources" class="btn btn-outline btn-sm">查看校內外資源與轉介地圖</a>
+      </div>
+      <div class="grid-5">
+        ${FIVE_PRINCIPLES.map((p) => `
+          <div class="principle-card">
+            <span class="principle-num" aria-hidden="true">${p.num}</span>
+            <h3>${escapeHtml(p.title)}</h3>
+            <p>${escapeHtml(p.desc)}</p>
+          </div>
+        `).join('')}
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="shortcuts-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="shortcuts-heading">6 個常見情景快捷鍵</h2>
+          <p>不知道孩子屬於哪一類？直接點選日常觀察到的表現，立即跳轉並篩選對應表徵與支援策略。</p>
+        </div>
+        <a href="#tools/iceberg" class="btn btn-secondary btn-sm">${getIconSvg('compass')}打開完整冰山配對器 (40 項)</a>
+      </div>
+      <div class="grid-3">${shortcutCards}</div>
+    </section>
+
+    <section class="section-block" aria-labelledby="toolbox-preview-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="toolbox-preview-heading">互動實用工具箱（即開即用・可列印）</h2>
+          <p>所有個人化卡面僅於瀏覽器即時預覽列印，關閉分頁即自動清除。</p>
+        </div>
+      </div>
+      <div class="grid-2">
+        <a href="#tools/iceberg" class="tool-mini-card">
+          <strong>${getIconSvg('compass')} 冰山原則策略配對器</strong>
+          <span>由 40 個可見表徵探索水面下可能成因，即時配對對應類別與第一層策略。</span>
+        </a>
+        <a href="#tools/profile" class="tool-mini-card">
+          <strong>${getIconSvg('users')} 一頁檔案（One Page Profile）生成器</strong>
+          <span>內置可愛 SVG 頭像與暱稱欄位，右側即時預覽並一鍵列印 A4 PDF。</span>
+        </a>
+        <a href="#tools/calm" class="tool-mini-card">
+          <strong>${getIconSvg('heart-handshake')} 以人為本冷靜計劃卡生成器</strong>
+          <span>支援切換「A4 牆貼版」或「書桌摺疊小卡版（一頁 2 張）」，iPad 列印保留色塊。</span>
+        </a>
+        <a href="#tools/checklist" class="tool-mini-card">
+          <strong>${getIconSvg('clipboard')} 擬卷無障礙 11 項核對清單</strong>
+          <span>互動勾選進度條、一鍵重置，支援列印具教師／SENCO 簽核欄的 A4 版本。</span>
+        </a>
+      </div>
+    </section>
+  `;
+
+  container.querySelector('#home-btn-teacher').addEventListener('click', () => {
+    setRole('teacher', { rerender: false });
+    navigate('#library');
+  });
+  container.querySelector('#home-btn-parent').addEventListener('click', () => {
+    setRole('parent', { rerender: false });
+    navigate('#parent');
+  });
+}

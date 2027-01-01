@@ -1,0 +1,244 @@
+/* =========================================================
+   tokens.css — Design System, UDL Scaling & Visual Themes
+   WCAG 2.1 AA Compliant Color Tokens
+   ========================================================= */
+
+:root {
+  /* Brand Palette — Warm Inclusive Teal & Trust Blue */
+  --primary: #0F766E;
+  --primary-hover: #115E59;
+  --primary-soft: #CCFBF1;
+  --primary-tint: #F0FDFA;
+  --primary-border: #99F6E4;
+  --primary-contrast: #FFFFFF;
+
+  --secondary: #2563EB;
+  --secondary-hover: #1D4ED8;
+  --secondary-soft: #DBEAFE;
+  --secondary-tint: #EFF6FF;
+  --secondary-border: #BFDBFE;
+  --secondary-contrast: #FFFFFF;
+
+  /* Neutral Surfaces (Default Pure White Theme) */
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+  --bg-elevated: #FFFFFF;
+  --bg-header: rgba(255, 255, 255, 0.96);
+  --bg-udl: #0F172A;
+  --text-udl: #F8FAFC;
+
+  --text-main: #0F172A;
+  --text-body: #1E293B;
+  --text-muted: #475569;
+  --text-subtle: #64748B;
+
+  --border-color: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --focus-ring: #2563EB;
+  --focus-ring-offset: #FFFFFF;
+
+  /* Semantic Compliance Badges & Guardrails */
+  --badge-2e-bg: #F5F3FF;
+  --badge-2e-text: #5B21B6;
+  --badge-2e-border: #C4B5FD;
+
+  --badge-std-bg: #ECFDF5;
+  --badge-std-text: #065F46;
+  --badge-std-border: #6EE7B7;
+
+  --badge-cond-bg: #EFF6FF;
+  --badge-cond-text: #1E40AF;
+  --badge-cond-border: #93C5FD;
+
+  --badge-exempt-bg: #FFFBEB;
+  --badge-exempt-text: #92400E;
+  --badge-exempt-border: #FCD34D;
+
+  --alert-bg: #FEF2F2;
+  --alert-text: #7F1D1D;
+  --alert-border: #FCA5A5;
+  --alert-accent: #B91C1C;
+
+  --pii-bg: #F0FDFA;
+  --pii-text: #115E59;
+  --pii-border: #5EEAD4;
+
+  --do-bg: #ECFDF5;
+  --do-text: #065F46;
+  --do-border: #6EE7B7;
+
+  --dont-bg: #FEF2F2;
+  --dont-text: #991B1B;
+  --dont-border: #FECACA;
+
+  /* Typography */
+  --font-family: 'Noto Sans TC', 'PingFang HK', 'Hiragino Sans GB', 'Microsoft JhengHei', -apple-system, BlinkMacSystemFont, sans-serif;
+  --line-height: 1.6;
+  --heading-line-height: 1.35;
+
+  /* Shape & Elevation */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.12);
+
+  /* Spacing & Touch Targets */
+  --container-max: 1240px;
+  --touch-min: 44px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 220ms ease;
+
+  /* Accent defaults for teacher / parent cards */
+  --teacher-accent: #0F766E;
+  --teacher-tint: #F0FDFA;
+  --parent-accent: #B45309;
+  --parent-tint: #FFFBEB;
+  --parent-border: #FDE68A;
+}
+
+/* =========================================================
+   UDL Font Scale (100% / 115% / 130%)
+   ========================================================= */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+html[data-font-scale="100"] { font-size: 16px; }
+html[data-font-scale="115"] { font-size: 18.4px; }
+html[data-font-scale="130"] { font-size: 20.8px; }
+
+/* =========================================================
+   UDL Line Height (1.6 / 1.9 / 2.2)
+   ========================================================= */
+html[data-line-height="1.6"] { --line-height: 1.6; }
+html[data-line-height="1.9"] { --line-height: 1.9; }
+html[data-line-height="2.2"] { --line-height: 2.2; }
+
+/* =========================================================
+   UDL Theme: Ivory (護眼象牙色 #FBF8F1)
+   ========================================================= */
+html[data-theme="ivory"] {
+  --bg-page: #FBF8F1;
+  --bg-surface: #FFFDF7;
+  --bg-subtle: #F3EDE0;
+  --bg-elevated: #FFFDF7;
+  --bg-header: rgba(251, 248, 241, 0.97);
+  --bg-udl: #2C261E;
+  --text-udl: #FBF8F1;
+
+  --text-main: #231F1A;
+  --text-body: #332E27;
+  --text-muted: #5A5246;
+  --text-subtle: #6E6557;
+
+  --border-color: #E3DAC7;
+  --border-strong: #CEC2A9;
+  --focus-ring-offset: #FBF8F1;
+
+  --primary-tint: #EFF6F2;
+  --secondary-tint: #F0F3F8;
+  --parent-tint: #F9F0D8;
+  --pii-bg: #EEF6F2;
+  --shadow-sm: 0 2px 6px rgba(35, 31, 26, 0.06);
+  --shadow-md: 0 6px 18px rgba(35, 31, 26, 0.08);
+}
+
+/* =========================================================
+   UDL Theme: High Contrast (黑底黃字)
+   ========================================================= */
+html[data-theme="high-contrast"] {
+  color-scheme: dark;
+
+  --primary: #FFE600;
+  --primary-hover: #FFF066;
+  --primary-soft: #1F1F00;
+  --primary-tint: #141400;
+  --primary-border: #FFE600;
+  --primary-contrast: #000000;
+
+  --secondary: #FFE600;
+  --secondary-hover: #FFFFFF;
+  --secondary-soft: #1A1A00;
+  --secondary-tint: #121212;
+  --secondary-border: #FFE600;
+  --secondary-contrast: #000000;
+
+  --bg-page: #000000;
+  --bg-surface: #0D0D0D;
+  --bg-subtle: #1A1A1A;
+  --bg-elevated: #0D0D0D;
+  --bg-header: #000000;
+  --bg-udl: #000000;
+  --text-udl: #FFE600;
+
+  --text-main: #FFE600;
+  --text-body: #FFF48A;
+  --text-muted: #FFFFFF;
+  --text-subtle: #E5E5E5;
+
+  --border-color: #FFE600;
+  --border-strong: #FFE600;
+  --focus-ring: #FFFFFF;
+  --focus-ring-offset: #000000;
+
+  --badge-2e-bg: #1A1025;
+  --badge-2e-text: #FFE600;
+  --badge-2e-border: #FFE600;
+
+  --badge-std-bg: #052014;
+  --badge-std-text: #FFE600;
+  --badge-std-border: #FFE600;
+
+  --badge-cond-bg: #0A192F;
+  --badge-cond-text: #FFE600;
+  --badge-cond-border: #FFE600;
+
+  --badge-exempt-bg: #261B00;
+  --badge-exempt-text: #FFE600;
+  --badge-exempt-border: #FFE600;
+
+  --alert-bg: #2A0000;
+  --alert-text: #FFE600;
+  --alert-border: #FFE600;
+  --alert-accent: #FFE600;
+
+  --pii-bg: #121200;
+  --pii-text: #FFE600;
+  --pii-border: #FFE600;
+
+  --do-bg: #052014;
+  --do-text: #FFE600;
+  --do-border: #FFE600;
+
+  --dont-bg: #2A0000;
+  --dont-text: #FFFFFF;
+  --dont-border: #FFE600;
+
+  --teacher-accent: #FFE600;
+  --teacher-tint: #141400;
+  --parent-accent: #FFE600;
+  --parent-tint: #141400;
+  --parent-border: #FFE600;
+
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+}

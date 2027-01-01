@@ -1,0 +1,47 @@
+# 小學全校參與融合教育支援平台（Primary SEN Support Hub）
+
+專為香港小學教師及家長而設的無障礙純前端融合教育支援網站，涵蓋官方 9 大特殊教育需要（SEN）類別與雙重特殊資優（2E）指引、冰山原則策略配對及即時列印工具。
+
+## 核心原則
+
+- **純前端靜態應用程式**：無後端伺服器、無外部資料庫、無雲端上傳。
+- **零學生個人資料（Zero PII）**：嚴格遵守香港《個人資料（私隱）條例》。互動工具（一頁檔案、冷靜計劃卡）僅於瀏覽器記憶體即時運算，關閉分頁即自動清除，預設**不寫入** `localStorage`（`localStorage` 僅保存外觀與朗讀語速偏好）。
+- **資料庫唯讀保護**：`./data/` 目錄下的 4 個正式 JSON 資料庫檔案（`sen_categories.json`、`symptoms_iceberg.json`、`assessment_rules.json`、`resources_links.json`）維持原始內容，前端只以 `fetch('./data/xxx.json', { cache: 'no-cache' })` 唯讀載入。
+
+## 主要功能
+
+- **全局無障礙閱讀工具列（UDL Bar）**：字體縮放（100% / 115% / 130%）、行距切換（1.6 / 1.9 / 2.2）、視覺主題（純白 / 護眼象牙色 `#FBF8F1` / 高對比黑底黃字）、粵語語音朗讀（優先 `zh-HK`，支援播放 / 暫停 / 停止及語速 `0.8x` / `1.0x`）。
+- **六大模組**：首頁分流、SEN 支援速查庫（三軌篩選＋10 類完整詳情）、教師專業專區（八大調適、讀卷／讀屏守則、11 項核對清單、豁免試卷按比例推算分數計算器）、家長同行專區、互動實用工具箱、校內外資源與轉介地圖（含 5 條 `tel:` 熱線）。
+- **四大互動工具**：冰山原則策略配對器、一頁檔案（One Page Profile）A4 生成器、冷靜計劃卡生成器（A4 牆貼版 / 書桌摺疊小卡一頁 2 張）、擬卷無障礙 11 項核對清單。
+- **強制合規徽章**：自動標示 `2e` 非獨立分類紫色徽章、標準評估調適綠色徽章、豁免／另設試卷琥珀色警示徽章，並於評估分頁頂部以紅色左框警示卡呈現合規紅線。
+
+## 本機預覽
+
+請勿直接雙擊開啟 `index.html`（瀏覽器 `file://` 會阻擋 `fetch()` 讀取本地 JSON）。請於專案根目錄執行：
+
+```bash
+python3 -m http.server 8080
+```
+
+然後於瀏覽器開啟 `http://localhost:8080`。
+
+## 部署至 Cloudflare（Workers & Pages Git 連動）
+
+本儲存庫已內置 `wrangler.jsonc`、`_headers` 及 `.assetsignore`：
+
+1. 登入 Cloudflare Dashboard → **Workers & Pages** → **Create** → **Import a repository**。
+2. 選擇 `jeanhim/primary-sen-hub`（分支 `main`）。
+3. 確認部署設定自動讀取 `wrangler.jsonc`（Static Assets 目錄 `.`，無需 build 指令）。
+4. 完成首次部署後，每次推送至 `main` 分支即會自動更新。
+
+亦可直接部署至 GitHub Pages、Netlify 或 Cloudflare Pages（全站採用相對路徑 `./`，支援子路徑部署）。
+
+## 品質檢查
+
+可於本機執行以下指令快速驗證全部檔案：
+
+- **ES6 模組語法**：`for f in js/*.js js/views/*.js js/tools/*.js; do node --check --input-type=module < "$f"; done`
+- **4 個 `./data/*.json` 格式完整性**：確認皆為有效 JSON 且未被更動。
+- **CSS 與安全規範**：確認 `css/*.css` 大括號平衡、無根絕對路徑（`/css/`、`/js/`、`/data/`），以及所有 `target="_blank"` 外部連結皆包含 `rel="noopener noreferrer"`。
+
+> 如需啟用 GitHub Actions 自動化檢查，可於 GitHub 網頁版 **Actions** 分頁直接新增 workflow 檔（因部分自動化授權 Token 不具 `workflows: write` 權限）。

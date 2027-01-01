@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK" data-font-scale="100" data-line-height="1.6" data-theme="white">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="小學全校參與融合教育支援平台（Primary SEN Support Hub）：專為香港小學教師及家長而設的無障礙融合教育資訊、策略配對與實用工具平台，嚴守零學生個人資料（Zero PII）原則。">
+  <title>小學全校參與融合教育支援平台 | Primary SEN Support Hub</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%230F766E'/%3E%3Cpath d='M9.5 23.5c2.2-2.6 5.2-3.9 8.5-3.9s6.3 1.3 8.5 3.9' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='13' cy='13.5' r='2.7' fill='%23FFFFFF'/%3E%3Ccircle cx='23' cy='13.5' r='2.7' fill='%2399F6E4'/%3E%3Ccircle cx='18' cy='11.2' r='3' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/print.css">
+</head>
+<body>
+  <a href="#app-main" class="skip-link">跳至主要內容</a>
+
+  <!-- 全局無障礙閱讀工具列 (UDL Bar) -->
+  <div id="udl-toolbar" class="udl-bar no-print" role="region" aria-label="無障礙閱讀工具列"></div>
+
+  <!-- 網站頁首與主導覽 -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <div class="brand-row">
+        <a href="#home" class="brand-link" aria-label="返回首頁：小學全校參與融合教育支援平台">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+              <rect width="36" height="36" rx="10" fill="currentColor" opacity="0.14"/>
+              <path d="M18 7.5C13.8 7.5 10.5 10.8 10.5 15c0 5.4 7.5 12.5 7.5 12.5s7.5-7.1 7.5-12.5c0-4.2-3.3-7.5-7.5-7.5z" fill="currentColor" opacity="0.22"/>
+              <path d="M9.5 23.5c2.2-2.6 5.2-3.9 8.5-3.9s6.3 1.3 8.5 3.9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="13" cy="13.5" r="2.7" fill="currentColor"/>
+              <circle cx="23" cy="13.5" r="2.7" fill="currentColor" opacity="0.72"/>
+              <circle cx="18" cy="11.2" r="3" fill="currentColor"/>
+              <path d="M13 28h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">小學全校參與融合教育支援平台</span>
+            <span class="brand-sub">Primary SEN Support Hub · 香港融合教育資源</span>
+          </span>
+        </a>
+
+        <!-- 常駐角色視角切換開關 -->
+        <div class="role-switcher" role="group" aria-label="內容視角切換">
+          <span class="role-switcher-label" id="role-label">視角</span>
+          <div class="role-pill-group" aria-labelledby="role-label">
+            <button type="button" class="role-pill" data-role-switch="all" aria-pressed="true">全部</button>
+            <button type="button" class="role-pill" data-role-switch="teacher" aria-pressed="false">教師視角</button>
+            <button type="button" class="role-pill" data-role-switch="parent" aria-pressed="false">家長視角</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 六大模組主導覽列 -->
+      <nav class="primary-nav" aria-label="主要導覽">
+        <a href="#home" class="nav-link" data-nav="home">
+          <span class="nav-label">首頁</span>
+        </a>
+        <a href="#library" class="nav-link" data-nav="library">
+          <span class="nav-label">SEN 速查庫</span>
+        </a>
+        <a href="#teacher" class="nav-link" data-nav="teacher">
+          <span class="nav-label">教師專區</span>
+        </a>
+        <a href="#parent" class="nav-link" data-nav="parent">
+          <span class="nav-label">家長專區</span>
+        </a>
+        <a href="#tools" class="nav-link" data-nav="tools">
+          <span class="nav-label">互動工具箱</span>
+        </a>
+        <a href="#resources" class="nav-link" data-nav="resources">
+          <span class="nav-label">資源地圖</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 螢幕閱讀器即時通知區 -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- 主內容區 -->
+  <main id="app-main" class="app-main" tabindex="-1">
+    <div class="container">
+      <div class="loading-state" role="status" aria-live="polite">
+        <div class="loading-spinner" aria-hidden="true"></div>
+        <p>正在載入融合教育支援資料庫，請稍候…</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- 頁尾（固定顯示 privacyAndDisclaimer 及 Zero PII 聲明） -->
+  <footer id="site-footer" class="site-footer no-print">
+    <div class="container footer-inner">
+      <div class="footer-brand-line">
+        <strong>小學全校參與融合教育支援平台</strong>
+        <span class="footer-badge">零學生個人資料（Zero PII）</span>
+        <span id="footer-version" class="footer-meta"></span>
+      </div>
+      <p id="footer-privacy" class="footer-disclaimer">
+        本網站僅提供公開專業教育資訊、支援策略及社區轉介連結，絕不收集、儲存或傳輸任何學生個人識別資料（PII）或醫療評估報告。
+      </p>
+      <p id="footer-compliance" class="footer-compliance"></p>
+      <p class="footer-note">純前端靜態應用程式・僅於本機瀏覽器運行・外觀設定保存於 localStorage，互動工具輸入資料不會上傳亦預設不寫入本機儲存。</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

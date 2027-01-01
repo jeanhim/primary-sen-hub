@@ -1,0 +1,657 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-01",
+  "sourcePrinciple": "參照《特殊教育需要統籌主任手冊》工具 4.1 冰山原則：先區分水面可見表徵，再探索水面下認知、感官或情緒成因，最後連結針對性支援策略。",
+  "domains": [
+    { "id": "literacy_learning", "labelZh": "讀寫、理解與學習表現" },
+    { "id": "attention_executive", "labelZh": "專注、組織與執行功能" },
+    { "id": "emotion_sensory", "labelZh": "情緒、感官與轉變適應" },
+    { "id": "communication_social", "labelZh": "言語表達與社交互動" },
+    { "id": "motor_physical_access", "labelZh": "動作協調、視聽與無障礙" }
+  ],
+  "scenarios": [
+    {
+      "tag": "writing_avoidance",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "逃避書寫、只寫數個字便停筆、抄寫極慢或抗拒紙筆功課",
+      "icebergUnderlyingQuestions": [
+        "是否短期工作記憶較弱，難以同時記住句子內容與字形筆畫？",
+        "是否存在小手肌控制弱或執筆姿勢欠佳，引致手部極易疲勞？",
+        "是否因過往書寫或默書多次受挫而害怕失敗，或出現完美主義？"
+      ],
+      "immediateQuickTips": [
+        "先以口頭或關鍵詞腦圖構思內容，再分段書寫（每段 10 分鐘）",
+        "非考核抄寫項目可容許圈選、配對、口述錄音或電腦輸入代替"
+      ],
+      "relatedCategoryIds": ["spld", "asd", "adhd", "pd"],
+      "recommendedToolIds": ["one_page_profile", "homework_mountain"]
+    },
+    {
+      "tag": "dictation_difficulty",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "溫習多時仍難以默出字詞、常漏字或漏寫整句",
+      "icebergUnderlyingQuestions": [
+        "是否未能掌握中文字形結構與部首規律，只靠死記硬背？",
+        "是否因聽覺接收或語音分辨困難，未聽清朗讀字詞？",
+        "是否記憶負荷過大而需縮減溫習範圍以建立成功感？"
+      ],
+      "immediateQuickTips": [
+        "改用顏色標示部首與易漏筆畫的多感官認默法，避免機械罰抄",
+        "按校本調適機制採用給分制、設扣分上限或提早通知及分段溫習"
+      ],
+      "relatedCategoryIds": ["spld", "hi"],
+      "recommendedToolIds": ["homework_mountain", "assessment_checklist"]
+    },
+    {
+      "tag": "slow_reading",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "認讀字詞緩慢、常錯讀跳行，閱讀長篇文章易疲倦或未能歸納重點",
+      "icebergUnderlyingQuestions": [
+        "是否字詞解碼耗盡大部分專注力，以致沒有餘力理解文意？",
+        "是否版面字體過密、行距太窄或紙張反光導致視覺追蹤困難？"
+      ],
+      "immediateQuickTips": [
+        "預教課文關鍵詞彙，配合閱讀尺／彩色透明片或放大寬行距版面",
+        "善用朗讀伴讀、有聲書或電腦讀屏軟件減輕純認字負荷"
+      ],
+      "relatedCategoryIds": ["spld"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "mirror_writing",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "抄寫中文字時部件左右倒轉、加減筆畫，或英文字母呈鏡像倒影",
+      "icebergUnderlyingQuestions": [
+        "是否視覺空間辨識及字形記憶發展較慢？",
+        "是否缺乏結構口訣提示左右／上下部件位置？"
+      ],
+      "immediateQuickTips": [
+        "用視覺圖像與口訣區分易混淆部件（如 b/d 或左右偏旁），並輔以書空練習",
+        "提供大格書寫簿，先穩定正確筆順再逐步追求書寫速度"
+      ],
+      "relatedCategoryIds": ["spld"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "working_memory_weak",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "剛聽完指示轉眼便忘記、讀完文章忘記上文，或抄黑板經常漏抄",
+      "icebergUnderlyingQuestions": [
+        "一次給予的口頭指令步驟是否超過 2 至 3 步？",
+        "是否因病情、藥物或長期焦慮短暫影響記憶提取速度？"
+      ],
+      "immediateQuickTips": [
+        "運用「化整為零（Chunk and Freeze）」逐小步發出指令並請學生複述",
+        "固定在白板同一位置列出步驟與關鍵詞，並提供便利貼或個人白板作記憶外掛"
+      ],
+      "relatedCategoryIds": ["spld", "idd", "mi"],
+      "recommendedToolIds": ["one_page_profile", "homework_mountain"]
+    },
+    {
+      "tag": "abstract_concept_weak",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "難以理解抽象概念（如分數、時間、比喻或因果推理），需要反覆具體示範",
+      "icebergUnderlyingQuestions": [
+        "教學是否偏重口頭及純文字解說，缺乏實物、生活情境或視覺圖像？",
+        "學習跨度是否過大而需按小步子拆解前置概念？"
+      ],
+      "immediateQuickTips": [
+        "採用實物教具、圖像解說與日常生活例子（如硬幣、實景圖片）",
+        "課前預習核心詞彙，並提供分層工作紙與示範例題"
+      ],
+      "relatedCategoryIds": ["idd"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "slow_processing",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "思考、回應提問及完成課業步伐顯著較慢，常於限時內做不完",
+      "icebergUnderlyingQuestions": [
+        "是否訊息提取與組織需要較長「等待時間」，而非不懂內容？",
+        "是否受認知能力限制、情緒焦慮或藥物副作用拖慢反應？"
+      ],
+      "immediateQuickTips": [
+        "提問前先作預告，發問後預留充足思考時間或先與鄰座討論",
+        "減少重複抄寫題量，並檢視評估時是否符合申請延長時間的專業理據"
+      ],
+      "relatedCategoryIds": ["idd", "mi"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "high_oral_low_written",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "口頭分析深刻有創意，但紙筆功課、默書或測考文字作答表現落差極大",
+      "icebergUnderlyingQuestions": [
+        "是否屬「雙重特殊資優」，優異認知能力與讀寫或書寫障礙並存？",
+        "是否因紙筆輸出樽頸長期被誤評為粗心或懶惰？"
+      ],
+      "immediateQuickTips": [
+        "保持高層次認知挑戰，切忌因書寫弱而降低探究深度",
+        "容許透過口頭匯報、模型、電腦輸入或語音輔助工具展示所學"
+      ],
+      "relatedCategoryIds": ["2e"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "bored_with_drills",
+      "domain": "literacy_learning",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "面對重複性基礎練習極易厭倦、發呆或擾亂課堂，但在感興趣專題卻極度專注",
+      "icebergUnderlyingQuestions": [
+        "是否早已掌握基礎內容，因缺乏挑戰性而失去學習動機？",
+        "是否需要透過前測濃縮課程，騰出空間作高層次延伸探究？"
+      ],
+      "immediateQuickTips": [
+        "運用前測豁免已精通的重複操練，改派進階挑戰題或獨立專題",
+        "結合其興趣主題設計分層任務，並訂立清晰完成標準"
+      ],
+      "relatedCategoryIds": ["2e"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "distractible",
+      "domain": "attention_executive",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "容易受外界細微聲響或窗外動靜吸引，難以持續專注於單一任務",
+      "icebergUnderlyingQuestions": [
+        "座位是否鄰近門口、走廊、窗戶或雜物區等高干擾源？",
+        "學習任務時段是否過長，缺乏分段互動或視覺進度提示？"
+      ],
+      "immediateQuickTips": [
+        "安排坐於課室較前中間位置、清理桌面雜物並配搭自律鄰座伙伴",
+        "將功課拆成 10–15 分鐘小段，善用視覺計時器與非言語專注提示"
+      ],
+      "relatedCategoryIds": ["adhd"],
+      "recommendedToolIds": ["homework_mountain", "assessment_checklist"]
+    },
+    {
+      "tag": "fidgety_out_of_seat",
+      "domain": "attention_executive",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "難以長時間安坐、經常扭動身體、敲打文具或未經許可離座走動",
+      "icebergUnderlyingQuestions": [
+        "是否身體需要適度動覺刺激以維持大腦警覺度？",
+        "課堂是否長時間單向講授，缺乏合法活動轉換？"
+      ],
+      "immediateQuickTips": [
+        "安排合法班務（派簿、抹黑板、傳遞物品）提供有目的的活動機會",
+        "融入舉回應卡、做手勢等互動環節，並運用即時具體讚賞強化安坐行為"
+      ],
+      "relatedCategoryIds": ["adhd"],
+      "recommendedToolIds": ["calm_plan_generator"]
+    },
+    {
+      "tag": "impulsive_blurting",
+      "domain": "attention_executive",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "未聽完問題或指示便搶答插嘴、難以排隊輪候或未想後果即行動",
+      "icebergUnderlyingQuestions": [
+        "是否害怕稍後忘記腦海中的想法，所以急於立刻說出來？",
+        "是否尚未掌握「停一停、想一想」的自我抑制提示步驟？"
+      ],
+      "immediateQuickTips": [
+        "提供個人白板或便利貼，讓學生先把想法寫／畫下來再舉手輪候",
+        "在書桌貼上視覺提示卡，並於做到等待或舉手時立即給予具體稱讚"
+      ],
+      "relatedCategoryIds": ["adhd"],
+      "recommendedToolIds": ["calm_plan_generator"]
+    },
+    {
+      "tag": "disorganized_belongings",
+      "domain": "attention_executive",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "經常漏帶課本、遺失文具、忘記抄手冊或桌面書包凌亂不堪",
+      "icebergUnderlyingQuestions": [
+        "是否缺乏明確的物品分類系統及固定執拾步驟？",
+        "是否抄寫速度慢以致來不及抄完黑板家課？"
+      ],
+      "immediateQuickTips": [
+        "用不同顏色功課袋區分科目，並在書桌／家中貼上圖文「執書包核對表」",
+        "課堂提供已印好的家課貼紙或安排鄰座伙伴互相核對抄手冊"
+      ],
+      "relatedCategoryIds": ["adhd"],
+      "recommendedToolIds": ["homework_mountain"]
+    },
+    {
+      "tag": "task_initiation_weak",
+      "domain": "attention_executive",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "面對功課或專題遲遲無法動筆、拖延磨蹭，不知從何入手",
+      "icebergUnderlyingQuestions": [
+        "任務看來是否過於龐大模糊，令學生不知第一步該做甚麼？",
+        "是否缺乏明確起步提示及即時小目標回饋？"
+      ],
+      "immediateQuickTips": [
+        "運用「登越功課山」把大任務拆解為第一步只需 3 分鐘的微目標",
+        "與學生一起完成第一題作起動示範，再由其獨立完成餘下部分"
+      ],
+      "relatedCategoryIds": ["adhd"],
+      "recommendedToolIds": ["homework_mountain"]
+    },
+    {
+      "tag": "daily_living_support",
+      "domain": "attention_executive",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "日常自理、整理個人物品、跟從校園常規或時間管理需要較多提示與協助",
+      "icebergUnderlyingQuestions": [
+        "日常步驟是否過於抽象，未拆分成可視化的單一動作？",
+        "家校所採用的提示詞與步驟順序是否一致？"
+      ],
+      "immediateQuickTips": [
+        "把執書包、小息如廁、整理校服等流程製成圖卡逐步練習",
+        "給予充裕時間讓孩子親手嘗試，逐步由實質協助過渡至視覺提示"
+      ],
+      "relatedCategoryIds": ["idd"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "transition_meltdown",
+      "domain": "emotion_sensory",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "轉堂、放小息、換老師、行程臨時改動或新環境下突然情緒失控或僵住",
+      "icebergUnderlyingQuestions": [
+        "是否缺乏事前預告而對未知轉變產生高度焦慮？",
+        "是否因走廊擠擁噪音引發感官過度負荷？",
+        "是否因言語表達困難而無法用說話求助？"
+      ],
+      "immediateQuickTips": [
+        "提早以視覺時間表及倒數提示預告轉變及後備方案",
+        "事前與學生協定「冷靜計劃卡」及安全冷靜區，必要時容許提早數分鐘離室避開人潮"
+      ],
+      "relatedCategoryIds": ["asd", "mi"],
+      "recommendedToolIds": ["calm_plan_generator", "one_page_profile"]
+    },
+    {
+      "tag": "sensory_overload",
+      "domain": "emotion_sensory",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "對廣播器聲響、課室嘈雜、強光閃燈、特定氣味或肢體碰觸表現極度抗拒或掩耳崩潰",
+      "icebergUnderlyingQuestions": [
+        "環境中是否存在持續的聽覺、視覺或觸覺過度刺激源？",
+        "學生是否懂得在感到不適初期運用約定手勢求助？"
+      ],
+      "immediateQuickTips": [
+        "事前預告鐘聲、火警演習或禮堂集會等高聲響活動",
+        "容許按需要佩戴降噪耳塞／耳罩，並安排坐於較少感官干擾的位置"
+      ],
+      "relatedCategoryIds": ["asd"],
+      "recommendedToolIds": ["calm_plan_generator", "one_page_profile"]
+    },
+    {
+      "tag": "rigid_routine",
+      "domain": "emotion_sensory",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "堅持特定次序或完美字體而不停擦改、遇不懂題目卡死不肯跳過，難接受規則微調",
+      "icebergUnderlyingQuestions": [
+        "是否透過固定規律來建立安全感，面對不確定性會極度緊張？",
+        "是否缺乏具體的「彈性替代步驟」示範？"
+      ],
+      "immediateQuickTips": [
+        "事前明確約定處理卡關的步驟（如先圈起題號跳往下一題、每頁限擦改次數）",
+        "以視覺規則卡取代臨時口頭說理，並在展現彈性時具體讚賞"
+      ],
+      "relatedCategoryIds": ["asd"],
+      "recommendedToolIds": ["calm_plan_generator", "assessment_checklist"]
+    },
+    {
+      "tag": "perfectionism_anxiety",
+      "domain": "emotion_sensory",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "極度害怕犯錯或未能取滿分，稍有失誤即撕毀功課、哭泣或拒絕嘗試",
+      "icebergUnderlyingQuestions": [
+        "是否因自我要求過高，或認知能力與書寫／執行表現出現落差而焦慮？",
+        "是否將「犯錯」等同於「自己不夠好」？"
+      ],
+      "immediateQuickTips": [
+        "營造容許試錯的安全氣氛，具體肯定解難過程與嘗試精神而非只讚分數",
+        "協助把目標分為「必達基本版」與「進階挑戰版」，減低全有或全無壓力"
+      ],
+      "relatedCategoryIds": ["2e"],
+      "recommendedToolIds": ["calm_plan_generator", "one_page_profile"]
+    },
+    {
+      "tag": "asynchronous_development",
+      "domain": "emotion_sensory",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "思維見解成熟遠超同齡，但面對挫折或朋輩衝突時情緒反應卻顯得稚嫩易怒",
+      "icebergUnderlyingQuestions": [
+        "是否出現資優常見的認知與社交情感發展步伐「不協調」？",
+        "是否因同儕難以理解其興趣或想法而感到孤單？"
+      ],
+      "immediateQuickTips": [
+        "先接納和同理孩子的情緒年齡需要，待冷靜後再運用其理智強項一起分析對策",
+        "透過多元智能與興趣小組結交志同道合伙伴，同時關顧情緒調節技巧"
+      ],
+      "relatedCategoryIds": ["2e"],
+      "recommendedToolIds": ["calm_plan_generator", "one_page_profile"]
+    },
+    {
+      "tag": "fatigue_medication",
+      "domain": "emotion_sensory",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "上課顯得疲倦、渴睡、頭暈眼花、行動緩慢，或因覆診及身體不適經常遲到請假",
+      "icebergUnderlyingQuestions": [
+        "是否受情緒困擾、睡眠不足或精神科藥物副作用影響精神狀態？",
+        "課業負荷及交功課期限是否令學生在康復期感到難以招架？"
+      ],
+      "immediateQuickTips": [
+        "包容並彈性調節課業量、限期及小息安排，容許有需要時前往安全寧靜處小休",
+        "由輔導組、班主任與家長保持保密聯繫，配搭清醒時段完成核心學習"
+      ],
+      "relatedCategoryIds": ["mi"],
+      "recommendedToolIds": ["calm_plan_generator", "one_page_profile"]
+    },
+    {
+      "tag": "school_avoidance_anxiety",
+      "domain": "emotion_sensory",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "上學前常訴說肚痛頭痛、緊張出汗、抗拒入課室或懼怕評估及特定場合",
+      "icebergUnderlyingQuestions": [
+        "是否正面對學業壓力、社交衝突、轉銜恐懼或焦慮／抑鬱困擾？",
+        "入校後是否有信任的成年人及安全減壓途徑？"
+      ],
+      "immediateQuickTips": [
+        "建立溫暖可預測的入校緩衝常規，與輔導組／學校社工及家長協訂循序漸進目標",
+        "提問前先預告，避免公開施壓，並運用冷靜計劃工具減輕即時焦慮"
+      ],
+      "relatedCategoryIds": ["mi"],
+      "recommendedToolIds": ["calm_plan_generator", "one_page_profile"]
+    },
+    {
+      "tag": "emotional_withdrawal",
+      "domain": "emotion_sensory",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "沉默寡言、對事物提不起興趣、迴避眼神及社交，或常說負面貶低自己的話",
+      "icebergUnderlyingQuestions": [
+        "是否出現持續情緒低落、自我效能感低落或隱性欺凌困擾？",
+        "是否需要輔導團隊及早介入評估精神健康需要？"
+      ],
+      "immediateQuickTips": [
+        "主動以簡單直接、溫暖無批判的語氣表達關心或寫下鼓勵字條",
+        "安排友善朋輩同行並製造微小成功經驗；如有嚴重徵兆須即時通報輔導組／社工"
+      ],
+      "relatedCategoryIds": ["mi"],
+      "recommendedToolIds": ["calm_plan_generator", "one_page_profile"]
+    },
+    {
+      "tag": "social_cue_weak",
+      "domain": "communication_social",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "未能解讀他人表情、語氣或社交規則，容易無意冒犯同學或難以建立友誼",
+      "icebergUnderlyingQuestions": [
+        "是否未能理解潛台詞、眼神暗示或換位思考（心智解讀困難）？",
+        "是否需要明確具象的社交步驟示範而非抽象說教？"
+      ],
+      "immediateQuickTips": [
+        "直接清晰說明社交期望，配以社交情景故事或具體角色扮演練習",
+        "在小組活動中明確分配角色並安排友善朋輩作正面示範"
+      ],
+      "relatedCategoryIds": ["asd", "idd"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "pragmatic_difficulty",
+      "domain": "communication_social",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "說話離題、只顧講自己興趣、語調生硬或不懂輪流接話與解讀幽默反話",
+      "icebergUnderlyingQuestions": [
+        "是否理解字面意思但難以掌握語境深層意思與對話輪替規則？",
+        "小組討論時是否缺乏視覺提示卡協助聚焦話題？"
+      ],
+      "immediateQuickTips": [
+        "使用直接字句溝通（減少反話與雙關語），並提供「輪流發言／回應句式」提示卡",
+        "小組評估時體諒偶爾自言自語並給予適度提點，安排熟悉友善伙伴同組"
+      ],
+      "relatedCategoryIds": ["asd", "sli"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "missed_verbal_instruction",
+      "domain": "communication_social",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "經常聽漏老師或家長的口頭指示、答非所問，或誤解較長題目要求",
+      "icebergUnderlyingQuestions": [
+        "是否語言理解能力較弱，未能拆解複雜長句或雙重指令？",
+        "是否受課室背景噪音影響聆聽，或教師背對學生說話導致無法唇讀？"
+      ],
+      "immediateQuickTips": [
+        "面對面說話、減低背景噪音，把長指令拆成簡短分點並寫在黑板上",
+        "核實理解（請學生用自己說話重述步驟），必要時以關鍵詞加底線或粗體標記"
+      ],
+      "relatedCategoryIds": ["hi", "sli"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "speech_clarity_weak",
+      "domain": "communication_social",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "發音咬字不清（如代替音或省略音），他人常聽不明白而令學生不敢發言",
+      "icebergUnderlyingQuestions": [
+        "是否存在構音困難、口腔機能協調問題或未察覺的聽力障礙？",
+        "是否因害怕被同學取笑而逃避朗讀或課堂舉手？"
+      ],
+      "immediateQuickTips": [
+        "耐心聽完內容並自然示範正確發音（不當眾糾正或取笑），建立尊重課堂文化",
+        "說話評分重內容不純因發音扣分；徵得家長同意後轉介校本言語治療師評估"
+      ],
+      "relatedCategoryIds": ["sli", "hi"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "narrative_organization_weak",
+      "domain": "communication_social",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "複述事情或口頭／書面作答時詞彙貧乏、句子短碎，缺乏前因後果條理",
+      "icebergUnderlyingQuestions": [
+        "是否缺乏結構化思考鷹架把零散想法串連成完整句子？",
+        "是否需要更充裕的構思準備時間才開口表達？"
+      ],
+      "immediateQuickTips": [
+        "運用「六何法」及故事文法（時、地、人、事、感受）圖卡引導組織內容",
+        "容許口試或匯報前先用重點卡、圖表整理思緒，再配合引導提問擴展句子"
+      ],
+      "relatedCategoryIds": ["sli"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "voice_hoarseness",
+      "domain": "communication_social",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "聲音長期沙啞、容易失聲、聲量過細過大或鼻音異常",
+      "icebergUnderlyingQuestions": [
+        "日常是否有過度大喊、清喉嚨或於嘈雜環境扯高嗓門的用聲習慣？",
+        "是否已諮詢校本言語治療師及耳鼻喉科評估聲帶健康？"
+      ],
+      "immediateQuickTips": [
+        "提醒多喝暖水、避免尖叫或長時間大聲說話，安排於較寧靜環境進行說話評估",
+        "評分著重表達內容，絕不純粹因聲線沙啞或失聲而扣減分數"
+      ],
+      "relatedCategoryIds": ["sli"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "stuttering_fluency",
+      "domain": "communication_social",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "說話時重複字詞或音節、拉長語音、卡頓語塞或伴隨緊張小動作（口吃）",
+      "icebergUnderlyingQuestions": [
+        "說話情境是否過於急促、有時間壓迫感或令學生感到緊張？",
+        "大人或同儕是否經常催促「講快啲」或搶着替孩子接話？"
+      ],
+      "immediateQuickTips": [
+        "保持溫和眼神接觸耐心聽完，切勿打斷、催促或代答，自身亦可略放慢語速示範",
+        "口試給予充裕準備與表達時間，評分重內容絕不因說話不流暢扣分"
+      ],
+      "relatedCategoryIds": ["sli"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "group_discussion_barrier",
+      "domain": "communication_social",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "小組討論時跟不上多人同時發言，插不上話或長期沉默被忽略",
+      "icebergUnderlyingQuestions": [
+        "座位安排是否令聽障學生無法以較佳耳／助聽器迎向組員或未能看見口型？",
+        "小組是否欠缺「一次一人發言」的明確輪流規則？"
+      ],
+      "immediateQuickTips": [
+        "安排圓形／弧形座位讓較佳耳或已戴助聽器耳朵迎向同學，並訂明舉手輪流規則",
+        "事前提供討論大綱與關鍵詞，確保每位組員均獲平等發言機會"
+      ],
+      "relatedCategoryIds": ["hi"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "fine_motor_weak",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "執筆吃力、寫字出格潦草、使用剪刀／間尺困難，或扣鈕繫鞋帶手部欠靈活",
+      "icebergUnderlyingQuestions": [
+        "是否存在小肌肉協調控制或動作協調障礙（DCD）？",
+        "文具、紙格或桌椅高度是否不配合手部動作需要？"
+      ],
+      "immediateQuickTips": [
+        "提供執筆膠、粗桿筆、放大方格紙、防滑墊或斜板，並注意左手執筆紙張角度",
+        "非考核字體卷別重內容不扣字體／繪圖整齊分；嚴重者諮詢 OT 評估電腦輸入"
+      ],
+      "relatedCategoryIds": ["spld", "idd", "pd"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "mobility_barrier",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "進出課室、使用樓梯洗手間或移動輪椅／助行器時遇空間阻礙",
+      "icebergUnderlyingQuestions": [
+        "課室座位是否靠近出入口且通道保持暢通無雜物？",
+        "校園是否需要透過教育局「增補基金」添置斜道、特製桌椅或輔助設施？"
+      ],
+      "immediateQuickTips": [
+        "安排近門口單邊座位並預留充足輪椅／助行器迴轉空間",
+        "尊重學生獨立性，只在需要時提供恰當協助並安排友善朋輩互助"
+      ],
+      "relatedCategoryIds": ["pd"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "fatigue_physical",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "長時間書寫、站立、走動或連續應考時體能迅速下降、肌肉繃緊疲乏",
+      "icebergUnderlyingQuestions": [
+        "活動或測考時段是否過長，缺乏中段伸展與休息安排？",
+        "課業抄寫份量是否消耗過多體力而影響思考表現？"
+      ],
+      "immediateQuickTips": [
+        "減少重複抄寫量，測考時按專業建議安排中段短暫休息及延長作答時間",
+        "按體能耐力調節活動節奏，並安排較佳體力時段處理重點任務"
+      ],
+      "relatedCategoryIds": ["pd"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "pe_experiment_barrier",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "在體育課球類跳繩、視藝手工或科學實驗操作儀器時遇顯著困難或安全顧慮",
+      "icebergUnderlyingQuestions": [
+        "活動規則、器材或角色能否調適，使學生仍能安全投入參與？",
+        "實驗評估是否需要監考員／教學助理依指示協助操作儀器？"
+      ],
+      "immediateQuickTips": [
+        "調節體育及實驗形式與器材（如改任計分／策略角色或由人員協助擺放儀器）",
+        "若因肢體傷殘無法應考體育體能測試，經會議議決可豁免相關部分只評核知識態度"
+      ],
+      "relatedCategoryIds": ["pd"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "visual_reading_barrier",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "閱讀細小字體吃力、把書本貼得極近、畏光反光或頻繁跳行漏讀",
+      "icebergUnderlyingQuestions": [
+        "是否需使用放大印刷版（宜以大字體印於普通紙減跳行）、電子版或點字版教材？",
+        "課室光線、座位距離及閱讀斜板／放大器材是否已到位？"
+      ],
+      "immediateQuickTips": [
+        "安排前排近電源座位並配閱讀斜板、不反光照明及合適視覺輔助器材",
+        "講課同步清晰口述黑板內容，測考按視障程度配合放大／點字卷及相應加時"
+      ],
+      "relatedCategoryIds": ["vi"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "spatial_orientation_barrier",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "在課室或走廊行走易碰撞桌角玻璃門，或因環境擺設變動而迷失方向",
+      "icebergUnderlyingQuestions": [
+        "環境牆面與門框桌椅是否有足夠色彩對比？玻璃門是否貼有鮮明標示？",
+        "調動課室佈局或通道安排前，有否提早通知學生熟習？"
+      ],
+      "immediateQuickTips": [
+        "保持通道絕對暢通、善用高色彩對比標示及扶手引導，並以具體方位詞提示",
+        "任何校園設施或課室擺設改動前，必須事前或盡快告知學生"
+      ],
+      "relatedCategoryIds": ["vi"],
+      "recommendedToolIds": ["one_page_profile"]
+    },
+    {
+      "tag": "fatigue_visual",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "連續閱讀、抄寫或使用剩餘視力觀看屏幕一段時間後眼睛酸痛、專注驟降",
+      "icebergUnderlyingQuestions": [
+        "閱讀與功課時段是否過長而缺乏定時護眼小休？",
+        "可否善用語音讀屏或觸覺教材分擔視覺負荷？"
+      ],
+      "immediateQuickTips": [
+        "將功課拆成細小獨立部分，每 20–30 分鐘安排短暫閉目或遠望休息",
+        "全失明或嚴重視障小學生在評估時段中，每 30 分鐘安排休息 5 至 10 分鐘"
+      ],
+      "relatedCategoryIds": ["vi"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "diagram_graph_barrier",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "難以辨讀試卷或教材中的複雜照片、密集圖表、地圖、色塊或量度繪圖題",
+      "icebergUnderlyingQuestions": [
+        "圖表線條是否過於繁複、缺乏簡化凸圖或客觀文字標籤描述？",
+        "是否伴隨色弱／色盲而需額外辨色協助？"
+      ],
+      "immediateQuickTips": [
+        "簡化圖片線條、留白並加清晰文字描述／圖例，或經中央點字製作中心轉作凸圖",
+        "批改量度或繪圖題重概念掌握；對色盲／色弱提供辨色協助，實驗按需要豁免空間量度"
+      ],
+      "relatedCategoryIds": ["vi"],
+      "recommendedToolIds": ["assessment_checklist"]
+    },
+    {
+      "tag": "auditory_noise_barrier",
+      "domain": "motor_physical_access",
+      "audience": ["teacher", "parent"],
+      "observableBehaviour": "在嘈吵課室、禮堂或無字幕影音播放時聽不清楚，易疲倦或誤解對話",
+      "icebergUnderlyingQuestions": [
+        "座位是否靠近冷氣機、門口或嘈雜區域？助聽器及無線傳輸系統是否正常運作？",
+        "播放影音教材時是否已開啟字幕或提供文字大綱？"
+      ],
+      "immediateQuickTips": [
+        "安排坐近聲源、遠離冷氣機及門口，提醒全班輕移桌椅並配合無線傳輸系統（FM/DM 咪）",
+        "確保考場寧靜無回音，並將所有臨時宣布及重點書寫於黑板上"
+      ],
+      "relatedCategoryIds": ["hi"],
+      "recommendedToolIds": ["assessment_checklist"]
+    }
+  ]
+}

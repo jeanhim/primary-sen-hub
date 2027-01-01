@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-01",
+  "privacyAndDisclaimer": "本網站僅提供公開專業教育資訊、支援策略及社區轉介連結，絕不收集、儲存或傳輸任何學生個人識別資料（PII）或醫療評估報告。如需就個別學童情況商討支援安排，請透過本校正式保密渠道聯絡學生支援組。",
+  "schoolBasedSupportTemplate": {
+    "editableNote": "【校本自訂區】部署前請填寫本校實際資訊；如建立跨校公開資源網，可於前端設定 displaySchoolSection: false 隱藏此區。",
+    "displaySchoolSection": true,
+    "schoolNameZh": "【請填寫學校名稱】",
+    "inclusivePolicySummary": "本校秉持「及早識別、及早支援、全校參與、家校合作、跨界別協作」五大原則，透過「三層支援模式」及「以人為本」理念，照顧每位學生的學習多樣性。",
+    "annualHomeSchoolTimeline": [
+      { "period": "開學前（8月）", "milestone": "小一迎新日介紹融合教育政策、聯絡機制及「及早識別和輔導有學習困難的小一學生」計劃" },
+      { "period": "學期初（9–10月）", "milestone": "審閱新生學前資料並於 10 月下旬前制定「幼小銜接支援概要」；為第二／三層支援學生更新「學生支援摘要」及召開 IEP 會議" },
+      { "period": "學期中（11–5月）", "milestone": "12–1 月填寫小一《學習情況量表》；透過陽光電話、家長日、工作坊及進度檢討保持緊密家校聯繫" },
+      { "period": "學期終（6–8月）", "milestone": "透過「家長意見書」收集回饋、檢視全年成效；為小六 SEN 學生辦妥升中轉銜同意書及 Pre-S1 HKAT 特別安排表格" }
+    ],
+    "teamContacts": [
+      { "role": "特殊教育需要統籌主任（SENCO）", "name": "【請填寫姓名】", "scope": "統籌全校融合教育、三層支援、評估調適及社區轉介", "phone": "【學校電話】", "email": "【學校電郵】" },
+      { "role": "特殊教育需要支援老師（SENST）／學生支援組", "name": "【請填寫姓名】", "scope": "小組輔導、入班協作及個別支援跟進", "phone": "【學校電話】", "email": "【學校電郵】" },
+      { "role": "輔導主任／學校社工", "name": "【請填寫姓名】", "scope": "情緒行為輔導、精神健康支援（領導精神病患學生支援）及家庭資源轉介", "phone": "【學校電話】", "email": "【學校電郵】" },
+      { "role": "校本言語治療師", "name": "【請填寫姓名】", "scope": "語能甄別、專業言語評估、個別／小組治療及家長家居訓練諮詢", "phone": "【駐校日及聯絡方式】", "email": "【聯絡電郵】" },
+      { "role": "校本教育心理學家（EP）", "name": "透過學生支援組預約轉介", "scope": "專業心理教育評估、個案諮商、教師培訓及 IEP 專業建議", "phone": "請經 SENCO 統籌安排", "email": "" }
+    ]
+  },
+  "officialPortalsAndGuidelines": [
+    {
+      "id": "edb_sense",
+      "category": "官方核心平台",
+      "nameZh": "教育局「融情・特教」（SENSE）融合教育及特殊教育資訊網站",
+      "audience": ["teacher", "parent"],
+      "description": "一站式官方平台，載有九類 SEN 簡介、三層支援教材套、常用文件、學校實踐分享、家長資源及教師專業發展行事曆。",
+      "url": "https://sense.edb.gov.hk/"
+    },
+    {
+      "id": "edb_ie_guide",
+      "category": "官方核心指引",
+      "nameZh": "《全校參與模式融合教育運作指南》（2026年1月）",
+      "audience": ["teacher"],
+      "description": "涵蓋「全校參與」模式、三層支援、九類 SEN 及雙重特殊資優、及早識別、津貼運用、轉銜生涯規劃及學生資料私隱保安（於 SENSE 網站：主頁 > 融合教育 > 指引 下載）。",
+      "url": "https://sense.edb.gov.hk/"
+    },
+    {
+      "id": "edb_sea_guide",
+      "category": "評估調適指引",
+      "nameZh": "《為有特殊教育需要學生提供校內考試特別安排》（2025年9月修訂）",
+      "audience": ["teacher", "parent"],
+      "description": "詳列八大評估調適形式、豁免及另設試卷計分原則、九類 SEN 測考指引（含「智力發展障礙」正名）及呈分試申報規定。",
+      "url": "https://sense.edb.gov.hk/uploads/page/integrated-education/guidelines/sea_guide_c.pdf"
+    },
+    {
+      "id": "edb_sea_faq",
+      "category": "評估調適指引",
+      "nameZh": "《常見問題：有關為有特殊教育需要的學生提供特別考試安排》",
+      "audience": ["teacher", "parent"],
+      "description": "解答默書豁免計分與排名、呈分試調適、讀卷適用範圍、語音轉換文字軟件及家長不同意見處理等前線實務疑問。",
+      "url": "https://sense.edb.gov.hk/uploads/page/integrated-education/learning-and-teaching/sea_faq_c.pdf"
+    },
+    {
+      "id": "eoc_ddo_cop",
+      "category": "法例與平等機會",
+      "nameZh": "平等機會委員會《殘疾歧視條例 — 教育實務守則》",
+      "audience": ["teacher", "parent"],
+      "description": "闡釋《殘疾歧視條例》下教育機構的法定責任，包括第 14 段課程調適及第 17 段公平考核機制。",
+      "url": "https://www.eoc.org.hk/EOC/Upload/cop/ddo/cop_edu_c.htm"
+    },
+    {
+      "id": "hkeaa_sen",
+      "category": "公開考試銜接",
+      "nameZh": "香港考試及評核局 — 特殊需要考生服務專頁",
+      "audience": ["teacher", "parent"],
+      "description": "提供公開試特別考試安排申請指引、認可讀屏軟件清單及各類 SEN 覆檢報告有效期要求，方便高小提前規劃。",
+      "url": "https://www.hkeaa.edu.hk/tc/candidates/special_needs_candidates/"
+    }
+  ],
+  "assessmentAndMedicalServices": [
+    {
+      "id": "dh_cas",
+      "agency": "衛生署",
+      "nameZh": "兒童體能智力測驗服務（Child Assessment Service）",
+      "target": "12 歲以下懷疑有發展障礙（如智力發展障礙、自閉症、ADHD、聽障或發展遲緩）的兒童",
+      "description": "由跨專業醫療團隊提供綜合發展評估、診斷、評估摘要及跟進轉介（須由註冊醫生或母嬰健康院／學生健康服務轉介）。",
+      "url": "https://www.dhcas.gov.hk/tc/"
+    },
+    {
+      "id": "dh_shs",
+      "agency": "衛生署",
+      "nameZh": "學生健康服務（Student Health Service）",
+      "target": "全港中小學學生",
+      "description": "每年提供免費體格檢查、視力及聽力普查、心理社交健康篩查，並按需要轉介至健康評估中心或專科診所作詳細評估。",
+      "url": "https://www.studenthealth.gov.hk/cindex.html"
+    },
+    {
+      "id": "ha_child_psychiatry",
+      "agency": "醫院管理局",
+      "nameZh": "兒童及青少年精神科專科門診及「醫教社同心協作計劃」",
+      "target": "懷疑或確診自閉症、ADHD 或精神病患（如焦慮症、抑鬱症等）的學童",
+      "description": "提供精神科診斷、藥物與心理治療及醫務社工跟進；參與「醫教社同心協作計劃」之學校由精神科護士、專責教師及學校社工共同訂立綜合護理計劃。",
+      "url": "https://www.ha.org.hk/"
+    },
+    {
+      "id": "hksb_low_vision",
+      "agency": "專業視障支援機構",
+      "nameZh": "香港盲人輔導會 — 普通眼科及低視能中心／中央點字製作中心",
+      "target": "懷疑或確診視覺障礙的學童",
+      "description": "提供認可低視能評估、視障輔助器材建議，並配合教育局「為視障學童提供的支援計劃」提供點字課本及教材試卷轉譯。",
+      "url": "https://www.hksb.org.hk/"
+    },
+    {
+      "id": "edb_support_programs",
+      "agency": "教育局專項校外支援",
+      "nameZh": "教育局特殊教育專項支援及「學校伙伴計劃」",
+      "target": "就讀普通小學而有特定較大支援需要的學生（須由學校在家長同意下轉介）",
+      "description": "包括「為視障學童提供的支援計劃」（心光學校資源教師）、「聽障學生增強支援服務」及「特殊學校暨資源中心」短期暫讀與諮詢協作（教育局通函第 116/2025 號）。",
+      "url": "https://sense.edb.gov.hk/"
+    }
+  ],
+  "officialInquiryHotlines": [
+    { "department": "教育局學位分配組", "topic": "中學學位分配辦法（呈分試）特別安排及豁免呈分查詢", "phone": "2832 7740" },
+    { "department": "教育局", "topic": "中一入學前香港學科測驗（Pre-S1 HKAT）特別安排查詢", "phone": "2892 6618" },
+    { "department": "教育局教育心理服務（九龍二）組", "topic": "校內考試特別安排指引查詢", "phone": "3907 0949" },
+    { "department": "教育局特殊教育支援第四組", "topic": "「增補基金」申請查詢（教育局通告第 8/2015 號）", "phone": "2307 0265" },
+    { "department": "香港考試及評核局", "topic": "全港性系統評估（小學 TSA）特別安排查詢", "phone": "3628 8181" }
+  ]
+}
