@@ -51,14 +51,14 @@ export function renderHomeView(container, ctx) {
         <button type="button" class="role-cta-card role-cta-teacher" id="home-btn-teacher">
           <span class="role-cta-icon">${getIconSvg('teacher')}</span>
           <span class="role-cta-title">我是教師</span>
-          <p class="role-cta-desc">1 分鐘直達中／英／數／人文／科學分層調適、默書調適生成器、30 秒突發應對卡，以及評估調適與考務合規工具。</p>
+          <p class="role-cta-desc">1 分鐘直達中／英／數／人文／科學分層調適、默書調適生成器、30 秒突發應對卡、家校面談話術庫及評估合規工具。</p>
           <span class="role-cta-arrow">進入教師專業專區 ${getIconSvg('arrow-right')}</span>
         </button>
 
         <button type="button" class="role-cta-card role-cta-parent" id="home-btn-parent">
           <span class="role-cta-icon">${getIconSvg('home')}</span>
           <span class="role-cta-title">我是家長</span>
-          <p class="role-cta-desc">以溫和易讀方式查看居家功課支援、正向溝通對話卡、全年家校協作時間軸及銜接注意事項。</p>
+          <p class="role-cta-desc">以溫和易讀方式查看居家功課支援、正向對話卡、與學校溝通話術庫、家校協作時間軸及銜接注意事項。</p>
           <span class="role-cta-arrow">進入家長視角與同行專區 ${getIconSvg('arrow-right')}</span>
         </button>
       </div>

@@ -5,6 +5,7 @@
  */
 
 import { escapeHtml, escapeAttr, getIconSvg, render2eBadge } from '../utils.js';
+import { renderCommunicationScripts } from '../tools/communicationScripts.js';
 
 const HOMEWORK_MOUNTAIN_STEPS = [
   { num: '第一步', title: '看清「整座山」', desc: '先將今晚全部功課列成清單，讓孩子選出最容易起步的一項先完成，減少不知從何入手的焦慮。' },
@@ -21,28 +22,45 @@ export function renderParentZoneView(container, ctx) {
 
   let activeCatFilter = 'all';
 
-  function render() {
-    const shownCats = activeCatFilter === 'all'
-      ? categories
-      : categories.filter((c) => c.id === activeCatFilter);
-
-    container.innerHTML = `
-      <div class="page-header">
+  function renderSubNav() {
+    const isComm = subRoute === 'communication';
+    const isTime = subRoute === 'timeline';
+    const isTrans = subRoute === 'transition';
+    return `
+      <div class="page-header no-print">
         <div class="page-header-copy">
           <h1>家長同行專區</h1>
-          <p class="page-subtitle">陪伴孩子成長不需要完美，只需多一份理解與合適的方法。這裡整理了溫和實用的居家策略、家校合作時間軸及銜接注意事項。</p>
+          <p class="page-subtitle">陪伴孩子成長不需要完美，只需多一份理解與合適的方法。這裡整理了溫和實用的居家策略、家校合作時間軸、銜接注意事項及溝通話術。</p>
         </div>
         <div class="page-actions">
+          <a href="#parent/communication" class="btn btn-secondary btn-sm">${getIconSvg('message-circle')}與學校溝通話術</a>
           <a href="#tools/profile" class="btn btn-outline btn-sm">${getIconSvg('users')}製作一頁檔案</a>
           <a href="#tools/calm" class="btn btn-primary btn-sm">${getIconSvg('heart-handshake')}製作冷靜計劃卡</a>
         </div>
       </div>
 
       <div class="subtabs no-print" role="navigation" aria-label="家長專區快速導覽">
-        <a href="#parent/homework" class="subtab-btn ${subRoute !== 'timeline' && subRoute !== 'transition' ? 'active' : ''}">${getIconSvg('mountain')}居家功課與正向對話</a>
-        <a href="#parent/timeline" class="subtab-btn ${subRoute === 'timeline' ? 'active' : ''}">全年家校協作時間軸</a>
-        <a href="#parent/transition" class="subtab-btn ${subRoute === 'transition' ? 'active' : ''}">幼小及升中銜接（Pre-S1 HKAT）</a>
+        <a href="#parent/homework" class="subtab-btn ${!isComm && !isTime && !isTrans ? 'active' : ''}">${getIconSvg('mountain')}居家功課與正向對話</a>
+        <a href="#parent/communication" class="subtab-btn ${isComm ? 'active' : ''}">${getIconSvg('message-circle')}與學校正向溝通話術</a>
+        <a href="#parent/timeline" class="subtab-btn ${isTime ? 'active' : ''}">全年家校協作時間軸</a>
+        <a href="#parent/transition" class="subtab-btn ${isTrans ? 'active' : ''}">幼小及升中銜接（Pre-S1 HKAT）</a>
       </div>
+    `;
+  }
+
+  function render() {
+    if (subRoute === 'communication') {
+      container.innerHTML = `${renderSubNav()}<div id="parent-comm-mount"></div>`;
+      renderCommunicationScripts(container.querySelector('#parent-comm-mount'), ctx, 'parent');
+      return;
+    }
+
+    const shownCats = activeCatFilter === 'all'
+      ? categories
+      : categories.filter((c) => c.id === activeCatFilter);
+
+    container.innerHTML = `
+      ${renderSubNav()}
 
       <!-- 登越功課山 -->
       <section class="section-block" id="sec-homework">

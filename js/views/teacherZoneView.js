@@ -17,18 +17,20 @@ import { renderPaperChecklist, renderProratedCalculator } from '../tools/assessm
 import { renderSubjectDifferentiation } from '../tools/subjectDifferentiation.js';
 import { renderDictationBuilder } from '../tools/dictationBuilder.js';
 import { renderClassroomCrisisCards } from '../tools/classroomCrisisCards.js';
+import { renderCommunicationScripts } from '../tools/communicationScripts.js';
 
 const PRACTICAL_TABS = [
   { id: 'subject', label: '① 學科分層調適', icon: 'layers' },
   { id: 'dictation', label: '② 默書調適生成器', icon: 'edit' },
-  { id: 'crisis', label: '③ 30 秒突發應對卡', icon: 'bolt' }
+  { id: 'crisis', label: '③ 30 秒突發應對卡', icon: 'bolt' },
+  { id: 'communication', label: '④ 家校面談話術庫', icon: 'heart-handshake' }
 ];
 
 const ASSESSMENT_TABS = [
-  { id: 'accommodations', label: '④ 八大評估調適' },
-  { id: 'reader', label: '⑤ 讀卷與讀屏守則' },
-  { id: 'checklist', label: '⑥ 擬卷 11 項核對' },
-  { id: 'calculator', label: '⑦ 推算計分與時間軸' }
+  { id: 'accommodations', label: '⑤ 八大評估調適' },
+  { id: 'reader', label: '⑥ 讀卷與讀屏守則' },
+  { id: 'checklist', label: '⑦ 擬卷 11 項核對' },
+  { id: 'calculator', label: '⑧ 推算計分與時間軸' }
 ];
 
 const ALL_TABS = [...PRACTICAL_TABS, ...ASSESSMENT_TABS];
@@ -49,7 +51,7 @@ export function renderTeacherZoneView(container, ctx) {
       <div class="page-header no-print">
         <div class="page-header-copy">
           <h1>教師專業專區</h1>
-          <p class="page-subtitle">雙主軸設計：左邊「課堂與功課實戰」助你 1 分鐘備課與現場應對；右邊完整保留「評估與考務合規」指引。</p>
+          <p class="page-subtitle">雙主軸設計：左邊「課堂與功課實戰」助你 1 分鐘備課、應對與面談；右邊完整保留「評估與考務合規」指引。</p>
         </div>
         <div class="page-actions">
           <a href="#library" class="btn btn-outline btn-sm">${getIconSvg('book-open')}SEN 速查庫</a>
@@ -97,6 +99,8 @@ export function renderTeacherZoneView(container, ctx) {
       renderDictationBuilder(body, ctx);
     } else if (activeTab === 'crisis') {
       renderClassroomCrisisCards(body, ctx);
+    } else if (activeTab === 'communication') {
+      renderCommunicationScripts(body, ctx, 'teacher');
     } else if (activeTab === 'accommodations') {
       const types = rules.eightAccommodationTypes || [];
       body.innerHTML = `
