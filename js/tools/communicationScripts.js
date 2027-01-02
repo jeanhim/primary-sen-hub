@@ -10,12 +10,12 @@ import {
   getIconSvg,
   renderZeroPiiBanner,
   copyTextToClipboard,
-  triggerScopedPrint,
   announce,
   renderPreviewJumpBar,
   renderBackToFormButton,
   bindPreviewJumpBars
 } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 import { speakText } from '../udlToolbar.js';
 
 export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
@@ -162,7 +162,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
 
     const heading = isTeacher ? '教師版・家校正向面談話術庫（8 大場景）' : '家長版・與學校正向溝通話術庫（6 大場景）';
     const subheading = isTeacher
-      ? '從陽光電話正面報喜到呈分試紅線解說，附粵語實戰話術、避雷句及可列印面談準備單。'
+      ? '從陽光電話正面報喜到呈分試紅線解說，附粵語實戰話術、避雷句及可製作 PDF 的面談準備單。'
       : '溫和、有理有節地表達孩子需要與訴求，將對話由對立轉為家校協作夥伴。';
 
     const col1Title = isTeacher ? '① 三明治溝通步驟' : '① 溫和破冰開場句';
@@ -250,7 +250,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
       <section class="card" aria-label="3 分鐘面談準備單">
         <div class="flex-wrap-gap" style="justify-content:space-between;">
           <div>
-            <h3 style="margin:0;">${getIconSvg('edit')} ${isTeacher ? '教師面談／陽光電話 3 分鐘準備單' : '家長面談 3 分鐘備忘卡'}（無 PII・可列印）</h3>
+            <h3 style="margin:0;">${getIconSvg('edit')} ${isTeacher ? '教師面談／陽光電話 3 分鐘準備單' : '家長面談 3 分鐘備忘卡'}（無 PII・可製作 PDF）</h3>
             <p class="form-hint" style="margin:0.2rem 0 0;">僅於本機瀏覽器即時編輯，方便電話前或家長日照讀，關閉分頁即自動清除。</p>
           </div>
           <button type="button" id="comm-prep-toggle" class="btn btn-outline btn-sm no-print" aria-expanded="${showPrep}">
@@ -313,7 +313,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
                   ${renderBackToFormButton('.tool-form-panel')}
                   <div class="flex-wrap-gap">
                     <button type="button" id="comm-prep-copy" class="btn btn-secondary btn-sm">${getIconSvg('copy')}複製純文字</button>
-                    <button type="button" id="comm-prep-print" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印 A4</button>
+                    <button type="button" id="comm-prep-print" class="btn btn-primary btn-sm">${getIconSvg('file-pdf')}製作 A4 PDF</button>
                   </div>
                 </div>
                 <div id="comm-prep-copy-toast" class="copy-toast" role="status" aria-live="polite" hidden></div>
@@ -423,7 +423,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
           const toast = container.querySelector('#comm-prep-copy-toast');
           if (toast) {
             toast.hidden = false;
-            toast.textContent = ok ? '已複製 3 分鐘準備單純文字！' : '瀏覽器未能自動複製，請改用列印 A4。';
+            toast.textContent = ok ? '已複製 3 分鐘準備單純文字！' : '瀏覽器未能自動複製，請改用製作 A4 PDF。';
             setTimeout(() => { toast.hidden = true; }, 4000);
           }
           announce(ok ? '已複製準備單文字' : '複製失敗');
@@ -432,7 +432,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
 
       const prepPrint = container.querySelector('#comm-prep-print');
       if (prepPrint) {
-        prepPrint.addEventListener('click', () => triggerScopedPrint('comm-prep-a4'));
+        prepPrint.addEventListener('click', () => exportScopedPdf('comm-prep-a4', { triggerButton: prepPrint }));
       }
 
       const clearBtn = container.querySelector('#comm-clear-all');

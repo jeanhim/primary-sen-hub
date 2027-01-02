@@ -28,7 +28,7 @@ export function renderToolboxView(container, ctx) {
     <div class="page-header no-print">
       <div class="page-header-copy">
         <h1>互動實用工具箱</h1>
-        <p class="page-subtitle">所有工具均於純本機瀏覽器即時運行，無須登入、不上傳資料，支援一鍵列印成清晰的 A4 或書桌小卡。</p>
+        <p class="page-subtitle">所有工具均於純本機瀏覽器即時運行，無須登入、不上傳資料，支援一鍵製作並下載清晰的 A4 或書桌小卡 PDF。</p>
       </div>
     </div>
 

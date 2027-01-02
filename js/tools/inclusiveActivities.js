@@ -11,12 +11,12 @@ import {
   renderComplianceAlerts,
   renderZeroPiiBanner,
   copyTextToClipboard,
-  triggerScopedPrint,
   announce,
   renderPreviewJumpBar,
   renderBackToFormButton,
   bindPreviewJumpBars
 } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 export function renderInclusiveActivities(container, ctx) {
   const { data } = ctx;
@@ -269,7 +269,7 @@ export function renderInclusiveActivities(container, ctx) {
                 ${renderBackToFormButton('.tool-form-panel')}
                 <div class="flex-wrap-gap">
                   <button type="button" id="act-copy-btn" class="btn btn-secondary btn-sm">${getIconSvg('copy')}一鍵複製純文字</button>
-                  <button type="button" id="act-print-btn" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印 A4 預案單</button>
+                  <button type="button" id="act-print-btn" class="btn btn-primary btn-sm">${getIconSvg('file-pdf')}製作 A4 預案單 PDF</button>
                 </div>
               </div>
               <div id="act-copy-toast" class="copy-toast" role="status" aria-live="polite" hidden></div>
@@ -399,7 +399,7 @@ export function renderInclusiveActivities(container, ctx) {
             toast.hidden = false;
             toast.textContent = ok
               ? '已複製活動共融預案單純文字！可直接貼入活動計劃書或隨團備忘。'
-              : '瀏覽器未能自動複製，請改用「列印 A4 預案單」。';
+              : '瀏覽器未能自動複製，請改用「製作 A4 預案單 PDF」。';
             setTimeout(() => { toast.hidden = true; }, 4000);
           }
           announce(ok ? '已複製活動預案單文字' : '複製失敗');
@@ -408,7 +408,7 @@ export function renderInclusiveActivities(container, ctx) {
 
       const printBtn = container.querySelector('#act-print-btn');
       if (printBtn) {
-        printBtn.addEventListener('click', () => triggerScopedPrint('activity-plan-a4'));
+        printBtn.addEventListener('click', () => exportScopedPdf('activity-plan-a4', { triggerButton: printBtn }));
       }
 
       const clearBtn = container.querySelector('#act-clear-all');

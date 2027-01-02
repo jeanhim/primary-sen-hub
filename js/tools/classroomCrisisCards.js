@@ -4,7 +4,8 @@
  * ZERO PII: pure in-memory state — NEVER writes to localStorage.
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 import { speakText } from '../udlToolbar.js';
 
 export function renderClassroomCrisisCards(container, ctx) {
@@ -159,14 +160,14 @@ export function renderClassroomCrisisCards(container, ctx) {
         <div class="flex-wrap-gap mb-2" style="justify-content:space-between;">
           <div>
             <h2 style="margin:0;">課堂突發 30 秒應對卡（9 大高頻場景）</h2>
-            <p class="form-hint" style="margin:0.2rem 0 0;">點選現場情況，即時查看「立刻做 / 粵語實戰金句 / 切忌踩雷」，支援一鍵粵語朗讀及列印 A4 應急小卡。</p>
+            <p class="form-hint" style="margin:0.2rem 0 0;">點選現場情況，即時查看「立刻做 / 粵語實戰金句 / 切忌踩雷」，支援一鍵粵語朗讀及製作 A4 應急小卡 PDF。</p>
           </div>
           <div class="flex-wrap-gap no-print">
             <button type="button" id="crisis-pick-toggle" class="btn btn-outline btn-sm" aria-expanded="${showPrintPicker}">
-              ${getIconSvg('layers')}自選 4 張列印小卡
+              ${getIconSvg('layers')}自選 4 張 PDF 小卡
             </button>
             <button type="button" id="crisis-print-4up" class="btn btn-primary btn-sm">
-              ${getIconSvg('printer')}列印 A4 一頁 4 張
+              ${getIconSvg('file-pdf')}製作 4 合 1 小卡 PDF
             </button>
           </div>
         </div>
@@ -243,7 +244,7 @@ export function renderClassroomCrisisCards(container, ctx) {
       <section class="card" aria-label="事後 ABC 行為觀察速記表">
         <div class="flex-wrap-gap" style="justify-content:space-between;">
           <div>
-            <h3 style="margin:0;">${getIconSvg('edit')} 事後 ABC 行為觀察速記表（無 PII・可列印交 SENCO）</h3>
+            <h3 style="margin:0;">${getIconSvg('edit')} 事後 ABC 行為觀察速記表（無 PII・可製作 PDF 交 SENCO）</h3>
             <p class="form-hint" style="margin:0.2rem 0 0;">以點選方式快速整理客觀前因（A）、可見行為（B）與即時反應（C），方便支援會議對焦。</p>
           </div>
           <button type="button" id="abc-toggle-btn" class="btn btn-outline btn-sm no-print" aria-expanded="${showAbc}">
@@ -306,7 +307,7 @@ export function renderClassroomCrisisCards(container, ctx) {
                 <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
                   <strong style="color:var(--text-main);">即時 A4 預覽</strong>
                   ${renderBackToFormButton('.tool-form-panel')}
-                  <button type="button" id="abc-print-btn" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印 A4 速記表</button>
+                  <button type="button" id="abc-print-btn" class="btn btn-primary btn-sm">${getIconSvg('file-pdf')}製作 A4 速記表 PDF</button>
                 </div>
                 <div id="abc-preview-sheet" class="profile-sheet" style="--sheet-accent:#15803D;--sheet-tint:#F0FDF4;"></div>
               </div>
@@ -349,7 +350,7 @@ export function renderClassroomCrisisCards(container, ctx) {
 
     const print4Btn = container.querySelector('#crisis-print-4up');
     if (print4Btn) {
-      print4Btn.addEventListener('click', () => triggerScopedPrint('crisis-4up'));
+      print4Btn.addEventListener('click', () => exportScopedPdf('crisis-4up', { triggerButton: print4Btn }));
     }
 
     const ttsBtn = container.querySelector('#crisis-tts-btn');
@@ -420,7 +421,7 @@ export function renderClassroomCrisisCards(container, ctx) {
 
       const abcPrint = container.querySelector('#abc-print-btn');
       if (abcPrint) {
-        abcPrint.addEventListener('click', () => triggerScopedPrint('abc-a4'));
+        abcPrint.addEventListener('click', () => exportScopedPdf('abc-a4', { triggerButton: abcPrint }));
       }
     }
   }

@@ -12,9 +12,9 @@ import {
   renderAccommodationBadge,
   renderComplianceAlerts,
   renderTierBadges,
-  triggerScopedPrint,
   TOOL_META
 } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 import { speakText } from '../udlToolbar.js';
 
 export function renderSenLibraryView(container, ctx) {
@@ -377,7 +377,7 @@ function renderCategoryDetail(container, ctx, cat) {
         <a href="#library" class="btn btn-outline btn-sm">${getIconSvg('arrow-left')}返回速查庫</a>
         <div class="flex-wrap-gap">
           <button type="button" id="detail-tts-btn" class="btn btn-outline btn-sm">${getIconSvg('volume')}朗讀摘要</button>
-          <button type="button" id="detail-print-btn" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印摘要</button>
+          <button type="button" id="detail-print-btn" class="btn btn-primary btn-sm">${getIconSvg('file-pdf')}製作摘要 PDF</button>
         </div>
       </div>
 
@@ -666,7 +666,7 @@ function renderCategoryDetail(container, ctx, cat) {
 
     const printBtn = container.querySelector('#detail-print-btn');
     if (printBtn) {
-      printBtn.addEventListener('click', () => triggerScopedPrint('category-summary'));
+      printBtn.addEventListener('click', () => exportScopedPdf('category-summary', { triggerButton: printBtn }));
     }
   }
 

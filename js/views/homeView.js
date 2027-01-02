@@ -44,7 +44,7 @@ export function renderHomeView(container, ctx) {
       <span class="hero-eyebrow">${getIconSvg('heart-handshake')} 香港小學融合教育・無障礙共融平台</span>
       <h1 id="home-hero-title" class="hero-title">每位孩子都值得被看見、被理解、被支持</h1>
       <p class="hero-lead">
-        整合官方 9 大特殊教育需要（SEN）類別與雙重特殊資優（2E）指引（共 ${catCount} 類・${scenarioCount} 個冰山觀察表徵）、評估調適紅線及即時列印工具。純本機瀏覽器運行，嚴守<strong>零學生個人資料（Zero PII）</strong>原則。
+        整合官方 9 大特殊教育需要（SEN）類別與雙重特殊資優（2E）指引（共 ${catCount} 類・${scenarioCount} 個冰山觀察表徵）、評估調適紅線及即時 PDF 製作工具。純本機瀏覽器運行，嚴守<strong>零學生個人資料（Zero PII）</strong>原則。
       </p>
 
       <div class="role-entry-grid">
@@ -97,8 +97,8 @@ export function renderHomeView(container, ctx) {
     <section class="section-block" aria-labelledby="toolbox-preview-heading">
       <div class="section-heading">
         <div>
-          <h2 id="toolbox-preview-heading">互動實用工具箱（即開即用・可列印）</h2>
-          <p>所有個人化卡面僅於瀏覽器即時預覽列印，關閉分頁即自動清除。</p>
+          <h2 id="toolbox-preview-heading">互動實用工具箱（即開即用・一鍵製作 PDF）</h2>
+          <p>所有個人化卡面僅於本機瀏覽器即時生成 PDF，關閉分頁即自動清除。</p>
         </div>
       </div>
       <div class="grid-3">
@@ -128,23 +128,23 @@ export function renderHomeView(container, ctx) {
         </a>
         <a href="#teacher/subject" class="tool-mini-card">
           <strong>${getIconSvg('layers')} 學科分層調適（5 科）</strong>
-          <span>涵蓋中、英、數、小學人文科及科學科，支援 VARK 感官篩選與 A4 備課單匯出。</span>
+          <span>涵蓋中、英、數、小學人文科及科學科，支援 VARK 感官篩選，一鍵匯出 A4 備課單 PDF 或複製純文字。</span>
         </a>
         <a href="#teacher/dictation" class="tool-mini-card">
           <strong>${getIconSvg('edit')} 默書調適方案生成器</strong>
-          <span>中英文獨立策略庫、動態切換綠／琥珀合規徽章，一鍵列印家校配合單。</span>
+          <span>中英文獨立策略庫、動態切換綠／琥珀合規徽章，一鍵製作家校配合單 PDF。</span>
         </a>
         <a href="#teacher/crisis" class="tool-mini-card">
           <strong>${getIconSvg('bolt')} 課堂突發 30 秒應對卡</strong>
-          <span>9 大高頻場景粵語金句秒讀，附 A4 一頁 4 張小卡與無 PII ABC 速記表。</span>
+          <span>9 大高頻場景粵語金句秒讀，附 A4 一頁 4 張小卡 PDF 與無 PII ABC 速記表。</span>
         </a>
         <a href="#tools/profile" class="tool-mini-card">
           <strong>${getIconSvg('users')} 一頁檔案（One Page Profile）</strong>
-          <span>內置可愛 SVG 頭像與 VARK 學習偏好徽章，右側即時預覽並一鍵列印 A4 PDF。</span>
+          <span>內置可愛 SVG 頭像與 VARK 學習偏好徽章，右側即時預覽並一鍵製作下載 A4 PDF。</span>
         </a>
         <a href="#tools/calm" class="tool-mini-card">
           <strong>${getIconSvg('heart-handshake')} 以人為本冷靜計劃卡</strong>
-          <span>支援切換「A4 牆貼版」或「書桌摺疊小卡版（一頁 2 張）」，iPad 列印保留色塊。</span>
+          <span>支援切換「A4 牆貼版」或「書桌摺疊小卡版（一頁 2 張）」，一鍵匯出 PDF 保留柔和色塊。</span>
         </a>
       </div>
     </section>

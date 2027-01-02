@@ -4,7 +4,8 @@
  * 2. 豁免試卷「按比例推算總分計算器」（具嚴格防呆檢核）
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, triggerScopedPrint, announce } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, announce } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 export function renderPaperChecklist(container, ctx, { showSignOff = true } = {}) {
   const checklist = ctx.data.assessmentRules.paperDesignChecklist || {};
@@ -27,7 +28,7 @@ export function renderPaperChecklist(container, ctx, { showSignOff = true } = {}
           </div>
           <div class="flex-wrap-gap no-print">
             <button type="button" id="chk-reset-btn" class="btn btn-outline btn-sm">${getIconSvg('refresh')}一鍵重置</button>
-            <button type="button" id="chk-print-btn" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印簽核版</button>
+            <button type="button" id="chk-print-btn" class="btn btn-primary btn-sm">${getIconSvg('file-pdf')}製作簽核版 PDF</button>
           </div>
         </div>
 
@@ -65,7 +66,7 @@ export function renderPaperChecklist(container, ctx, { showSignOff = true } = {}
             <div class="signoff-field">擬卷教師簽署：________________</div>
             <div class="signoff-field">科主任／SENCO 審閱：__________</div>
           </div>
-          <p class="form-hint print-only-block mt-1">列印自「小學全校參與融合教育支援平台」・此簽核表不涉及任何學生個人識別資料。</p>
+          <p class="form-hint print-only-block mt-1">匯出自「小學全校參與融合教育支援平台」・此簽核表不涉及任何學生個人識別資料。</p>
         ` : ''}
       </div>
     `;
@@ -92,7 +93,7 @@ export function renderPaperChecklist(container, ctx, { showSignOff = true } = {}
 
     const printBtn = container.querySelector('#chk-print-btn');
     if (printBtn) {
-      printBtn.addEventListener('click', () => triggerScopedPrint('checklist-a4'));
+      printBtn.addEventListener('click', () => exportScopedPdf('checklist-a4', { triggerButton: printBtn }));
     }
   }
 

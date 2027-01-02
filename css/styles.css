@@ -4385,3 +4385,100 @@ html[data-theme="high-contrast"] .jj-repair-card {
     color: #FFE600;
   }
 }
+
+/* =========================================================
+   Floating PDF Export Status Toast
+   ========================================================= */
+.pdf-toast {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1200;
+  width: min(390px, calc(100vw - 2rem));
+  background: var(--bg-elevated);
+  color: var(--text-main);
+  border: 1.5px solid var(--primary-border);
+  border-left: 5px solid var(--primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.pdf-toast.is-fallback {
+  border-color: var(--badge-exempt-border);
+  border-left-color: var(--badge-exempt-text);
+}
+.pdf-toast-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.pdf-toast-head > .icon-svg {
+  color: var(--primary);
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.pdf-toast.is-fallback .pdf-toast-head > .icon-svg {
+  color: var(--badge-exempt-text);
+}
+.pdf-toast-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  flex: 1;
+  min-width: 0;
+  word-break: break-word;
+}
+.pdf-toast-text span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.pdf-toast-close {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.25rem;
+  line-height: 1;
+  min-width: 32px;
+  min-height: 32px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 0;
+}
+.pdf-toast-close:hover {
+  background: var(--bg-subtle);
+  color: var(--text-main);
+}
+.pdf-toast-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.pdf-toast-actions .btn {
+  min-height: 38px;
+}
+html[data-theme="high-contrast"] .pdf-toast {
+  background: #0D0D0D;
+  color: #FFE600;
+  border: 2px solid #FFE600;
+}
+html[data-theme="high-contrast"] .pdf-toast-text span,
+html[data-theme="high-contrast"] .pdf-toast-head > .icon-svg,
+html[data-theme="high-contrast"] .pdf-toast-close {
+  color: #FFE600;
+}
+@media (max-width: 767px) {
+  .pdf-toast {
+    left: 0.75rem;
+    right: 0.75rem;
+    width: auto;
+    bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+  }
+}

@@ -16,12 +16,12 @@ import {
   getIconSvg,
   renderZeroPiiBanner,
   copyTextToClipboard,
-  triggerScopedPrint,
   announce,
   renderPreviewJumpBar,
   renderBackToFormButton,
   bindPreviewJumpBars
 } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 export function renderCooperativeLearning(container, ctx) {
   const { data, params } = ctx;
@@ -391,8 +391,8 @@ export function renderCooperativeLearning(container, ctx) {
       <section id="coop-builder-section" aria-label="共融小組角色桌卡及合作學習設計單生成器">
         <div class="flex-wrap-gap mb-2" style="justify-content:space-between;">
           <div>
-            <h2 style="margin:0;">共融小組角色桌卡＆合作學習設計單（雙列印模式）</h2>
-            <p class="form-hint" style="margin:0.15rem 0 0;">可列印「A4 一頁 4 張可剪裁角色桌卡（含粵語協作句式）」或「A4 合作學習教師設計單」。</p>
+            <h2 style="margin:0;">共融小組角色桌卡＆合作學習設計單（雙 PDF 模式）</h2>
+            <p class="form-hint" style="margin:0.15rem 0 0;">可製作「A4 一頁 4 張可剪裁角色桌卡 PDF（含粵語協作句式）」或「A4 合作學習教師設計單 PDF」。</p>
           </div>
         </div>
 
@@ -402,8 +402,8 @@ export function renderCooperativeLearning(container, ctx) {
         <div class="builder-layout">
           <section class="card tool-form-panel no-print" aria-label="角色桌卡與設計單設定">
             <div class="form-field">
-              <label>切換列印模式</label>
-              <div class="role-pill-group" role="group" aria-label="切換合作學習列印模式" style="width:100%;">
+              <label>切換 PDF 模式</label>
+              <div class="role-pill-group" role="group" aria-label="切換合作學習 PDF 模式" style="width:100%;">
                 <button type="button" class="role-pill" style="flex:1;" data-coop-mode="roles" aria-pressed="${builderMode === 'roles'}">模式 A：4 張角色桌卡</button>
                 <button type="button" class="role-pill" style="flex:1;" data-coop-mode="plan" aria-pressed="${builderMode === 'plan'}">模式 B：A4 教師設計單</button>
               </div>
@@ -464,7 +464,7 @@ export function renderCooperativeLearning(container, ctx) {
             <div class="flex-wrap-gap">
               <button type="button" id="coop-copy-btn" class="btn btn-secondary btn-sm">${getIconSvg('copy')}一鍵複製純文字</button>
               <button type="button" id="coop-print-btn" class="btn btn-primary btn-sm">
-                ${getIconSvg('printer')}${builderMode === 'roles' ? '列印 A4 角色桌卡（一頁 4 張）' : '列印 A4 合作學習設計單'}
+                ${getIconSvg('file-pdf')}${builderMode === 'roles' ? '製作 A4 角色桌卡 PDF（一頁 4 張）' : '製作 A4 合作學習設計單 PDF'}
               </button>
             </div>
             <div id="coop-copy-feedback" class="copy-toast" role="status" aria-live="polite" hidden></div>
@@ -605,7 +605,7 @@ export function renderCooperativeLearning(container, ctx) {
         const fb = container.querySelector('#coop-copy-feedback');
         if (fb) {
           fb.hidden = false;
-          fb.textContent = ok ? '已複製合作學習設計單純文字！可直接貼入教案或 Google Docs。' : '瀏覽器未能自動複製，請改用列印 A4。';
+          fb.textContent = ok ? '已複製合作學習設計單純文字！可直接貼入教案或 Google Docs。' : '瀏覽器未能自動複製，請改用製作 A4 PDF。';
           setTimeout(() => { fb.hidden = true; }, 4000);
         }
         announce(ok ? '已複製合作學習設計單文字' : '複製失敗');
@@ -615,7 +615,7 @@ export function renderCooperativeLearning(container, ctx) {
     const printBtn = container.querySelector('#coop-print-btn');
     if (printBtn) {
       printBtn.addEventListener('click', () => {
-        triggerScopedPrint(builderMode === 'roles' ? 'coop-roles-4up' : 'coop-plan-a4');
+        exportScopedPdf(builderMode === 'roles' ? 'coop-roles-4up' : 'coop-plan-a4', { triggerButton: printBtn });
       });
     }
 

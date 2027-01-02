@@ -6,7 +6,8 @@
  * ZERO PII: pure in-memory state — NEVER writes to localStorage.
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 export function renderDictationBuilder(container, ctx) {
   const db = ctx.data.teacherToolkits?.dictationBuilder || {};
@@ -212,7 +213,7 @@ export function renderDictationBuilder(container, ctx) {
           <div class="flex-wrap-gap mb-2" style="justify-content:space-between;">
             <h3 style="margin:0;">設計三階段默書調適方案</h3>
             <button type="button" id="dict-print-btn" class="btn btn-primary btn-sm">
-              ${getIconSvg('printer')}列印／存為 A4 配合單
+              ${getIconSvg('file-pdf')}製作 A4 配合單 PDF
             </button>
           </div>
 
@@ -378,7 +379,7 @@ export function renderDictationBuilder(container, ctx) {
 
     const printBtn = container.querySelector('#dict-print-btn');
     if (printBtn) {
-      printBtn.addEventListener('click', () => triggerScopedPrint('dictation-a4'));
+      printBtn.addEventListener('click', () => exportScopedPdf('dictation-a4', { triggerButton: printBtn }));
     }
   }
 

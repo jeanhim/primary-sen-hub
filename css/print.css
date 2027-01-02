@@ -308,7 +308,8 @@
   .mobile-bottom-nav,
   .mobile-preview-bar,
   .mobile-back-to-form,
-  .udl-compact-bar {
+  .udl-compact-bar,
+  .pdf-toast {
     display: none !important;
   }
 }

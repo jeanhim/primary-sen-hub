@@ -19,12 +19,12 @@ import {
   renderComplianceAlerts,
   renderZeroPiiBanner,
   copyTextToClipboard,
-  triggerScopedPrint,
   announce,
   renderPreviewJumpBar,
   renderBackToFormButton,
   bindPreviewJumpBars
 } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 export function renderExecutiveFunctioning(container, ctx) {
   const { data, params } = ctx;
@@ -509,8 +509,8 @@ export function renderExecutiveFunctioning(container, ctx) {
       <section id="ef-builder-section" aria-label="書桌執行技巧檢核卡及支援計劃單生成器">
         <div class="flex-wrap-gap mb-2" style="justify-content:space-between;">
           <div>
-            <h2 style="margin:0;">書桌執行技巧檢核卡＆EF 支援計劃單（雙列印模式）</h2>
-            <p class="form-hint" style="margin:0.15rem 0 0;">可列印「A4 一頁 4 張虛線可剪裁書桌小卡」或「A4 教師 EF 支援計劃單」。</p>
+            <h2 style="margin:0;">書桌執行技巧檢核卡＆EF 支援計劃單（雙 PDF 模式）</h2>
+            <p class="form-hint" style="margin:0.15rem 0 0;">可製作「A4 一頁 4 張虛線可剪裁書桌小卡 PDF」或「A4 教師 EF 支援計劃單 PDF」。</p>
           </div>
         </div>
 
@@ -520,8 +520,8 @@ export function renderExecutiveFunctioning(container, ctx) {
         <div class="builder-layout">
           <section class="card tool-form-panel no-print" aria-label="EF 檢核卡與計劃單設定">
             <div class="form-field">
-              <label>切換列印模式</label>
-              <div class="role-pill-group" role="group" aria-label="切換 EF 列印模式" style="width:100%;">
+              <label>切換 PDF 模式</label>
+              <div class="role-pill-group" role="group" aria-label="切換 EF PDF 模式" style="width:100%;">
                 <button type="button" class="role-pill" data-ef-mode="cards" aria-pressed="${builderMode === 'cards'}">模式 A：4 張書桌檢核卡</button>
                 <button type="button" class="role-pill" data-ef-mode="plan" aria-pressed="${builderMode === 'plan'}">模式 B：A4 支援計劃單</button>
               </div>
@@ -544,7 +544,7 @@ export function renderExecutiveFunctioning(container, ctx) {
 
             ${builderMode === 'cards' ? `
               <div class="form-field">
-                <label>選擇要列印的檢核卡（最多 4 張，已選 ${selectedCardIds.size} / 4）</label>
+                <label>選擇要製作 PDF 的檢核卡（最多 4 張，已選 ${selectedCardIds.size} / 4）</label>
                 <div class="chip-row mb-1">
                   ${cardTemplates.map((cd) => `
                     <button type="button" class="chip chip-sm" data-ef-card-toggle="${escapeAttr(cd.id)}" aria-pressed="${selectedCardIds.has(cd.id)}">${escapeHtml(cd.title)}</button>
@@ -573,13 +573,13 @@ export function renderExecutiveFunctioning(container, ctx) {
             <div class="flex-wrap-gap">
               <button type="button" id="ef-copy-btn" class="btn btn-secondary btn-sm">${getIconSvg('copy')}一鍵複製純文字</button>
               <button type="button" id="ef-print-btn" class="btn btn-primary btn-sm">
-                ${getIconSvg('printer')}${builderMode === 'cards' ? '列印 A4 書桌檢核卡（一頁 4 張）' : '列印 A4 支援計劃單'}
+                ${getIconSvg('file-pdf')}${builderMode === 'cards' ? '製作 A4 書桌檢核卡 PDF（一頁 4 張）' : '製作 A4 支援計劃單 PDF'}
               </button>
             </div>
             <div id="ef-copy-feedback" class="copy-toast" role="status" aria-live="polite" hidden></div>
           </section>
 
-          <section class="preview-sticky" aria-label="EF 即時列印預覽">
+          <section class="preview-sticky" aria-label="EF 即時 A4 PDF 預覽">
             <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
               <strong style="color:var(--text-main);">${builderMode === 'cards' ? '即時預覽：A4 一頁 4 張可剪裁檢核卡' : '即時預覽：A4 EF 課堂支援計劃單'}</strong>
               ${renderBackToFormButton('#ef-builder-section .tool-form-panel')}
@@ -774,7 +774,7 @@ export function renderExecutiveFunctioning(container, ctx) {
         const fb = container.querySelector('#ef-copy-feedback');
         if (fb) {
           fb.hidden = false;
-          fb.textContent = ok ? '已複製 EF 支援計劃單純文字！' : '瀏覽器未能自動複製，請改用列印 A4。';
+          fb.textContent = ok ? '已複製 EF 支援計劃單純文字！' : '瀏覽器未能自動複製，請改用製作 A4 PDF。';
           setTimeout(() => { fb.hidden = true; }, 4000);
         }
         announce(ok ? '已複製 EF 計劃單文字' : '複製失敗');
@@ -783,7 +783,7 @@ export function renderExecutiveFunctioning(container, ctx) {
     const printBtn = container.querySelector('#ef-print-btn');
     if (printBtn) {
       printBtn.addEventListener('click', () => {
-        triggerScopedPrint(builderMode === 'cards' ? 'ef-cards-4up' : 'ef-plan-a4');
+        exportScopedPdf(builderMode === 'cards' ? 'ef-cards-4up' : 'ef-plan-a4', { triggerButton: printBtn });
       });
     }
     const clearAllBtn = container.querySelector('#ef-clear-all');

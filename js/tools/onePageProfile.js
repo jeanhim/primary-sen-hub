@@ -3,7 +3,8 @@
  * ZERO PII: Pure in-memory state — NEVER writes to localStorage or uploads anywhere.
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 const AVATARS = [
   {
@@ -202,7 +203,7 @@ export function renderOnePageProfile(container, ctx = {}) {
           <div class="flex-wrap-gap mb-2" style="justify-content:space-between;">
             <h3 style="margin:0;">填寫一頁檔案（只用暱稱）</h3>
             <button type="button" id="profile-print-btn" class="btn btn-primary btn-sm">
-              ${getIconSvg('printer')}列印／存為 A4 PDF
+              ${getIconSvg('file-pdf')}製作 A4 PDF
             </button>
           </div>
 
@@ -398,7 +399,7 @@ export function renderOnePageProfile(container, ctx = {}) {
 
     const printBtn = container.querySelector('#profile-print-btn');
     if (printBtn) {
-      printBtn.addEventListener('click', () => triggerScopedPrint('profile-a4'));
+      printBtn.addEventListener('click', () => exportScopedPdf('profile-a4', { triggerButton: printBtn }));
     }
   }
 

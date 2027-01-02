@@ -4,7 +4,8 @@
  * Outputs a live in-memory lesson-prep sheet with Copy Plain Text & Print A4 support (Zero PII).
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, copyTextToClipboard, triggerScopedPrint, announce } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, copyTextToClipboard, announce } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 export function renderSubjectDifferentiation(container, ctx) {
   const { data } = ctx;
@@ -102,7 +103,7 @@ export function renderSubjectDifferentiation(container, ctx) {
           <div class="flex-wrap-gap" style="justify-content:space-between;">
             <strong style="color:var(--text-main);">${getIconSvg('clipboard')} 本課堂備課調適單（已選 0 項）</strong>
             <div class="flex-wrap-gap no-print">
-              <span class="form-hint">勾選下方任意策略，即可匯出純文字貼入教案或列印 A4</span>
+              <span class="form-hint">勾選下方任意策略，即可匯出純文字貼入教案或製作 A4 PDF</span>
               <a href="${escapeAttr(zpdLinkHref)}" class="btn btn-outline btn-sm">${getIconSvg('mountain')}前往 ZPD 鷹架與撤架指南 →</a>
             </div>
           </div>
@@ -149,7 +150,7 @@ export function renderSubjectDifferentiation(container, ctx) {
           <div class="flex-wrap-gap no-print">
             <a href="${escapeAttr(zpdLinkHref)}" class="btn btn-outline btn-sm">${getIconSvg('mountain')}前往 ZPD 鷹架與撤架指南 →</a>
             <button type="button" id="prep-copy-btn" class="btn btn-secondary btn-sm">${getIconSvg('copy')}一鍵複製純文字</button>
-            <button type="button" id="prep-print-btn" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印 A4 備課單</button>
+            <button type="button" id="prep-print-btn" class="btn btn-primary btn-sm">${getIconSvg('file-pdf')}製作 A4 備課單 PDF</button>
             <button type="button" id="prep-clear-btn" class="btn btn-outline btn-sm">${getIconSvg('trash')}清空勾選</button>
           </div>
         </div>
@@ -167,7 +168,7 @@ export function renderSubjectDifferentiation(container, ctx) {
         </div>
 
         <div class="form-field mt-1 no-print" style="max-width:460px;">
-          <label for="prep-topic-input">選填：課題／單元名稱（會顯示於列印及複製文字）</label>
+          <label for="prep-topic-input">選填：課題／單元名稱（會顯示於 PDF 及複製文字）</label>
           <input id="prep-topic-input" class="input" type="text" maxlength="60" placeholder="例如：小四科學・磁鐵與物料 / 小二人文・社區變遷" value="${escapeAttr(lessonTopic)}">
         </div>
 
@@ -178,7 +179,7 @@ export function renderSubjectDifferentiation(container, ctx) {
         <div id="prep-copy-feedback" class="copy-toast" role="status" aria-live="polite" hidden></div>
 
         ${groupedHtml}
-        <p class="form-hint print-only-block mt-1">列印自「小學全校參與融合教育支援平台」・此備課單嚴守零學生個人資料（Zero PII）原則。</p>
+        <p class="form-hint print-only-block mt-1">匯出自「小學全校參與融合教育支援平台」・此備課單嚴守零學生個人資料（Zero PII）原則。</p>
       </div>
     `;
   }
@@ -346,7 +347,7 @@ export function renderSubjectDifferentiation(container, ctx) {
           fb.hidden = false;
           fb.textContent = ok
             ? '已複製備課調適單純文字！可直接貼入教案、備課簿或 Google Docs。'
-            : '瀏覽器未能自動複製，請改用「列印 A4 備課單」。';
+            : '瀏覽器未能自動複製，請改用「製作 A4 備課單 PDF」。';
           setTimeout(() => { fb.hidden = true; }, 4000);
         }
         announce(ok ? '已複製備課單文字' : '複製失敗');
@@ -354,7 +355,7 @@ export function renderSubjectDifferentiation(container, ctx) {
     }
     const printBtn = container.querySelector('#prep-print-btn');
     if (printBtn) {
-      printBtn.addEventListener('click', () => triggerScopedPrint('lesson-prep-a4'));
+      printBtn.addEventListener('click', () => exportScopedPdf('lesson-prep-a4', { triggerButton: printBtn }));
     }
     const clearBtn = container.querySelector('#prep-clear-btn');
     if (clearBtn) {

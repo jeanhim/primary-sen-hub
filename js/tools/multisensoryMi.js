@@ -15,12 +15,12 @@ import {
   renderComplianceAlerts,
   renderZeroPiiBanner,
   copyTextToClipboard,
-  triggerScopedPrint,
   announce,
   renderPreviewJumpBar,
   renderBackToFormButton,
   bindPreviewJumpBars
 } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 import { renderVarkClassroom } from './varkClassroom.js';
 
 const VAKT_META = [
@@ -396,7 +396,7 @@ export function renderMultisensoryMiHub(container, ctx) {
         <div class="flex-wrap-gap mb-2" style="justify-content:space-between;">
           <div>
             <h2 style="margin:0;">多元表達／作業選單（Choice Board）生成器</h2>
-            <p class="form-hint" style="margin:0.15rem 0 0;">自選 4 格（2×2 初小友善）或 6 格（3×2 高小／專題），自由修改任務字眼後列印成學生 A4 選單卡。</p>
+            <p class="form-hint" style="margin:0.15rem 0 0;">自選 4 格（2×2 初小友善）或 6 格（3×2 高小／專題），自由修改任務字眼後製作學生版 A4 選單卡 PDF。</p>
           </div>
         </div>
 
@@ -481,7 +481,7 @@ export function renderMultisensoryMiHub(container, ctx) {
 
             <div class="flex-wrap-gap">
               <button type="button" id="mi-cb-copy" class="btn btn-secondary btn-sm" ${visibleSlots.length === 0 ? 'disabled' : ''}>${getIconSvg('copy')}一鍵複製純文字</button>
-              <button type="button" id="mi-cb-print" class="btn btn-primary btn-sm" ${visibleSlots.length === 0 ? 'disabled' : ''}>${getIconSvg('printer')}列印學生版 A4 選單卡</button>
+              <button type="button" id="mi-cb-print" class="btn btn-primary btn-sm" ${visibleSlots.length === 0 ? 'disabled' : ''}>${getIconSvg('file-pdf')}製作學生版 A4 選單卡 PDF</button>
             </div>
             <div id="mi-cb-copy-feedback" class="copy-toast" role="status" aria-live="polite" hidden></div>
           </section>
@@ -490,7 +490,7 @@ export function renderMultisensoryMiHub(container, ctx) {
             <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
               <strong style="color:var(--text-main);">學生版即時 A4 預覽</strong>
               ${renderBackToFormButton('.tool-form-panel')}
-              <span class="form-hint">列印時自動保留柔和色塊</span>
+              <span class="form-hint">一鍵本機製作 PDF，自動保留柔和色塊</span>
             </div>
             <div id="mi-choice-sheet" class="profile-sheet" style="--sheet-accent:#15803D;--sheet-tint:#F0FDF4;"></div>
           </section>
@@ -572,7 +572,7 @@ export function renderMultisensoryMiHub(container, ctx) {
         const fb = mount.querySelector('#mi-cb-copy-feedback');
         if (fb) {
           fb.hidden = false;
-          fb.textContent = ok ? '已複製多元智能作業選單純文字！' : '瀏覽器未能自動複製，請改用列印 A4 選單卡。';
+          fb.textContent = ok ? '已複製多元智能作業選單純文字！' : '瀏覽器未能自動複製，請改用製作學生版 A4 選單卡 PDF。';
           setTimeout(() => { fb.hidden = true; }, 4000);
         }
         announce(ok ? '已複製作業選單文字' : '複製失敗');
@@ -580,7 +580,7 @@ export function renderMultisensoryMiHub(container, ctx) {
     }
     const printBtn = mount.querySelector('#mi-cb-print');
     if (printBtn) {
-      printBtn.addEventListener('click', () => triggerScopedPrint('mi-choice-a4'));
+      printBtn.addEventListener('click', () => exportScopedPdf('mi-choice-a4', { triggerButton: printBtn }));
     }
     const clearBtn = mount.querySelector('#mi-cb-clear');
     if (clearBtn) {

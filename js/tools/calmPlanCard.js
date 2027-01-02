@@ -4,7 +4,8 @@
  * ZERO PII: Pure in-memory state — NEVER writes to localStorage.
  */
 
-import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, triggerScopedPrint, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
+import { escapeHtml, escapeAttr, getIconSvg, renderZeroPiiBanner, announce, renderPreviewJumpBar, renderBackToFormButton, bindPreviewJumpBars } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 const TRIGGERS = [
   '課室很嘈雜', '臨時轉堂／改行程', '功課太多太難', '寫錯字要擦改',
@@ -140,7 +141,7 @@ export function renderCalmPlanCard(container) {
           <div class="flex-wrap-gap mb-2" style="justify-content:space-between;">
             <h3 style="margin:0;">設計我的冷靜計劃卡</h3>
             <button type="button" id="calm-print-btn" class="btn btn-primary btn-sm">
-              ${getIconSvg('printer')}列印／存為 PDF
+              ${getIconSvg('file-pdf')}製作並下載 PDF
             </button>
           </div>
 
@@ -150,7 +151,7 @@ export function renderCalmPlanCard(container) {
               <input id="cp-nickname" class="input" type="text" maxlength="16" placeholder="例如：小晴、Ming" value="${escapeAttr(state.nickname)}">
             </div>
             <div class="form-field">
-              <label>列印版式</label>
+              <label>PDF 版式</label>
               <div class="role-pill-group" role="group" aria-label="切換版式" style="width:100%;">
                 <button type="button" class="role-pill" style="flex:1;" data-layout="a4" aria-pressed="${state.layout === 'a4'}">A4 牆貼版</button>
                 <button type="button" class="role-pill" style="flex:1;" data-layout="desk" aria-pressed="${state.layout === 'desk'}">書桌小卡 (一頁2張)</button>
@@ -187,7 +188,7 @@ export function renderCalmPlanCard(container) {
           <div class="flex-wrap-gap mb-1 no-print" style="justify-content:space-between;">
             <strong style="color:var(--text-main);">即時預覽（${state.layout === 'desk' ? '書桌摺疊小卡版・一頁 2 張' : 'A4 牆貼版'}）</strong>
             ${renderBackToFormButton('.tool-form-panel')}
-            <span class="form-hint">iPad／桌面列印會自動保留柔和色塊</span>
+            <span class="form-hint">一鍵本機製作 PDF，完整保留柔和色塊與剪裁摺疊線</span>
           </div>
           <div id="calm-preview-sheet" class="calm-preview-shell"></div>
         </section>
@@ -265,7 +266,7 @@ export function renderCalmPlanCard(container) {
     const printBtn = container.querySelector('#calm-print-btn');
     if (printBtn) {
       printBtn.addEventListener('click', () => {
-        triggerScopedPrint(state.layout === 'desk' ? 'calm-desk' : 'calm-a4');
+        exportScopedPdf(state.layout === 'desk' ? 'calm-desk' : 'calm-a4', { triggerButton: printBtn });
       });
     }
   }

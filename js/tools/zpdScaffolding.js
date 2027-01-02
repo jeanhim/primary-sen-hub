@@ -18,9 +18,9 @@ import {
   renderComplianceAlerts,
   renderZeroPiiBanner,
   copyTextToClipboard,
-  triggerScopedPrint,
   announce
 } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 
 const STAGE_ORDER = ['i_do', 'we_do', 'you_do_together', 'you_do_alone'];
 const ZONE_ORDER = ['independent', 'zpd', 'frustration'];
@@ -458,7 +458,7 @@ export function renderZpdScaffolding(container, ctx) {
 
         ${picked.length > 0 ? groupsHtml : `<p class="form-hint" style="margin:0.75rem 0;">尚未勾選任何鷹架策略。請於下方 32 項策略庫勾選所需做法，本設計單會即時更新。</p>`}
 
-        <p class="form-hint print-only-block mt-2" style="margin-bottom:0;">列印自「小學全校參與融合教育支援平台」・嚴守零學生個人資料（Zero PII）原則，請勿填寫學生全名或敏感醫療資料。</p>
+        <p class="form-hint print-only-block mt-2" style="margin-bottom:0;">匯出自「小學全校參與融合教育支援平台」・嚴守零學生個人資料（Zero PII）原則，請勿填寫學生全名或敏感醫療資料。</p>
       </div>
     `;
   }
@@ -473,7 +473,7 @@ export function renderZpdScaffolding(container, ctx) {
             ${renderPlanCoverageStrip()}
           </div>
           <button type="button" id="zpd-plan-toggle" class="btn ${showPlan ? 'btn-outline' : 'btn-primary'} btn-sm no-print" aria-expanded="${showPlan}">
-            ${getIconSvg('chevron')}<span>${showPlan ? '收合設計單' : '展開編輯／列印'}</span>
+            ${getIconSvg('chevron')}<span>${showPlan ? '收合設計單' : '展開編輯／PDF'}</span>
           </button>
         </div>
 
@@ -513,8 +513,8 @@ export function renderZpdScaffolding(container, ctx) {
 
             <div class="flex-wrap-gap mt-2 no-print">
               <button type="button" id="zpd-copy-btn" class="btn btn-secondary btn-sm" ${picked.length === 0 ? 'disabled' : ''}>${getIconSvg('copy')}一鍵複製純文字</button>
-              <button type="button" id="zpd-print-btn" class="btn btn-primary btn-sm" ${picked.length === 0 ? 'disabled' : ''}>${getIconSvg('printer')}列印 A4 鷹架設計單</button>
-              <span class="form-hint">支援 iPad／桌面列印保留柔和色塊</span>
+              <button type="button" id="zpd-print-btn" class="btn btn-primary btn-sm" ${picked.length === 0 ? 'disabled' : ''}>${getIconSvg('file-pdf')}製作 A4 鷹架設計單 PDF</button>
+              <span class="form-hint">一鍵本機製作 PDF，自動保留柔和色塊</span>
             </div>
 
             <div id="zpd-copy-feedback" class="copy-toast" role="status" aria-live="polite" hidden></div>
@@ -786,7 +786,7 @@ export function renderZpdScaffolding(container, ctx) {
           fb.hidden = false;
           fb.textContent = ok
             ? '已複製 ZPD 鷹架設計單純文字！可直接貼入教案、備課簿或 Google Docs。'
-            : '瀏覽器未能自動複製，請改用「列印 A4 鷹架設計單」。';
+            : '瀏覽器未能自動複製，請改用「製作 A4 鷹架設計單 PDF」。';
           setTimeout(() => { fb.hidden = true; }, 4000);
         }
         announce(ok ? '已複製 ZPD 設計單文字' : '複製失敗');
@@ -795,7 +795,7 @@ export function renderZpdScaffolding(container, ctx) {
 
     const printBtn = container.querySelector('#zpd-print-btn');
     if (printBtn) {
-      printBtn.addEventListener('click', () => triggerScopedPrint('zpd-scaffold-a4'));
+      printBtn.addEventListener('click', () => exportScopedPdf('zpd-scaffold-a4', { triggerButton: printBtn }));
     }
 
     const clearBtn = container.querySelector('#zpd-plan-clear');

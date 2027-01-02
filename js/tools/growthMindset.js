@@ -19,12 +19,12 @@ import {
   renderComplianceAlerts,
   renderZeroPiiBanner,
   copyTextToClipboard,
-  triggerScopedPrint,
   announce,
   renderPreviewJumpBar,
   renderBackToFormButton,
   bindPreviewJumpBars
 } from '../utils.js';
+import { exportScopedPdf } from '../pdfExporter.js';
 import { speakText } from '../udlToolbar.js';
 
 export function renderGrowthMindset(container, ctx) {
@@ -332,8 +332,8 @@ export function renderGrowthMindset(container, ctx) {
       <!-- 4. Dual-mode Poster & 4-Up Praise Pocket Cards Generator -->
       <section id="gm-builder-section" aria-label="Yet 班級海報與讚賞隨身卡生成器">
         <div class="mb-2">
-          <h2 style="margin:0;">「仲未（Yet）」班級海報＆讚賞隨身卡生成器（雙列印模式）</h2>
-          <p class="form-hint" style="margin:0.15rem 0 0;">可列印 A4 課室牆貼海報，或 A4 一頁 4 張教師讚賞隨身句卡。</p>
+          <h2 style="margin:0;">「仲未（Yet）」班級海報＆讚賞隨身卡生成器（雙 PDF 模式）</h2>
+          <p class="form-hint" style="margin:0.15rem 0 0;">可製作 A4 課室牆貼海報 PDF，或 A4 一頁 4 張教師讚賞隨身句卡 PDF。</p>
         </div>
 
         ${renderZeroPiiBanner('gm-clear-all')}
@@ -342,8 +342,8 @@ export function renderGrowthMindset(container, ctx) {
         <div class="builder-layout">
           <section class="card tool-form-panel no-print" aria-label="海報與隨身卡設定">
             <div class="form-field">
-              <label>切換列印模式</label>
-              <div class="role-pill-group" role="group" aria-label="切換成長型思維列印模式" style="width:100%;">
+              <label>切換 PDF 模式</label>
+              <div class="role-pill-group" role="group" aria-label="切換成長型思維 PDF 模式" style="width:100%;">
                 <button type="button" class="role-pill" data-gm-mode="poster" aria-pressed="${builderMode === 'poster'}">模式 A：A4 Yet 海報</button>
                 <button type="button" class="role-pill" data-gm-mode="cards" aria-pressed="${builderMode === 'cards'}">模式 B：4 張讚賞隨身卡</button>
               </div>
@@ -384,7 +384,7 @@ export function renderGrowthMindset(container, ctx) {
             <div class="flex-wrap-gap">
               <button type="button" id="gm-sheet-copy" class="btn btn-secondary btn-sm">${getIconSvg('copy')}一鍵複製純文字</button>
               <button type="button" id="gm-sheet-print" class="btn btn-primary btn-sm">
-                ${getIconSvg('printer')}${builderMode === 'poster' ? '列印 A4 班級海報' : '列印 A4 隨身句卡（一頁 4 張）'}
+                ${getIconSvg('file-pdf')}${builderMode === 'poster' ? '製作 A4 班級海報 PDF' : '製作 A4 隨身句卡 PDF（一頁 4 張）'}
               </button>
             </div>
             <div id="gm-sheet-feedback" class="copy-toast" role="status" aria-live="polite" hidden></div>
@@ -524,13 +524,13 @@ export function renderGrowthMindset(container, ctx) {
     if (copySheetBtn) {
       copySheetBtn.addEventListener('click', async () => {
         const ok = await copyTextToClipboard(buildPlainTextSheet());
-        showToast('#gm-sheet-feedback', ok ? '已複製內容純文字！' : '瀏覽器未能自動複製，請改用列印 A4。');
+        showToast('#gm-sheet-feedback', ok ? '已複製內容純文字！' : '瀏覽器未能自動複製，請改用製作 A4 PDF。');
       });
     }
     const printSheetBtn = container.querySelector('#gm-sheet-print');
     if (printSheetBtn) {
       printSheetBtn.addEventListener('click', () => {
-        triggerScopedPrint(builderMode === 'poster' ? 'mindset-poster-a4' : 'mindset-cards-4up');
+        exportScopedPdf(builderMode === 'poster' ? 'mindset-poster-a4' : 'mindset-cards-4up', { triggerButton: printSheetBtn });
       });
     }
     const clearBtn = container.querySelector('#gm-clear-all');
