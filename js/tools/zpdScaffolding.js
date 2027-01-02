@@ -587,6 +587,7 @@ export function renderZpdScaffolding(container, ctx) {
             <p class="form-hint" style="margin:0.15rem 0 0;">每項策略均標註明確的「撤架退場訊號（Fading Cue）」，勾選即可自動組裝上方 A4 設計單。</p>
           </div>
           <div class="flex-wrap-gap no-print">
+            <a href="#teacher/coop" class="btn btn-outline btn-sm">${getIconSvg('users')}合作學習（Kagan / J&amp;J）</a>
             <a href="#teacher/subject" class="btn btn-outline btn-sm">${getIconSvg('book-open')}5 科分層調適（已含 ZPD 標記）</a>
             <a href="#teacher/dictation" class="btn btn-outline btn-sm">${getIconSvg('edit')}默書調適（已含 ZPD 撤架）</a>
           </div>

@@ -459,13 +459,21 @@ function renderCategoryDetail(container, ctx, cat) {
         ${state.role !== 'parent' ? `
           <div class="card-subtle mb-2 no-print zpd-crosslink-banner">
             <div class="flex-wrap-gap" style="justify-content:space-between;align-items:center;">
-              <div>
-                <strong style="color:var(--teacher-accent);">需要為「${escapeHtml(cat.officialNameZh)}」學生規劃課堂鷹架與逐步撤架？</strong>
-                <p class="form-hint" style="margin:0.15rem 0 0;">使用 ZPD 區間定位器、5 級提示撤架階梯與 32 項 GRR 鷹架策略，一鍵組裝 A4 設計單。</p>
+              <div style="flex:1 1 260px;min-width:0;">
+                <strong style="color:var(--teacher-accent);">需要為「${escapeHtml(cat.officialNameZh)}」學生設計課堂鷹架、多元表達或共融小組？</strong>
+                <p class="form-hint" style="margin:0.15rem 0 0;">直接帶入此類別進入三大教學支援工具，一鍵組裝 A4 備課單或可剪裁桌卡。</p>
               </div>
-              <a href="#teacher/zpd?sen=${escapeAttr(cat.id)}" class="btn btn-primary btn-sm">
-                ${getIconSvg('mountain')}開啟 ZPD 鷹架設計支援 →
-              </a>
+              <div class="flex-wrap-gap">
+                <a href="#teacher/zpd?sen=${escapeAttr(cat.id)}" class="btn btn-primary btn-sm">
+                  ${getIconSvg('mountain')}開啟 ZPD 鷹架設計 →
+                </a>
+                <a href="#teacher/vark?panel=mi&amp;sen=${escapeAttr(cat.id)}" class="btn btn-outline btn-sm">
+                  ${getIconSvg('palette')}多元智能潛能發掘 →
+                </a>
+                <a href="#teacher/coop?sen=${escapeAttr(cat.id)}" class="btn btn-outline btn-sm">
+                  ${getIconSvg('users')}共融小組合作策略 →
+                </a>
+              </div>
             </div>
           </div>
         ` : ''}

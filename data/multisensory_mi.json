@@ -1,0 +1,671 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2027-01",
+  "complianceNotice": "本多感官教學（Orton-Gillingham VAKT）與多元智能（Howard Gardner 8 MI）資料庫僅供教師課堂設計與優勢發掘參考，嚴守零學生個人資料（Zero PII）原則，所有作業選單輸入均僅於本機瀏覽器記憶體即時運算，絕不上傳或寫入 localStorage。",
+  "ogPedagogyNote": {
+    "title": "Orton-Gillingham 多感官教學（V-A-K-T 同步連結）",
+    "body": "香港教育局《融合教育運作指南》明確建議於課堂採用視覺（Visual）、聽覺（Auditory）、動覺（Kinesthetic）與觸覺（Tactile）並用的多感官策略。核心關鍵是「同步連結」——讓學生邊看、邊讀出聲、邊比劃／操作、邊觸摸紋理，建立穩固的神經記憶迴路，特別有效支援讀寫障礙、言語障礙、專注弱及初小基礎學習。"
+  },
+  "miPedagogyNote": {
+    "title": "Howard Gardner 多元智能理論：跳脫單一紙筆，發掘多元潛能",
+    "body": "每位學生都擁有獨特的智能優勢組合。透過提供「多元表達方式與作業選單（Choice Board）」，讓學生能以語文、邏輯、圖像空間、音樂節奏、動覺操作、人際協作、內省反思或自然觀察展現真實理解，既照顧 SEN 弱項減負，亦讓 2E 雙重特殊資優學生發揮亮點。"
+  },
+  "ogSubjects": [
+    { "id": "chinese", "labelZh": "中文讀寫與部首" },
+    { "id": "english", "labelZh": "英文 Phonics 與拼寫" },
+    { "id": "math", "labelZh": "數學概念與運算" },
+    { "id": "cross_curricular", "labelZh": "跨科基礎技巧" }
+  ],
+  "ogDrills": [
+    {
+      "id": "og-01",
+      "subjectId": "chinese",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "idd", "sli", "adhd"],
+      "title": "形近字／部首色彩書空與觸覺描寫",
+      "targetSkill": "區分易混淆部首與部件（如清／晴／睛／情）",
+      "vaktSteps": {
+        "V": "以紅筆標示左方偏旁（氵／日／目／忄），藍筆標示右方聲旁「青」，並配小圖示。",
+        "A": "邊指部件邊粵語朗讀口訣：「有水係清潔，有日係晴天，有目係眼睛。」",
+        "K": "伸直整條手臂在空中大筆劃寫一次部首與字形（Air Writing）。",
+        "T": "以食指在沙紙字卡、桌面或毛絨布墊上描寫字形 2 次，感受筆順轉折。"
+      },
+      "sensoryAlternative": "觸覺過敏（ASD）改用平滑塑膠字板或無聲乾筆寫於手背；肢障生改用目光追蹤＋口頭說筆順。",
+      "zeroCostTip": "在桌面上用普通透明膠文件袋墊住紅藍寫好的生字紙，食指直接隔袋描寫。"
+    },
+    {
+      "id": "og-02",
+      "subjectId": "chinese",
+      "grades": ["P1-P3"],
+      "senCategoryIds": ["spld", "idd", "adhd", "sli"],
+      "title": "詞語拼搭「拆部件砌字」實作",
+      "targetSkill": "建立合體字左右／上下結構意識與字義連結",
+      "vaktSteps": {
+        "V": "出示已剪開的「偏旁卡」與「聲旁卡」，用框架顯示左右或上下位置。",
+        "A": "每配對成功一個字，大聲讀出字音並口頭造一個兩字詞或短句。",
+        "K": "親手移動桌上的部件卡「拍」在一起完成組字，並做對應詞義小動作。",
+        "T": "用輕黏土／厚卡紙邊緣製作可摸出厚度的部件塊，邊摸邊合拼。"
+      },
+      "sensoryAlternative": "視障生改用立體磁鐵字模或口頭部件拼合遊戲；聽障生保留嘴型提示並配詞彙相片。",
+      "zeroCostTip": "把廢紙裁成大小兩款方卡手寫部件，用萬字夾分袋即可重複玩一整年。"
+    },
+    {
+      "id": "og-03",
+      "subjectId": "chinese",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "sli", "adhd"],
+      "title": "「標點符號呼吸節奏」拍桌朗讀",
+      "targetSkill": "改善朗讀斷句不順與漏看標點符號",
+      "vaktSteps": {
+        "V": "用螢光筆放大標點記號（逗號畫短弧線、句號畫紅點、問號畫黃圈）。",
+        "A": "遇到逗號停一拍吸氣、句號停兩拍降調，老師先示範再齊讀。",
+        "K": "朗讀時配合手指或整個人微微點頭／踏步感受句意停頓。",
+        "T": "在桌上輕點「逗號一下、句號兩下、問號畫鈎」，將停頓轉成觸覺節奏。"
+      },
+      "sensoryAlternative": "對聲音敏感（ASD）可改用無聲「捏手指」代替拍桌發出響聲。",
+      "zeroCostTip": "只需鉛筆和手掌在原位進行，完全毋須額外教具。"
+    },
+    {
+      "id": "og-04",
+      "subjectId": "chinese",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["spld", "sli", "idd", "hi"],
+      "title": "句子「主幹積木」重組排序",
+      "targetSkill": "掌握時間／人物／地點／動作／形容詞句序",
+      "vaktSteps": {
+        "V": "不同句法成分用固定顏色條標示（藍＝誰、綠＝幾時、黃＝做咩、紅＝結果）。",
+        "A": "排好後完整朗讀一遍，問自己「呢句通唔通順、有冇講漏咗邊個？」",
+        "K": "站立或伏案調換詞語紙條位置，親手感受移動連接詞後的語氣變化。",
+        "T": "在厚卡紙貼上小紙條或磁鐵貼，逐塊拿起再壓貼於桌上對應框格。"
+      },
+      "sensoryAlternative": "視障生改以口頭詞語接龍配不同質感物件標記詞性；肢障生可用平板拖拉卡片或口頭指揮。",
+      "zeroCostTip": "剪下舊利是封或彩色便利貼書寫短語，一組 5 條即可反覆重組。"
+    },
+    {
+      "id": "og-05",
+      "subjectId": "chinese",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "idd", "adhd"],
+      "title": "「默寫三步驟」粗面追蹤記憶法",
+      "targetSkill": "強化生字默寫時的形音同步提取",
+      "vaktSteps": {
+        "V": "盯看放大楷體字卡 3 秒，留意筆畫總數與關鍵封口位置。",
+        "A": "閉眼輕聲說出字音、意思，再按筆順慢念關鍵部件名稱。",
+        "K": "在空中寫字後，蓋住字卡立即在紙上大字默寫一次。",
+        "T": "於粗紋紙墊或桌墊上用指腹緩慢描寫兩遍，強化肌肉觸覺印記。"
+      },
+      "sensoryAlternative": "若排斥粗糙紙感，可改用平滑冰涼白板筆寫於小膠板或掌心。",
+      "zeroCostTip": "反轉舊月曆背面或瓦通紙紙皮即可當作柔和觸覺描寫板。"
+    },
+    {
+      "id": "og-06",
+      "subjectId": "english",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "sli", "idd", "adhd"],
+      "title": "Phonics 手臂敲擊拆音法（Arm Tapping）",
+      "targetSkill": "拼讀 CVC 及雙音節英文字（如 c-a-t → cat）",
+      "vaktSteps": {
+        "V": "白板橫排字母卡，母音（a/e/i/o/u）用紅字突出，箭咀由左向右指。",
+        "A": "分音節大聲讀出 /k/ - /æ/ - /t/，最後連讀整字 “cat”。",
+        "K": "伸直左臂，右手依序輕拍肩（c）、肘（a）、腕（t），再由肩掃落腕連讀整字。",
+        "T": "輕拍手臂肌膚與衣物感受每個獨立音素的位置與滑動方向。"
+      },
+      "sensoryAlternative": "觸覺／肢體不適者改用桌面三粒鈕扣「點一粒讀一音，再推埋一齊連讀」。",
+      "zeroCostTip": "零器材、全班可同步進行，特別適合課室 2 分鐘暖身。"
+    },
+    {
+      "id": "og-07",
+      "subjectId": "english",
+      "grades": ["P1-P3"],
+      "senCategoryIds": ["spld", "adhd", "idd", "sli"],
+      "title": "字母 b / d / p / q 觸覺配對與手勢",
+      "targetSkill": "消除鏡像字母混淆與寫作反轉錯誤",
+      "vaktSteps": {
+        "V": "在紙頂貼上視覺錨圖 “bed”，強調 b 圓肚向右、d 圓肚向左。",
+        "A": "邊做手勢邊說 “b has a belly, d has a diaper” 或粵語口訣「b 睇右、d 睇左」。",
+        "K": "雙手舉起拇指向上比出 “b”（左手）與 “d”（右手）組成床形。",
+        "T": "用手捏橡皮泥或毛根搓成 b/d 字母，邊摸直線與圓圈邊讀音。"
+      },
+      "sensoryAlternative": "嫌棄橡皮泥黏手的學生，改用硬質木製／膠製字母片摸邊緣輪廓。",
+      "zeroCostTip": "只需雙手即可隨時比出 “bed” 拇指手勢，免去紙上翻查。"
+    },
+    {
+      "id": "og-08",
+      "subjectId": "english",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "hi", "sli"],
+      "title": "英文高頻詞「方格音節拍擊」",
+      "targetSkill": "掌握多音節詞彙重音與拼寫切分（如 el / e / phant）",
+      "vaktSteps": {
+        "V": "以斜線及不同底色區塊把單詞拆為音節方格（Elkonin Boxes）。",
+        "A": "老師誇張重音拍讀並配合停頓，學生齊聲重複重音節。",
+        "K": "每個音節配一次跳步、拍手或用兩隻手指「行樓梯」。",
+        "T": "每念一個音節把一粒膠幣或擦膠推入桌面對應格仔。"
+      },
+      "sensoryAlternative": "聽障生必須配合嘴型與字母大小寫／粗體標註重音位置。",
+      "zeroCostTip": "直接在白紙畫三個空格，用鉛筆膠擦或硬幣推進去即成。"
+    },
+    {
+      "id": "og-09",
+      "subjectId": "english",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "sli", "idd", "hi"],
+      "title": "TPR 介詞與動詞身體情境演練",
+      "targetSkill": "內化空間介詞（in / on / under / beside）與常用動詞",
+      "vaktSteps": {
+        "V": "同步展示簡單火柴人動作圖或實物位置卡片。",
+        "A": "老師喊英文口令（如 “Put the pencil under the book”），學生複述關鍵詞。",
+        "K": "即時用身體或桌面文具做出正確位置／動作並保持 2 秒。",
+        "T": "親手觸碰及擺放真實筆袋、書本與水樽，建立三維空間觸感。"
+      },
+      "sensoryAlternative": "肢障生可作為「小指揮官」口頭指示夥伴擺放文具，同樣參與學習。",
+      "zeroCostTip": "善用每位學生書桌上原本已有的鉛筆、書本與間尺。"
+    },
+    {
+      "id": "og-10",
+      "subjectId": "english",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["spld", "sli", "2e", "hi"],
+      "title": "Color-Coded 句型結構積木鏈",
+      "targetSkill": "穩定掌握主詞—動詞—受詞—時間（SVO + Time）句式",
+      "vaktSteps": {
+        "V": "不同顏色卡代表成分：藍＝Who、紅＝Action(Verb)、綠＝What、黃＝When。",
+        "A": "每接上一個色塊便順讀一次完整英文句子檢查文法（如第三人稱加 -s）。",
+        "K": "將詞卡如火車廂般排列移動，模擬疑問句與否定句的動詞跳位。",
+        "T": "用萬字夾或紙條實體扣起詞塊，體會時態改變時的字尾替換（如 +ed / +ing）。"
+      },
+      "sensoryAlternative": "色弱或視障生於每張卡加上不同符號記號（○ / △ / □）或立體缺口。",
+      "zeroCostTip": "將白紙寫上字詞後，只在角落塗上固定顏色圓點即可。"
+    },
+    {
+      "id": "og-11",
+      "subjectId": "math",
+      "grades": ["P1-P3"],
+      "senCategoryIds": ["idd", "adhd", "spld", "vi"],
+      "title": "「十格陣（Ten-Frame）」實物撥豆湊十",
+      "targetSkill": "建立數感、加法湊十與減法破十概念",
+      "vaktSteps": {
+        "V": "展示清晰兩行五格框架，一眼辨識「差幾粒就滿十」。",
+        "A": "邊放邊數出聲：「已經有 7 粒，再加 3 粒就變 10，仲剩 2 粒！」",
+        "K": "用雙手親手將膠片由外移入十格陣內填滿空位。",
+        "T": "選用有凸起邊緣的格子盤配合厚身瓶蓋或大粒積木，增強位置觸感。"
+      },
+      "sensoryAlternative": "精細動作較弱（PD）改用較大的萬用積木或磁性圓餅放置於斜板。",
+      "zeroCostTip": "在 A4 紙畫出十格框，用飲管剪段、瓶蓋或紙團當作計數豆。"
+    },
+    {
+      "id": "og-12",
+      "subjectId": "math",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "idd", "vi", "adhd"],
+      "title": "紙條摺疊觸覺分數牆",
+      "targetSkill": "直觀比較等值分數（1/2 = 2/4）與異分母大小",
+      "vaktSteps": {
+        "V": "把等長彩色紙條橫向並排，對齊左邊界線直觀比較長短。",
+        "A": "邊摺邊唸：「對摺一次變兩份，每份叫二分之一；再對摺變四份。」",
+        "K": "親手摺疊紙條、壓出清晰摺痕並用間尺畫開分界線。",
+        "T": "用指尖滑過紙條邊緣與凹凸摺痕，真實感受份數越多、每份越細。"
+      },
+      "sensoryAlternative": "手部協調弱者改由老師預摺摺痕，讓學生沿摺線點數及塗色即可。",
+      "zeroCostTip": "將廢棄 A4 紙橫裁成等長紙條，4 條即可組成簡易分數牆。"
+    },
+    {
+      "id": "og-13",
+      "subjectId": "math",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "idd", "vi", "spld"],
+      "title": "身體「走數線」加減方向感",
+      "targetSkill": "理解數軸移動、時間經過及正負方向概念",
+      "vaktSteps": {
+        "V": "地上或桌上畫出大字距數線，清楚標註箭咀方向與起始數字。",
+        "A": "每跨一步大聲報數：「由 8 開始，向前跳 1、2、3 步，到咗 11！」",
+        "K": "初小用雙腳沿地上貼紙數線跳步；高小用手指跳躍桌上尺規數線。",
+        "T": "在地上貼上微凸的皺紋膠紙，讓腳底或指尖感受每格跨度。"
+      },
+      "sensoryAlternative": "肢障或需坐姿學習者改用桌面大型紙條配合小公仔棋子跳步。",
+      "zeroCostTip": "課室地板瓷磚縫線本身就是一條完美的天然等距數線。"
+    },
+    {
+      "id": "og-14",
+      "subjectId": "math",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["idd", "vi", "pd", "2e"],
+      "title": "幾何圖形「摸邊點角」實物驗證",
+      "targetSkill": "辨析三角形／四邊形性質、周界與面積之別",
+      "vaktSteps": {
+        "V": "用紅筆描外框強調「周界＝圍一圈」，用淡黃底色填滿內部強調「面積」。",
+        "A": "口述特徵：「周界係行外圍邊長相加，面積係入面鋪滿幾多個方格。」",
+        "K": "將鐵絲／飲管彎折或剪成邊長，親手圍成圖形再拆開拉直量度。",
+        "T": "用指尖繞立體模型邊緣走一圈（周界），再用整個手掌貼覆表面（面積）。"
+      },
+      "sensoryAlternative": "對金屬或細線敏感者改用粗棉繩或紙帶圍框貼合。",
+      "zeroCostTip": "借用數學簿方格與課本封套，手指「沿邊掃＝周界、成隻掌蓋＝面積」。"
+    },
+    {
+      "id": "og-15",
+      "subjectId": "cross_curricular",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "idd", "spld", "asd"],
+      "title": "「手指五步法」跨科閱讀摘要",
+      "targetSkill": "抓出文章與資料題重點（人、時、地、事、結果）",
+      "vaktSteps": {
+        "V": "在白板畫出五隻手指圖解，每隻手指寫上一個顏色提問詞。",
+        "A": "讀完一段後逐隻手指自問自答，最後用一句話串聯全段大意。",
+        "K": "每找到一個線索便豎起對應的一隻手指，視覺追蹤目前進度。",
+        "T": "逐隻輕握或輕捏自己五根指尖，以身體觸覺錨定記憶順序。"
+      },
+      "sensoryAlternative": "視障生及聽障生均極適用；對握指不慣者改用桌上 5 粒彩色膠粒代替。",
+      "zeroCostTip": "手掌永遠跟隨學生出入考室與圖書館，終身受用零成本。"
+    },
+    {
+      "id": "og-16",
+      "subjectId": "cross_curricular",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "mi", "idd"],
+      "title": "專題詞彙「手風琴摺頁」隨身圖鑑",
+      "targetSkill": "自主整理人文／科學新術語與概念定義",
+      "vaktSteps": {
+        "V": "正面寫術語與簡圖，內頁寫白話重點與生活例子，留白清晰。",
+        "A": "溫習時大聲讀出正面名詞，蓋住答案試說定義再掀開核對。",
+        "K": "親手來回摺出「手風琴」四折頁並翻動抽考自己。",
+        "T": "於封面貼上小標記貼紙，握持翻摺時形成實體節奏感。"
+      },
+      "sensoryAlternative": "抄寫困難生可用貼圖／剪報配合關鍵詞或口頭錄音編號記錄。",
+      "zeroCostTip": "只需 1 張廢棄 A4 紙橫向對摺再對摺即可完成 4 格圖鑑。"
+    }
+  ],
+  "intelligences": [
+    {
+      "id": "linguistic",
+      "nameZh": "語文智能",
+      "nameEn": "Linguistic",
+      "icon": "book-open",
+      "themeColor": "#0277BD",
+      "tintBg": "#F0F9FF",
+      "borderColor": "#7DD3FC",
+      "strengthDesc": "善於透過說話、講故事、詞彙聯想、文字創作或口頭訪問整理並表達想法。",
+      "classroomPrompts": [
+        {
+          "id": "mi-ling-1",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "60 秒小記者語音播報",
+          "studentTask": "用 3 句話口頭報道今日學會的重點（可錄音或向老師／同伴講一次）。",
+          "senFriendlyNote": "免除大量抄寫壓力，保留口頭強項。"
+        },
+        {
+          "id": "mi-ling-2",
+          "grades": ["P4-P6"],
+          "title": "重點金句／小故事重寫",
+          "studentTask": "把單元概念編寫成 4–6 句有趣迷你故事或 3 個易記問答題。",
+          "senFriendlyNote": "容許使用句型框架或語音轉文字輔助。"
+        },
+        {
+          "id": "mi-ling-3",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "訪問家人一條問題",
+          "studentTask": "回家就課題問家人 1 條問題，明天用 2 個關鍵詞或一句話分享答案。",
+          "senFriendlyNote": "連結真實生活與家校對話。"
+        }
+      ]
+    },
+    {
+      "id": "logical",
+      "nameZh": "邏輯數學智能",
+      "nameEn": "Logical-Mathematical",
+      "icon": "calculator",
+      "themeColor": "#4F46E5",
+      "tintBg": "#EEF2FF",
+      "borderColor": "#C7D2FE",
+      "strengthDesc": "善於找出規律、分類比較、因果推理、數據整理與設計解難步驟。",
+      "classroomPrompts": [
+        {
+          "id": "mi-log-1",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "雙欄比較與分類表",
+          "studentTask": "用簡單表格把今日概念分成兩類（例：相同 vs 不同／原因 vs 結果）。",
+          "senFriendlyNote": "簡明結構極適合 ASD 與高階整理。"
+        },
+        {
+          "id": "mi-log-2",
+          "grades": ["P4-P6"],
+          "title": "設計「捉蟲」陷阱題",
+          "studentTask": "出一題看似正確但暗藏 1 個小錯的題目，考考同伴找出並解釋原因。",
+          "senFriendlyNote": "滿足 2E 與數理強生的高層次挑戰。"
+        },
+        {
+          "id": "mi-log-3",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "3 步流程邏輯圖",
+          "studentTask": "用「首先 → 然後 → 所以」三個箭咀方格排清事件或運算步驟。",
+          "senFriendlyNote": "文字量少，聚焦思考次序。"
+        }
+      ]
+    },
+    {
+      "id": "spatial",
+      "nameZh": "視覺空間智能",
+      "nameEn": "Visual-Spatial",
+      "icon": "palette",
+      "themeColor": "#9333EA",
+      "tintBg": "#FAF5FF",
+      "borderColor": "#D8B4FE",
+      "strengthDesc": "善於圖像思考、地圖路線、色彩歸類、連環圖創作與心智圖規劃。",
+      "classroomPrompts": [
+        {
+          "id": "mi-spa-1",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "4 格重點連環漫畫",
+          "studentTask": "把紙摺成 4 格，用簡單圖畫加 2–4 個關鍵詞畫出概念變化或故事發展。",
+          "senFriendlyNote": "極適合讀寫障礙、語障及圖像思維強生。"
+        },
+        {
+          "id": "mi-spa-2",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "色彩心智圖重點網",
+          "studentTask": "中心寫課題，向外畫 3 條不同顏色的分支列出你記得的核心關鍵詞。",
+          "senFriendlyNote": "免抄長段文字，一目了然展示概念連結。"
+        },
+        {
+          "id": "mi-spa-3",
+          "grades": ["P4-P6"],
+          "title": "一頁迷你宣傳海報",
+          "studentTask": "設計一張有大標題、圖標與 2 個要點的宣傳卡，讓初小弟弟妹妹一看即明。",
+          "senFriendlyNote": "容許使用剪貼圖片或平板繪圖完成。"
+        }
+      ]
+    },
+    {
+      "id": "musical",
+      "nameZh": "音樂節奏智能",
+      "nameEn": "Musical",
+      "icon": "music",
+      "themeColor": "#DB2777",
+      "tintBg": "#FDF2F8",
+      "borderColor": "#FBCFE8",
+      "strengthDesc": "對節奏、旋律、音色與押韻極為敏銳，容易透過口訣與拍子記憶抽象知識。",
+      "classroomPrompts": [
+        {
+          "id": "mi-mus-1",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "4 句押韻記憶口訣",
+          "studentTask": "把難記公式、生字或規則改寫成 4 句有節奏的口訣，並示範打拍子唸出。",
+          "senFriendlyNote": "強化聽覺及記憶提取，初小參與度極高。"
+        },
+        {
+          "id": "mi-mus-2",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "舊歌新詞 30 秒唱出來",
+          "studentTask": "套用熟悉兒歌旋律（如〈兩隻老虎〉）填上今日學到的 3 個關鍵詞。",
+          "senFriendlyNote": "低壓力創意任務，可兩人合作完成。"
+        },
+        {
+          "id": "mi-mus-3",
+          "grades": ["P4-P6"],
+          "title": "課文／歷史情境配樂建議",
+          "studentTask": "為故事不同段落挑選合適節奏（快／慢／輕／重）並說出一句選擇原因。",
+          "senFriendlyNote": "協助自閉症與情緒支援生連結情感氣氛。"
+        }
+      ]
+    },
+    {
+      "id": "kinesthetic",
+      "nameZh": "肢體動覺智能",
+      "nameEn": "Bodily-Kinesthetic",
+      "icon": "zap",
+      "themeColor": "#B45309",
+      "tintBg": "#FFFBEB",
+      "borderColor": "#FCD34D",
+      "strengthDesc": "透過身體律動、動手製作模型、演戲角色扮演與親身體驗學習得最深刻。",
+      "classroomPrompts": [
+        {
+          "id": "mi-kin-1",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "1 分鐘角色扮演／定格劇",
+          "studentTask": "跟同伴或用文具當道具，演出關鍵概念的發生過程或人物決定。",
+          "senFriendlyNote": "照顧 ADHD 與動覺強生，寓動於學。"
+        },
+        {
+          "id": "mi-kin-2",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "生活物料迷你模型",
+          "studentTask": "用積木、紙杯或廢紙搭出簡單模型，邊指邊講解 2 個重點特徵。",
+          "senFriendlyNote": "具體操作取代純紙筆抽象說明。"
+        },
+        {
+          "id": "mi-kin-3",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "發明 1 組記憶動作暗號",
+          "studentTask": "為今日最難記的詞語設計一個簡單手勢動作，教鄰座跟做一次。",
+          "senFriendlyNote": "提醒為肢障生預備替代目光或表情暗號。"
+        }
+      ]
+    },
+    {
+      "id": "interpersonal",
+      "nameZh": "人際智能",
+      "nameEn": "Interpersonal",
+      "icon": "users",
+      "themeColor": "#15803D",
+      "tintBg": "#F0FDF4",
+      "borderColor": "#86EFAC",
+      "strengthDesc": "擅長察覺他人需要、合作分工、傾聽討論、擔任小老師及協調小組任務。",
+      "classroomPrompts": [
+        {
+          "id": "mi-int-1",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "雙人互考小老師",
+          "studentTask": "與同伴各出 2 條問題互問，只給線索不直接講答案，最後互給一個讚賞。",
+          "senFriendlyNote": "練習社交互動及鞏固基礎理解。"
+        },
+        {
+          "id": "mi-int-2",
+          "grades": ["P4-P6"],
+          "title": "小組討論「主持總結員」",
+          "studentTask": "確保組內每位同學都有發言一次，再用一句話幫大家整合兩個共通點。",
+          "senFriendlyNote": "配發言提示卡，支援社交與執行弱生。"
+        },
+        {
+          "id": "mi-int-3",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "寫一張「助人小貼士」給朋友",
+          "studentTask": "想像好朋友明天要學這個課題，你會給他哪一句最實用的提醒或鼓勵？",
+          "senFriendlyNote": "以同理心推動主動重組知識。"
+        }
+      ]
+    },
+    {
+      "id": "intrapersonal",
+      "nameZh": "內省智能",
+      "nameEn": "Intrapersonal",
+      "icon": "heart",
+      "themeColor": "#0F766E",
+      "tintBg": "#F0FDFA",
+      "borderColor": "#99F6E4",
+      "strengthDesc": "擅長自我反思、覺察情緒與偏好、獨立思考個人價值與規劃學習步驟。",
+      "classroomPrompts": [
+        {
+          "id": "mi-inp-1",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "學習心情與策略小日記",
+          "studentTask": "寫下（或錄音）今日「邊一步最順利」、「邊招最幫到我記住」。",
+          "senFriendlyNote": "低壓個人表達，照顧焦慮及內向生。"
+        },
+        {
+          "id": "mi-inp-2",
+          "grades": ["P4-P6"],
+          "title": "自訂 1 個下堂小目標",
+          "studentTask": "反思自己目前位於舒適區定 ZPD 區，寫下下堂想挑戰的 1 個小目標。",
+          "senFriendlyNote": "直接銜接 ZPD 自我調節與後設認知。"
+        },
+        {
+          "id": "mi-inp-3",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "「如果係我⋯⋯」立場卡",
+          "studentTask": "選擇認同／保留／反對，靜靜想 30 秒再寫或說一句個人真實感受。",
+          "senFriendlyNote": "無標準答案，建立表達安全感。"
+        }
+      ]
+    },
+    {
+      "id": "naturalist",
+      "nameZh": "自然觀察智能",
+      "nameEn": "Naturalist",
+      "icon": "sprout",
+      "themeColor": "#059669",
+      "tintBg": "#ECFDF5",
+      "borderColor": "#6EE7B7",
+      "strengthDesc": "對環境細節、生物分類、天氣變化、生活現象及規律觀察具有敏銳興趣。",
+      "classroomPrompts": [
+        {
+          "id": "mi-nat-1",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "真實生活「搵例子」任務",
+          "studentTask": "在校園或家中找出 2 件符合今日課題的物件／現象，畫簡圖或口述記錄。",
+          "senFriendlyNote": "將抽象學科扣連具體真實環境。"
+        },
+        {
+          "id": "mi-nat-2",
+          "grades": ["P1-P3", "P4-P6"],
+          "title": "特徵分類與觀察紀錄卡",
+          "studentTask": "挑選 3 樣物件或圖片，自訂 1 個觀察準則（如形狀／物料／用途）完成分類。",
+          "senFriendlyNote": "善用細緻觀察力，提升自主成就感。"
+        },
+        {
+          "id": "mi-nat-3",
+          "grades": ["P4-P6"],
+          "title": "環保／校園友善小建議",
+          "studentTask": "觀察課室或社區一個小問題，提出 1 個簡單可行的改善點子。",
+          "senFriendlyNote": "緊貼香港小學人文及科學科課綱。"
+        }
+      ]
+    }
+  ],
+  "senMiCrosswalk": [
+    {
+      "senId": "spld",
+      "oftenOverlookedStrengths": ["spatial", "kinesthetic", "linguistic"],
+      "discoveryGuidance": "讀寫障礙常在文字解碼受阻，但其「三維圖像空間、故事口頭創作、實物操作與整體系統思維」往往十分出色。",
+      "expressionIdeas": [
+        "容許以「4 格重點連環漫畫＋關鍵詞」代替純長篇閱讀感想",
+        "容許口頭語音播報或模型示範展示科學與人文理解深度",
+        "配合色彩心智圖整理寫作與專題脈絡"
+      ],
+      "pitfallAlerts": [
+        "切勿只用默書及筆試成績判斷讀寫障礙學生的聰明程度或學習潛能。",
+        "多元表達選單仍須提供清晰字體與簡潔排版，避免學生看不懂任務指引。"
+      ]
+    },
+    {
+      "senId": "adhd",
+      "oftenOverlookedStrengths": ["kinesthetic", "interpersonal", "naturalist"],
+      "discoveryGuidance": "ADHD 學生於高互動、有真實目的與節奏快的任務中表現耀眼，常見強項包括即時應變、熱誠帶動氣氛與生活觀察。",
+      "expressionIdeas": [
+        "選擇題包含「生活搵例子」「發明記憶動作暗號」等短周期活動",
+        "安排雙人互考小老師或角色演出，讓精力轉化為正向投入",
+        "容許 2 分鐘短節拍音頻口訣創作"
+      ],
+      "pitfallAlerts": [
+        "選單任務格數宜精簡（初小建議 2×2 四宮格），避免選項太多造成決策癱瘓或拖延。"
+      ]
+    },
+    {
+      "senId": "asd",
+      "oftenOverlookedStrengths": ["logical", "spatial", "naturalist"],
+      "discoveryGuidance": "不少自閉症學生具備驚人的視覺記憶、細節觀察、規則分類與專注深挖特定興趣的能力，常是團隊中的「資料庫」。",
+      "expressionIdeas": [
+        "提供「雙欄比較表」「特徴分類觀察卡」或圖解資訊海報選項",
+        "容許單獨進行「內省策略日記」或深度專題細節整理，毋須強制每項都做群組演戲",
+        "善用其個人興趣（如交通／天文／動物）作為作業切入素材"
+      ],
+      "pitfallAlerts": [
+        "切勿硬性規定學生必須挑選涉及肢體接觸、過大聲響或即興公開表演的選項；保留可預測的獨立表達格。"
+      ]
+    },
+    {
+      "senId": "sli",
+      "oftenOverlookedStrengths": ["spatial", "kinesthetic", "logical"],
+      "discoveryGuidance": "言語障礙學生在非語文渠道常展現清楚邏輯與創意，能透過繪圖、擺放模型及順序分類表達細膩想法。",
+      "expressionIdeas": [
+        "優先提供「連環圖」「實物模型示範」與「3 步箭咀流程圖」等低語言門檻選項",
+        "如選口頭播報，搭配句型啟動框及 5 秒等待時間減低焦慮"
+      ],
+      "pitfallAlerts": [
+        "不可要求無詞彙支援的即興長篇演說作為唯一表達方式。"
+      ]
+    },
+    {
+      "senId": "idd",
+      "oftenOverlookedStrengths": ["kinesthetic", "musical", "interpersonal"],
+      "discoveryGuidance": "智力發展障礙學生在具體生活操作、重複節奏韻律及真誠友善的人際互動中，往往能建立穩定自信與歸屬感。",
+      "expressionIdeas": [
+        "「舊歌新詞拍手唸」「實物生活搵例子」與簡單雙人互助遊戲",
+        "配合真實圖片或相片選擇題，確保每個小任務均可成功完成"
+      ],
+      "pitfallAlerts": [
+        "任務說明須簡明直白、一次只包含 1–2 個具體動作，避免抽象隱喻指令。"
+      ]
+    },
+    {
+      "senId": "hi",
+      "oftenOverlookedStrengths": ["spatial", "kinesthetic", "logical"],
+      "discoveryGuidance": "聽障學生對視覺細節、空間布局、手勢動作及圖文邏輯往往格外敏銳。",
+      "expressionIdeas": [
+        "優先提供圖解海報、心智圖、表格分類、文字創作與動作示範選項",
+        "若進行影片或播客任務，確保配字幕或轉為圖文簡報"
+      ],
+      "pitfallAlerts": [
+        "避免把純聽覺節奏辨識或無字幕音頻創作列為唯一必做格。"
+      ]
+    },
+    {
+      "senId": "vi",
+      "oftenOverlookedStrengths": ["musical", "linguistic", "intrapersonal"],
+      "discoveryGuidance": "視障學生通常發展出極佳的聽覺辨識、語文口述記憶、節奏感及細膩內省思考力。",
+      "expressionIdeas": [
+        "語音小記者播報、口訣歌詞創作、觸覺實物模型講解與學習心情口述日記",
+        "提供放大高對比或兼容讀屏軟件／點字的電子版選單卡"
+      ],
+      "pitfallAlerts": [
+        "切勿在沒有觸覺或口述替代方案下要求純視覺漫畫／色彩配對表達。",
+        "點字生使用電腦輸入中文時，須留意相關法定例外（「顯示相關字詞」功能）。"
+      ]
+    },
+    {
+      "senId": "pd",
+      "oftenOverlookedStrengths": ["linguistic", "logical", "intrapersonal"],
+      "discoveryGuidance": "肢障學生受限於動作輸出，但語文表達、邏輯分析、策略策劃與反思智能完全不受限制。",
+      "expressionIdeas": [
+        "60 秒口頭播報、設計「捉蟲」邏輯陷阱題、個人立場反思卡或電子心智圖",
+        "安排平等的策劃／口頭指揮角色參與小組模型任務"
+      ],
+      "pitfallAlerts": [
+        "絕不可強迫選做精細剪貼、快速手寫或劇烈肢體律動選項；應善用鍵盤／語音等輔助工具。"
+      ]
+    },
+    {
+      "senId": "mi",
+      "oftenOverlookedStrengths": ["intrapersonal", "musical", "spatial"],
+      "discoveryGuidance": "精神／情緒支援學生在安全、自主與低評價壓力下，常展現深刻的同理內省、藝術感受力與創意。",
+      "expressionIdeas": [
+        "給予明確自主選擇權：如「靜態心智圖」「學習心情小日記」或「低壓配樂聯想」",
+        "容許私下交予老師審閱，毋須強制面向全班公開發表"
+      ],
+      "pitfallAlerts": [
+        "避免突如其來的高壓當眾演出或具嚴格競爭倒數的作業要求。"
+      ]
+    },
+    {
+      "senId": "2e",
+      "oftenOverlookedStrengths": ["logical", "spatial", "naturalist"],
+      "discoveryGuidance": "雙重特殊資優學生往往在 1–2 項智能領域表現遠超同齡，但同時在另一項輸出渠道（如書寫或社交執行）感到吃力。",
+      "expressionIdeas": [
+        "開放高階跨智能選項：如「設計捉蟲陷阱題＋口述原理」或「社區問題改良提案」",
+        "鼓勵結合優勢智能與弱項鷹架（例如用邏輯表／漫畫帶動文字寫作）"
+      ],
+      "pitfallAlerts": [
+        "切勿因弱項欠佳而只派發基礎重複練習，壓抑其優勢智能的深度發揮。",
+        "提醒：雙重特殊資優並非獨立官方 SEN 分類，正式評估調適須按學生的並存 SEN 類別辦理。"
+      ]
+    }
+  ]
+}

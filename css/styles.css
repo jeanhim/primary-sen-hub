@@ -269,9 +269,12 @@ html[data-theme="high-contrast"] .site-header {
 }
 .role-pill-group {
   display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+  min-width: 0;
   background: var(--bg-subtle);
   padding: 3px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   border: 1px solid var(--border-color);
   gap: 2px;
 }
@@ -288,6 +291,12 @@ html[data-theme="high-contrast"] .site-header {
   cursor: pointer;
   transition: all var(--transition-fast);
   white-space: nowrap;
+}
+.tool-form-panel .role-pill {
+  white-space: normal;
+  text-align: center;
+  min-width: 0;
+  flex: 1 1 140px;
 }
 .role-pill:hover { color: var(--text-main); }
 .role-pill[aria-pressed="true"] {
@@ -1750,8 +1759,14 @@ html[data-theme="high-contrast"] .iceberg-underwater h4 {
 .builder-layout {
   display: grid;
   gap: 1.5rem;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
+  min-width: 0;
+  max-width: 100%;
+}
+.preview-sticky {
+  min-width: 0;
+  max-width: 100%;
 }
 @media (min-width: 1024px) {
   .builder-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
@@ -3794,4 +3809,432 @@ html[data-theme="high-contrast"] .zpd-level-badge {
   background: #1A1A00;
   color: #FFE600;
   border-color: #FFE600;
+}
+
+/* =========================================================
+   Multisensory (OG-VAKT), Multiple Intelligences (MI) &
+   Cooperative Learning (J&J / Kagan) Styles
+   WCAG 2.1 AA · Teacher Green / Ivory / High Contrast Ready
+   ========================================================= */
+
+/* 3-Segment Inner Panel Switcher (#teacher/vark hub) */
+.inner-panel-bar {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.45rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.45rem;
+  min-width: 0;
+  max-width: 100%;
+}
+@media (min-width: 768px) {
+  .inner-panel-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.inner-panel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 46px;
+  padding: 0.5rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  background: var(--bg-subtle);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-align: center;
+  min-width: 0;
+}
+.inner-panel-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.inner-panel-btn[aria-selected="true"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-contrast);
+  box-shadow: var(--shadow-xs);
+}
+
+/* OG-VAKT 4-Sense Grid inside drill cards */
+.og-vakt-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.45rem;
+}
+@media (min-width: 560px) {
+  .og-vakt-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.og-vakt-cell {
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--border-color);
+  background: var(--bg-subtle);
+  min-width: 0;
+}
+.og-vakt-cell p {
+  margin: 0.2rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--text-body);
+}
+.og-vakt-tag {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 0.1rem 0.42rem;
+  border-radius: var(--radius-pill);
+}
+.og-vakt-v { border-left: 3px solid #0277BD; }
+.og-vakt-v .og-vakt-tag { background: #E0F2FE; color: #075985; }
+.og-vakt-a { border-left: 3px solid #4F46E5; }
+.og-vakt-a .og-vakt-tag { background: #E0E7FF; color: #3730A3; }
+.og-vakt-k { border-left: 3px solid #B45309; }
+.og-vakt-k .og-vakt-tag { background: #FEF3C7; color: #92400E; }
+.og-vakt-t { border-left: 3px solid #0F766E; }
+.og-vakt-t .og-vakt-tag { background: #CCFBF1; color: #115E59; }
+html[data-theme="high-contrast"] .og-vakt-cell {
+  background: #141400;
+  border-color: #FFE600;
+}
+html[data-theme="high-contrast"] .og-vakt-tag {
+  background: #FFE600;
+  color: #000000;
+}
+
+/* MI Pills, Task Picker & Choice Board Preview */
+.mi-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--mi-tint, var(--primary-tint));
+  color: var(--mi-color, var(--primary));
+  border: 1px solid var(--mi-border, var(--primary-border));
+  white-space: nowrap;
+}
+.mi-pill .icon-svg { width: 13px; height: 13px; }
+html[data-theme="high-contrast"] .mi-pill {
+  background: #1A1A00;
+  color: #FFE600;
+  border-color: #FFE600;
+}
+
+.mi-prompt-picker {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.45rem;
+  max-height: 280px;
+  overflow-y: auto;
+  padding-right: 0.2rem;
+}
+@media (min-width: 640px) {
+  .mi-prompt-picker {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.mi-prompt-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.55rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  min-height: 44px;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+.mi-prompt-option:hover:not(:disabled) {
+  border-color: var(--primary);
+}
+.mi-prompt-option.is-picked {
+  border-color: var(--primary);
+  background: var(--primary-tint);
+}
+.mi-prompt-option:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.mi-slot-editors {
+  display: grid;
+  gap: 0.55rem;
+}
+.mi-slot-editor {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem;
+}
+
+.mi-sheet-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 2px solid var(--sheet-accent, #15803D);
+  margin-bottom: 0.75rem;
+}
+.mi-sheet-rule {
+  background: #F0FDF4;
+  border: 1px solid #86EFAC;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.75rem;
+  font-size: 0.9rem;
+  color: #166534;
+  margin-bottom: 0.85rem;
+}
+.mi-choice-grid {
+  display: grid;
+  gap: 0.7rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 560px) {
+  .mi-choice-grid.grid-2x2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mi-choice-grid.grid-3x2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1120px) {
+  .mi-choice-grid.grid-3x2 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.mi-choice-tile {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--mi-border, #86EFAC);
+  background: var(--mi-tint, #F0FDF4);
+  color: #0F172A;
+  min-height: 150px;
+}
+.mi-choice-tile.is-empty {
+  border-style: dashed;
+  border-color: #CBD5E1;
+  background: #F8FAFC;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.mi-choice-tile-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.45rem;
+}
+.mi-tile-num {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #475569;
+}
+.mi-choice-title {
+  margin: 0 0 0.3rem;
+  font-size: 0.96rem;
+  color: #0F172A;
+}
+.mi-choice-desc {
+  margin: 0 0 0.65rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #1E293B;
+  flex: 1;
+}
+.mi-choice-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--mi-color, #15803D);
+  padding-top: 0.4rem;
+  border-top: 1px dashed var(--mi-border, #86EFAC);
+}
+.mi-checkbox-box {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--mi-color, #15803D);
+  border-radius: 4px;
+  background: #FFFFFF;
+}
+
+/* Johnson & Johnson 5 Elements Checker */
+.jj-progress-track {
+  height: 10px;
+  background: var(--bg-subtle);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+.jj-progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: var(--radius-pill);
+  transition: width 220ms ease;
+}
+.jj-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+@media (min-width: 768px) {
+  .jj-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.jj-repair-card {
+  background: var(--badge-exempt-bg);
+  color: var(--badge-exempt-text);
+  border: 1px solid var(--badge-exempt-border);
+  border-left: 4px solid var(--badge-exempt-text);
+  border-radius: var(--radius-md);
+  padding: 0.8rem 0.95rem;
+}
+.jj-repair-card.is-complete {
+  background: var(--badge-std-bg);
+  color: var(--badge-std-text);
+  border-color: var(--badge-std-border);
+  border-left-color: var(--badge-std-text);
+}
+html[data-theme="high-contrast"] .jj-repair-card {
+  background: #1A1A00;
+  color: #FFE600;
+  border-color: #FFE600;
+}
+
+/* Cooperative Learning 4-Up Cuttable Role Desk Cards */
+.coop-roles-sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+  min-width: 0;
+  max-width: 100%;
+}
+@media (min-width: 560px) {
+  .coop-roles-sheet {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.coop-role-card {
+  background: var(--role-tint, #F0FDF4);
+  border: 2px dashed var(--role-color, #15803D);
+  border-top: 5px solid var(--role-color, #15803D);
+  border-radius: var(--radius-md);
+  padding: 0.85rem;
+  color: #0F172A;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.coop-role-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+}
+.coop-role-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: #FFFFFF;
+  color: var(--role-color, #15803D);
+  border: 1.5px solid var(--role-color, #15803D);
+  flex: 0 0 auto;
+}
+.coop-role-head h4 {
+  font-size: 1rem;
+  color: var(--role-color, #15803D);
+}
+.coop-role-sub {
+  font-size: 0.74rem;
+  color: #475569;
+}
+.coop-role-fit {
+  margin: 0;
+  font-size: 0.79rem;
+  color: #334155;
+  background: rgba(255, 255, 255, 0.72);
+  padding: 0.28rem 0.5rem;
+  border-radius: 6px;
+}
+.coop-role-duties {
+  font-size: 0.83rem;
+}
+.coop-role-duties ol {
+  margin: 0.2rem 0 0;
+  padding-left: 1.2rem;
+}
+.coop-role-stems {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+  min-width: 0;
+}
+.coop-stem-bubble {
+  background: #FFFFFF;
+  border: 1px solid var(--role-color, #15803D);
+  border-radius: 10px;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #0F172A;
+  line-height: 1.4;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+@media screen {
+  html[data-theme="high-contrast"] .coop-role-card {
+    background: #0D0D0D;
+    border-color: #FFE600;
+    color: #FFFFFF;
+  }
+  html[data-theme="high-contrast"] .coop-role-head h4,
+  html[data-theme="high-contrast"] .coop-role-icon {
+    color: #FFE600;
+    background: #1A1A00;
+    border-color: #FFE600;
+  }
+  html[data-theme="high-contrast"] .coop-role-sub,
+  html[data-theme="high-contrast"] .coop-role-fit {
+    color: #FFFFFF;
+    background: #1A1A1A;
+  }
+  html[data-theme="high-contrast"] .coop-stem-bubble {
+    background: #1A1A00;
+    border-color: #FFE600;
+    color: #FFE600;
+  }
 }

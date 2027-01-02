@@ -1,0 +1,390 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2027-01",
+  "complianceNotice": "本合作學習（Johnson & Johnson／Kagan）實戰資料庫僅供教師備課、共融小組設計與角色桌卡製作參考，嚴守零學生個人資料（Zero PII）原則，所有輸入僅於本機瀏覽器記憶體運算，絕不上傳或寫入 localStorage。",
+  "pedagogyNote": {
+    "title": "合作學習核心：以「積極互賴」與「個人問責」讓每位孩子真正參與",
+    "body": "傳統自由分組容易出現「能者全包、弱者旁觀」的假合作。根據 Johnson & Johnson 五大要素與 Kagan 結構化策略，當每個組員都持有不可或缺的小任務（積極互賴），且每個人皆有被隨機抽查或交出個人證據的機會（個人問責），合作學習便能成為香港小學推動同儕互助、共融課堂及專題研習最強大的支援引擎。"
+  },
+  "jjElements": [
+    {
+      "id": "positive_interdependence",
+      "order": 1,
+      "code": "P",
+      "nameZh": "積極互賴（Positive Interdependence）",
+      "nameEn": "Positive Interdependence",
+      "checkPrompt": "任務是否設計成「缺一不可」，需要每位組員提供一部分資料或角色才可完成？",
+      "whyItMatters": "消除「一個人做晒成組份嘢」的現象，令弱項學生與強項學生彼此需要。",
+      "repairTip": "立即改為「分配互補資料／角色」：每人拿一張不同拼圖線索，或規定必須齊集 4 種不同顏色筆跡／角色簽剔才算完成。"
+    },
+    {
+      "id": "individual_accountability",
+      "order": 2,
+      "code": "I",
+      "nameZh": "個人問責（Individual Accountability）",
+      "nameEn": "Individual Accountability",
+      "checkPrompt": "是否確保每位組員在討論後均須交出個人紀錄，或可能被隨機抽中代表小組回應？",
+      "whyItMatters": "防止搭便車（Free-riding）及確保 SEN 學生不被默默跳過。",
+      "repairTip": "使用「隨機抽號（Numbered Heads）」或規定每人落堂前完成 1 條迷你個人退出券（可口述／簡圖代替長文）。"
+    },
+    {
+      "id": "promotive_interaction",
+      "order": 3,
+      "code": "G",
+      "nameZh": "促進式互動（Promotive Interaction）",
+      "nameEn": "Face-to-Face Promotive Interaction",
+      "checkPrompt": "座位安排與時間是否足夠組員真正互相解釋、核對及鼓勵（而非各做各的）？",
+      "whyItMatters": "透過同儕即時示範與白話翻譯，為 ZPD 邊緣學生提供最自然的語言鷹架。",
+      "repairTip": "明確安插 60 秒「先互相檢查第一步」環節，並提醒組員「只給線索，唔幫手抄答案」。"
+    },
+    {
+      "id": "social_skills",
+      "order": 4,
+      "code": "S",
+      "nameZh": "社交與協作技巧（Social Skills）",
+      "nameEn": "Interpersonal & Small-Group Skills",
+      "checkPrompt": "開組前有否預教本堂 1 項具體協作句式（如輪流講、禮貌不同意、邀請安靜同伴）？",
+      "whyItMatters": "ASD、SLI 及初小學生往往並非「不想合作」，而是欠缺具體說話劇本。",
+      "repairTip": "在桌面角色卡印上 2 句粵語提示句（例如：「多謝你嘅諗法，我想補充……」），並只選 1 項技巧即時讚賞。"
+    },
+    {
+      "id": "group_processing",
+      "order": 5,
+      "code": "F",
+      "nameZh": "小組自省（Group Processing）",
+      "nameEn": "Group Processing / Feedback",
+      "checkPrompt": "活動結束前是否預留 1–2 分鐘，讓小組簡單檢視「今日做得最合作的一點」與下次改進？",
+      "whyItMatters": "把隱形的合作經驗變成下一次可複製的正向班級文化。",
+      "repairTip": "用拇指向上／打平／舉手快評：「頭先我哋組有冇每人講過一次？」再用 1 句具體讚賞收結。"
+    }
+  ],
+  "taskContexts": [
+    { "id": "warmup_talk", "labelZh": "破冰與暖身討論" },
+    { "id": "review_drill", "labelZh": "溫習與概念操練" },
+    { "id": "project_inquiry", "labelZh": "專題研習與探究" },
+    { "id": "problem_solving", "labelZh": "協作解難與互評" }
+  ],
+  "kaganStructures": [
+    {
+      "id": "kagan-01",
+      "nameZh": "思考—配對—分享（Think-Pair-Share）",
+      "nameEn": "Think-Pair-Share",
+      "contextIds": ["warmup_talk", "problem_solving"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "3–5 分鐘",
+      "groupSize": "2 人",
+      "senCategoryIds": ["spld", "sli", "adhd", "mi", "hi", "2e"],
+      "steps": [
+        "教師提問後全班先安靜思考 15–30 秒（Think），可畫關鍵詞或打草稿。",
+        "轉身與鄰座同伴各自分享想法 30–60 秒（Pair）。",
+        "教師邀請數對分享「同伴嘅好諗法」（Share），減低個人當眾說錯的壓力。"
+      ],
+      "jjHighlight": "積極互賴（需聽懂對方意見作分享）＋個人問責（每人先獨自構思）。",
+      "senAdaptations": "給 SLI／讀寫困難生在黑板寫句首提示；允許先用白紙寫 1 個詞或指圖卡再配對；提醒面向聽障同伴發言。",
+      "zeroCostTip": "最萬用零準備結構，可取代每次都由同一兩位活躍生舉手包辦回答。"
+    },
+    {
+      "id": "kagan-02",
+      "nameZh": "編號同心（Numbered Heads Together）",
+      "nameEn": "Numbered Heads Together",
+      "contextIds": ["review_drill", "problem_solving"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "5–8 分鐘",
+      "groupSize": "4 人",
+      "senCategoryIds": ["adhd", "spld", "idd", "mi", "2e"],
+      "steps": [
+        "每組 4 人分別編號 1–4 號；老師出題後每人先自己寫下初步答案。",
+        "喊「頭埋埋！」（Heads Together），4 人核對並確保組內每個人都明白點樣解釋。",
+        "老師隨機叫一個號碼（如「請 3 號站起來／舉白板！」），代表小組回答。"
+      ],
+      "jjHighlight": "強生必須真正教懂弱生（積極互賴），因為任何編號都可能被抽中（個人問責）。",
+      "senAdaptations": "可彈性讓緊張的學生「舉白板或跟拍檔一齊答」；提醒強生「要講到 1–4 號都識，唔係幫佢抄」。",
+      "zeroCostTip": "直接按座位固定 1–4 號貼紙或桌角編號，毋須每次重新編組。"
+    },
+    {
+      "id": "kagan-03",
+      "nameZh": "雙人輪流接力（RallyRobin）",
+      "nameEn": "RallyRobin",
+      "contextIds": ["warmup_talk", "review_drill"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "2–3 分鐘",
+      "groupSize": "2 人",
+      "senCategoryIds": ["adhd", "sli", "idd", "hi"],
+      "steps": [
+        "老師給出開放列舉題（如「講出香港常見交通工具／可用『光』字的詞語」）。",
+        "A 同學講 1 個、B 同學講 1 個，如打乒乓波般來回輪流直到時間結束。",
+        "老師喊停後，雙方互相擊掌或點頭說一聲「多謝」。"
+      ],
+      "jjHighlight": "每人發言機會絕對均等（50/50），即時防範強勢同學壟斷對話。",
+      "senAdaptations": "若卡關可容許「求救 1 次」或翻看詞庫卡；改用無聲「手勢輪流」或「紙筆輪流寫」照顧語障及聽障生。",
+      "zeroCostTip": "零器材、節奏明快，最適合下午堂幫 ADHD 與全班喚醒專注力。"
+    },
+    {
+      "id": "kagan-04",
+      "nameZh": "四人輪流發言（RoundRobin）",
+      "nameEn": "RoundRobin",
+      "contextIds": ["warmup_talk", "project_inquiry"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "4–6 分鐘",
+      "groupSize": "4 人",
+      "senCategoryIds": ["asd", "sli", "mi", "hi", "idd"],
+      "steps": [
+        "指定由幾號開始，按順時針方向每人輪流發言 1 次（每輪約 20–30 秒）。",
+        "未輪到的同學專心傾聽，可輕輕點頭但不可搶話插嘴。",
+        "全部 4 人完成後，才進入自由統合或共同票選步驟。"
+      ],
+      "jjHighlight": "高度可預測的發言順序，同時建立輪候禮儀與個人參與問責。",
+      "senAdaptations": "每位給 1 塊「發言棒／橡皮」遞交給下一位，讓 ASD 與聽障生清楚看清目前誰在說話；容許「先 Skip 到最後再講」。",
+      "zeroCostTip": "在桌上畫順時針箭咀或直接傳遞一支原子筆當發言棒。"
+    },
+    {
+      "id": "kagan-05",
+      "nameZh": "拼圖專家組（Jigsaw）",
+      "nameEn": "Jigsaw",
+      "contextIds": ["project_inquiry"],
+      "grades": ["P4-P6"],
+      "duration": "20–35 分鐘",
+      "groupSize": "4 人（原組＋專家組）",
+      "senCategoryIds": ["spld", "2e", "pd", "asd", "hi"],
+      "steps": [
+        "將專題內容拆成 4 份獨立短料（A/B/C/D），原組每人領取 1 份。",
+        "持有相同代號的同學短暫組成「專家組」，一齊讀懂重點並寫下 2–3 個要點。",
+        "專家返回原組，輪流向組員講解自己負責的一塊拼圖。",
+        "原組集齊 4 份重點完成整體海報／簡報，最後個人完成簡短小測或退出券。"
+      ],
+      "jjHighlight": "最高強度的資源積極互賴：缺少任何一位組員，整組都無法取得完整資訊。",
+      "senAdaptations": "為讀寫弱生提供放大字體、錄音或圖文版短料，並派予適合其強項的區塊；轉組前預告 1 分鐘及畫出清楚動線照顧 ASD 與肢障生。",
+      "zeroCostTip": "直接將原本一份 4 段課文剪開分發給 4 位同學即可。"
+    },
+    {
+      "id": "kagan-06",
+      "nameZh": "互問互考換卡（Quiz-Quiz-Trade）",
+      "nameEn": "Quiz-Quiz-Trade",
+      "contextIds": ["review_drill"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "6–10 分鐘",
+      "groupSize": "全班走動配對",
+      "senCategoryIds": ["adhd", "spld", "idd", "sli"],
+      "steps": [
+        "每人手持 1 張「正面題目／背面答案」溫習卡，起立舉手找一位同伴配對。",
+        "A 問 B 題目（可給 1 個提示），B 答完獲具體讚賞；再交換角色 B 問 A。",
+        "雙方交換彼此手上的卡，舉手再找下一位新同伴重複。"
+      ],
+      "jjHighlight": "每位學生同時是發問者（教師）與答題者，高密度練習零旁觀。",
+      "senAdaptations": "提醒全班用「輕聲書院聲量」避免 ASD 聽覺過載；行動不便者（PD）可定點坐好，由同學主動上前配對；允許讀出拼音或提示詞。",
+      "zeroCostTip": "讓學生親自用廢紙條在堂上寫好自己剛學會的 1 條問題連答案。"
+    },
+    {
+      "id": "kagan-07",
+      "nameZh": "齊亮白板互核（Showdown）",
+      "nameEn": "Showdown",
+      "contextIds": ["review_drill", "problem_solving"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "5–8 分鐘",
+      "groupSize": "4 人",
+      "senCategoryIds": ["adhd", "spld", "mi", "hi", "2e"],
+      "steps": [
+        "輪流擔任「小隊長」翻開 1 張題目卡讀出，組員各自在迷你白板／紙上暗地寫答案（反蓋）。",
+        "確認 4 人完成後，小隊長喊「3-2-1，Showdown（亮牌）！」一齊翻開。",
+        "大家比對答案；若有不同即一起溫和討論原因，互相恭喜答對並把小隊長交給下一位。"
+      ],
+      "jjHighlight": "先獨立作答（個人問責），後組內互校（積極互賴＋即時回饋）。",
+      "senAdaptations": "容許讀寫困難生用「寫英文字母 A/B/C 或簡單數值」回應；無須全班公開分數，保護焦慮生自尊。",
+      "zeroCostTip": "把 A4 廢紙套入透明膠袋配白板筆即可替代迷你白板。"
+    },
+    {
+      "id": "kagan-08",
+      "nameZh": "內外圓輪流傾（Inside-Outside Circle）",
+      "nameEn": "Inside-Outside Circle",
+      "contextIds": ["warmup_talk", "review_drill"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "6–8 分鐘",
+      "groupSize": "全班雙圓配對",
+      "senCategoryIds": ["adhd", "sli", "idd", "mi"],
+      "steps": [
+        "半數學生站／坐成內圈面向外，另一半成外圈面向內，形成一對一面對面。",
+        "按老師問題各說 30 秒，完成後內圈或外圈依口令順時針移動兩步換新拍檔。"
+      ],
+      "jjHighlight": "短時間接觸多名同學，讓害羞或 SLI 學生在同一題反覆熟練表達句型。",
+      "senAdaptations": "課室較擠迫時改用「左右兩排對坐，只移最邊一位」避免混亂；把輪椅座位固定於內圈，由外圈同學移動。",
+      "zeroCostTip": "配合老師拍手兩下作轉位暗號，節奏清爽容易收心。"
+    },
+    {
+      "id": "kagan-09",
+      "nameZh": "起立舉手配對（StandUp-HandUp-PairUp）",
+      "nameEn": "StandUp-HandUp-PairUp",
+      "contextIds": ["warmup_talk", "review_drill"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "3–5 分鐘",
+      "groupSize": "2 人（流動）",
+      "senCategoryIds": ["adhd", "mi", "idd", "2e"],
+      "steps": [
+        "老師喊口令，學生起立並單手舉高（表示自己正在尋找同伴）。",
+        "找到另一位舉手同伴後輕拍手背（或隔空擊掌）並放下手，完成討論。",
+        "未找到同伴的學生保持舉手，方便老師即時看見並配對，絕無學生落單。"
+      ],
+      "jjHighlight": "透明配對機制保障「無人被排擠」，順道提供 30 秒結構化身體活動重置專注力。",
+      "senAdaptations": "對觸覺／意外碰撞敏感（ASD）可約定「眼神點頭微笑」替代拍手；提供「靜音配對」守則與清楚返回座位倒數。",
+      "zeroCostTip": "純動作口令，適合任何堂數作為中場腦力切換。"
+    },
+    {
+      "id": "kagan-10",
+      "nameZh": "抽牌分工答題（Fan-N-Pick）",
+      "nameEn": "Fan-N-Pick",
+      "contextIds": ["review_drill", "problem_solving"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "8–12 分鐘",
+      "groupSize": "4 人",
+      "senCategoryIds": ["spld", "asd", "adhd", "sli", "idd"],
+      "steps": [
+        "1 號把題目卡展開像扇子般（Fan）請 2 號抽一張。",
+        "2 號大聲讀出題目並確認字詞（Pick & Read）。",
+        "3 號思考並回答題目（Answer）；4 號給予具體讚賞或溫和提示（Praise/Coach）。",
+        "完成一題後，4 個角色順時針輪轉，確保人人輪流經歷四種職能。"
+      ],
+      "jjHighlight": "將「讀題、答題、讚賞／提示」明確拆開，實現極清晰的結構化積極互賴。",
+      "senAdaptations": "2 號代讀正好替讀寫困難生（SpLD）解除解碼障礙；印好 4 號讚賞句式卡（如「我欣賞你試過搵關鍵詞」），支援 ASD／SLI 社交技巧。",
+      "zeroCostTip": "用 4 張舊便利貼貼在桌面順時針標示 1–4 號角色。"
+    },
+    {
+      "id": "kagan-11",
+      "nameZh": "接力紙筆共寫（RoundTable）",
+      "nameEn": "RoundTable",
+      "contextIds": ["warmup_talk", "project_inquiry", "problem_solving"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "5–8 分鐘",
+      "groupSize": "4 人",
+      "senCategoryIds": ["hi", "asd", "spld", "2e", "pd"],
+      "steps": [
+        "每組共用 1 張大紙及每人 1 支不同顏色的筆。",
+        "按順序每人寫（或畫）1 個想法／步驟後立即將紙遞給下一位。",
+        "若同學卡關，組員可輕聲提供 1 個關鍵詞提示，直至紙上充滿四種顏色的貢獻。"
+      ],
+      "jjHighlight": "視覺化「個人問責」——一張紙上必須同時出現 4 種筆跡顏色，杜絕能者包辦。",
+      "senAdaptations": "容許讀寫困難生或肢障生用「簡單畫圖、貼圖卡或口述由同學代筆並標註自己顏色記號」；對聽障生極為友善。",
+      "zeroCostTip": "一張 A4 廢紙背面配四支常用原子筆（藍／黑／紅／綠）即可實施。"
+    },
+    {
+      "id": "kagan-12",
+      "nameZh": "限時雙人分享（Timed Pair Share）",
+      "nameEn": "Timed Pair Share",
+      "contextIds": ["warmup_talk", "project_inquiry"],
+      "grades": ["P1-P3", "P4-P6"],
+      "duration": "4–5 分鐘",
+      "groupSize": "2 人",
+      "senCategoryIds": ["asd", "sli", "adhd", "mi", "hi"],
+      "steps": [
+        "設定倒數計時（如每人 45 秒）：先由 A 單獨講述，B 專心傾聽不插嘴。",
+        "響鈴後 B 用 1 句話感謝及複述剛才聽到的重點（如「我聽到你最鍾意……」）。",
+        "交換角色由 B 講述 45 秒，A 專心傾聽並複述。"
+      ],
+      "jjHighlight": "同時訓練「積極傾聽」與「完整表達」，讓平時容易被插嘴或語速較慢的學生擁有專屬時間。",
+      "senAdaptations": "使用視覺倒數計時器取代突然響亮的鬧鐘聲（防 ASD 嚇親）；給 SLI 學生預備一句回應句架降低複述壓力。",
+      "zeroCostTip": "直接用教師電腦投影免費無聲倒數條配合輕柔拍手提示換人。"
+    }
+  ],
+  "inclusiveRoles": [
+    {
+      "id": "role-timer",
+      "nameZh": "計時與節奏員",
+      "icon": "clock",
+      "themeColor": "#0277BD",
+      "tintBg": "#F0F9FF",
+      "suitableFor": "ADHD／執行功能待訓練生（透過看錶保持參與焦點）",
+      "duties": [
+        "留意黑板或計時器的剩餘時間。",
+        "在「一半時間」與「最後 1 分鐘」溫和提醒組員。",
+        "協助大家保持輕聲，準時收尾。"
+      ],
+      "cantoneseStems": [
+        "「仲有 2 分鐘咋，我哋不如先檢查第 2 步？」",
+        "「時間差不多到，麻煩準備收尾啦！」"
+      ]
+    },
+    {
+      "id": "role-materials",
+      "nameZh": "材料與整理員",
+      "icon": "clipboard",
+      "themeColor": "#B45309",
+      "tintBg": "#FFFBEB",
+      "suitableFor": "動覺型／ADHD／智力發展障礙生（賦予具體有條理動作任務）",
+      "duties": [
+        "負責領取及平均派發本組所需工作紙或教具。",
+        "活動期間提醒大家小心共用器材。",
+        "落堂前檢查數量並整齊交回指定位置。"
+      ],
+      "cantoneseStems": [
+        "「呢張係你嗰份，唔夠文具可以同我講。」",
+        "「好啦，大家將教具放返中間，等我幫手收齊！」"
+      ]
+    },
+    {
+      "id": "role-recorder",
+      "nameZh": "重點記錄員（圖文皆可）",
+      "icon": "edit",
+      "themeColor": "#0F766E",
+      "tintBg": "#F0FDFA",
+      "suitableFor": "讀寫強／自閉症視覺整理強／聽障生（也可配圖示記錄減抄寫）",
+      "duties": [
+        "把大家討論到的重點記成簡短關鍵詞、表格或小圖。",
+        "寫完後向組員讀出或給大家看一眼確認有否遺漏。",
+        "可用不同顏色記號標示每位同學的好點子。"
+      ],
+      "cantoneseStems": [
+        "「我寫低咗呢三個重點，睇吓啱唔啱大家意思？」",
+        "「可唔可以講慢少少一個詞，等我記實佢？」"
+      ]
+    },
+    {
+      "id": "role-checker",
+      "nameZh": "品質核對員",
+      "icon": "check-circle",
+      "themeColor": "#4F46E5",
+      "tintBg": "#EEF2FF",
+      "suitableFor": "邏輯強／ASD 細節敏銳／2E 學生（將糾錯強項化為團隊幫助）",
+      "duties": [
+        "對照老師的成功標準清單，逐項打剔核對。",
+        "留意有否漏寫標題、單位或每位組員的貢獻。",
+        "用溫和語氣提醒組員修正小地方。"
+      ],
+      "cantoneseStems": [
+        "「好叻呀完成咗！不如一齊再核對最後一項準則？」",
+        "「我留意到呢度好似漏咗單位，一齊補返就滿分！」"
+      ]
+    },
+    {
+      "id": "role-presenter",
+      "nameZh": "小組匯報員（可雙人拍檔）",
+      "icon": "volume",
+      "themeColor": "#15803D",
+      "tintBg": "#F0FDF4",
+      "suitableFor": "口語強但筆試弱生（SpLD / 2E / PD，展現真正理解深度）",
+      "duties": [
+        "匯報前先向組員確認 1–2 個最想分享的重點。",
+        "代表小組面向全班清晰說出結果（可拿筆記或與拍檔合作）。",
+        "講解組內不同同伴的一項好貢獻。"
+      ],
+      "cantoneseStems": [
+        "「大家好，我哋組搵到兩個重點，分別係……」",
+        "「多謝我哋組員一齊合作，有冇同學想補充或發問？」"
+      ]
+    },
+    {
+      "id": "role-encourager",
+      "nameZh": "正向鼓勵與輪候員",
+      "icon": "heart-handshake",
+      "themeColor": "#DB2777",
+      "tintBg": "#FDF2F8",
+      "suitableFor": "人際智能強／內向生借句架練習社交／班級共融小領袖",
+      "duties": [
+        "留意有冇組員仲未發言，溫和邀請對方講一句。",
+        "有人嘗試或答對時，給予一句具體讚賞。",
+        "當大家意見不同時，提醒「輪流講、互相尊重」。"
+      ],
+      "cantoneseStems": [
+        "「多謝你提出呢個諗法，不如聽埋下一位同學點睇？」",
+        "「我好欣賞你願意試一次，頭先嗰句講得好清楚！」"
+      ]
+    }
+  ]
+}

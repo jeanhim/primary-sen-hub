@@ -102,13 +102,17 @@ export function renderHomeView(container, ctx) {
         </div>
       </div>
       <div class="grid-3">
+        <a href="#teacher/coop" class="tool-mini-card">
+          <strong>${getIconSvg('users')} 合作學習與共融小組（Kagan / J&amp;J）</strong>
+          <span>五大要素檢核、12 種結構化合作策略及 A4 一頁 4 張粵語角色桌卡。</span>
+        </a>
+        <a href="#teacher/vark" class="tool-mini-card">
+          <strong>${getIconSvg('eye')} 多感官 (VARK/OG) 與多元智能</strong>
+          <span>12 項觀察快測、16 項 OG 四感官語文操練及 8 大智能 A4 作業選單生成器。</span>
+        </a>
         <a href="#teacher/zpd" class="tool-mini-card">
           <strong>${getIconSvg('mountain')} ZPD 近側發展區鷹架設計</strong>
           <span>3 區間定位器、5 級提示撤架階梯與 32 項 GRR 策略，匯出 Zero-PII A4 設計單。</span>
-        </a>
-        <a href="#teacher/vark" class="tool-mini-card">
-          <strong>${getIconSvg('eye')} VARK 多感官課堂支援（含觀察快測）</strong>
-          <span>12 項課堂觀察快測、10 類 SEN/2E 避坑對照與 32 項策略，即時生成 A4 多感官備課單。</span>
         </a>
         <a href="#teacher/activities" class="tool-mini-card">
           <strong>${getIconSvg('trophy')} 非學術與全校活動共融（5 大場景）</strong>

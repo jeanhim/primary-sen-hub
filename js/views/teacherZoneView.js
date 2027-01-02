@@ -10,8 +10,9 @@
 import { escapeHtml, escapeAttr, getIconSvg, renderAccommodationBadge, renderComplianceAlerts } from '../utils.js';
 import { renderPaperChecklist, renderProratedCalculator } from '../tools/assessmentTools.js';
 import { renderSubjectDifferentiation } from '../tools/subjectDifferentiation.js';
-import { renderVarkClassroom } from '../tools/varkClassroom.js';
+import { renderMultisensoryMiHub } from '../tools/multisensoryMi.js';
 import { renderZpdScaffolding } from '../tools/zpdScaffolding.js';
+import { renderCooperativeLearning } from '../tools/cooperativeLearning.js';
 import { renderDictationBuilder } from '../tools/dictationBuilder.js';
 import { renderInclusiveActivities } from '../tools/inclusiveActivities.js';
 import { renderClassroomCrisisCards } from '../tools/classroomCrisisCards.js';
@@ -24,8 +25,9 @@ const AXES = [
     icon: 'layers',
     tabs: [
       { id: 'subject', label: '學科分層調適 (5 科)', icon: 'book-open' },
-      { id: 'vark', label: 'VARK 多感官課堂支援', icon: 'eye' },
+      { id: 'vark', label: '多感官 (VARK/OG) 與多元智能', icon: 'eye' },
       { id: 'zpd', label: 'ZPD 鷹架設計支援', icon: 'mountain' },
+      { id: 'coop', label: '合作學習與共融小組', icon: 'users' },
       { id: 'dictation', label: '默書調適生成器', icon: 'edit' },
       { id: 'activities', label: '非學術與全校活動共融', icon: 'trophy' }
     ]
@@ -117,9 +119,11 @@ export function renderTeacherZoneView(container, ctx) {
     if (activeTab === 'subject') {
       renderSubjectDifferentiation(body, ctx);
     } else if (activeTab === 'vark') {
-      renderVarkClassroom(body, ctx);
+      renderMultisensoryMiHub(body, ctx);
     } else if (activeTab === 'zpd') {
       renderZpdScaffolding(body, ctx);
+    } else if (activeTab === 'coop') {
+      renderCooperativeLearning(body, ctx);
     } else if (activeTab === 'dictation') {
       renderDictationBuilder(body, ctx);
     } else if (activeTab === 'activities') {
