@@ -207,6 +207,7 @@ export function renderClassroomCrisisCards(container, ctx) {
               <div class="flex-wrap-gap no-print">
                 <button type="button" id="crisis-tts-btn" class="btn btn-outline btn-sm">${getIconSvg('volume')}朗讀應對卡</button>
                 <a href="#tools/iceberg?tag=${escapeAttr(active.relatedIcebergTag)}" class="btn btn-outline btn-sm">${getIconSvg('compass')}冰山水面下反思</a>
+                <a href="#teacher/ef" class="btn btn-outline btn-sm">${getIconSvg('brain')}EF 執行功能策略 →</a>
                 <a href="#tools/calm" class="btn btn-secondary btn-sm">${getIconSvg('heart-handshake')}冷靜計劃卡</a>
               </div>
             </div>

@@ -2,7 +2,7 @@
  * teacherZoneView.js — 教師專業專區（3 大任務主軸兩層精簡切換）
  * Tier 1 Axis Pills:
  *   1. teaching   — 日常教學與活動 (subject, dictation, activities)
- *   2. support    — 行為・溝通與交接 (crisis, communication)
+ *   2. support    — 行為・溝通與交接 (ef, mindset, crisis, communication)
  *   3. assessment — 評估與考務合規 (accommodations, reader, checklist, calculator)
  * Preserves 100% backward compatibility with all existing #teacher/<tab> hash routes.
  */
@@ -17,6 +17,8 @@ import { renderDictationBuilder } from '../tools/dictationBuilder.js';
 import { renderInclusiveActivities } from '../tools/inclusiveActivities.js';
 import { renderClassroomCrisisCards } from '../tools/classroomCrisisCards.js';
 import { renderCommunicationScripts } from '../tools/communicationScripts.js';
+import { renderExecutiveFunctioning } from '../tools/executiveFunctioning.js';
+import { renderGrowthMindset } from '../tools/growthMindset.js';
 
 const AXES = [
   {
@@ -37,6 +39,8 @@ const AXES = [
     label: '行為・溝通與交接',
     icon: 'heart-handshake',
     tabs: [
+      { id: 'ef', label: '執行功能 EF 支援', icon: 'brain' },
+      { id: 'mindset', label: '成長型思維讚賞與抗逆', icon: 'sprout' },
       { id: 'crisis', label: '30 秒突發應對卡＋ABC 表', icon: 'bolt' },
       { id: 'communication', label: '家校面談話術庫 (8 景)', icon: 'message-circle' }
     ]
@@ -128,6 +132,10 @@ export function renderTeacherZoneView(container, ctx) {
       renderDictationBuilder(body, ctx);
     } else if (activeTab === 'activities') {
       renderInclusiveActivities(body, ctx);
+    } else if (activeTab === 'ef') {
+      renderExecutiveFunctioning(body, ctx);
+    } else if (activeTab === 'mindset') {
+      renderGrowthMindset(body, ctx);
     } else if (activeTab === 'crisis') {
       renderClassroomCrisisCards(body, ctx);
     } else if (activeTab === 'communication') {

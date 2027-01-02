@@ -58,7 +58,9 @@ const DATA_FILES = [
   { key: 'varkData', path: './data/vark_strategies.json' },
   { key: 'zpdData', path: './data/zpd_scaffolding.json' },
   { key: 'multisensoryMiData', path: './data/multisensory_mi.json' },
-  { key: 'cooperativeData', path: './data/cooperative_learning.json' }
+  { key: 'cooperativeData', path: './data/cooperative_learning.json' },
+  { key: 'efData', path: './data/executive_functioning.json' },
+  { key: 'mindsetData', path: './data/growth_mindset.json' }
 ];
 
 async function fetchJson(path) {
@@ -200,6 +202,31 @@ export async function loadAllData() {
     coopRoleById.set(rl.id, rl);
   }
 
+  const efDomainById = new Map();
+  for (const dm of store.efData?.domains || []) {
+    efDomainById.set(dm.id, dm);
+  }
+
+  const efSenById = new Map();
+  for (const cw of store.efData?.senCrosswalk || []) {
+    efSenById.set(cw.senId, cw);
+  }
+
+  const efCardById = new Map();
+  for (const cd of store.efData?.deskCardTemplates || []) {
+    efCardById.set(cd.id, cd);
+  }
+
+  const mindsetCategoryById = new Map();
+  for (const mc of store.mindsetData?.praiseCategories || []) {
+    mindsetCategoryById.set(mc.id, mc);
+  }
+
+  const mindsetSenById = new Map();
+  for (const cw of store.mindsetData?.senCrosswalk || []) {
+    mindsetSenById.set(cw.senId, cw);
+  }
+
   return {
     ...store,
     categoryById,
@@ -222,6 +249,11 @@ export async function loadAllData() {
     miSenById,
     kaganById,
     coopRoleById,
+    efDomainById,
+    efSenById,
+    efCardById,
+    mindsetCategoryById,
+    mindsetSenById,
     getSeaLabel(seaCategoryId) {
       if (SEA_CATEGORY_LABELS[seaCategoryId]) return SEA_CATEGORY_LABELS[seaCategoryId];
       if (seaTypeById.has(seaCategoryId)) return seaTypeById.get(seaCategoryId).nameZh;

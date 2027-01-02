@@ -51,7 +51,7 @@ export function renderHomeView(container, ctx) {
         <button type="button" class="role-cta-card role-cta-teacher" id="home-btn-teacher">
           <span class="role-cta-icon">${getIconSvg('teacher')}</span>
           <span class="role-cta-title">我是教師</span>
-          <p class="role-cta-desc">三大任務主軸：日常教學與活動（含 ZPD 鷹架設計、VARK 多感官、5 科分層及體育／視藝／旅行共融）、行為與家校溝通話術庫，以及評估合規工具。</p>
+          <p class="role-cta-desc">三大任務主軸：日常教學與活動（含 ZPD 鷹架、VARK 多感官、合作學習、5 科分層及全校活動共融）、行為・溝通（含執行功能 EF 與成長型思維），以及評估合規工具。</p>
           <span class="role-cta-arrow">進入教師專業專區 ${getIconSvg('arrow-right')}</span>
         </button>
 
@@ -102,6 +102,14 @@ export function renderHomeView(container, ctx) {
         </div>
       </div>
       <div class="grid-3">
+        <a href="#teacher/ef" class="tool-mini-card">
+          <strong>${getIconSvg('brain')} 執行功能 EF 支援（Dawson &amp; Guare / Barkley）</strong>
+          <span>12 項課堂快檢、24 項環境減負與訓練策略，及 4 張可剪裁書桌檢核卡。</span>
+        </a>
+        <a href="#teacher/mindset" class="tool-mini-card">
+          <strong>${getIconSvg('sprout')} 成長型思維讚賞與抗逆（Carol Dweck）</strong>
+          <span>16 組粵語讚賞轉換卡（附朗讀）、8 項微練習，及「仲未 Yet」班級海報／隨身卡。</span>
+        </a>
         <a href="#teacher/coop" class="tool-mini-card">
           <strong>${getIconSvg('users')} 合作學習與共融小組（Kagan / J&amp;J）</strong>
           <span>五大要素檢核、12 種結構化合作策略及 A4 一頁 4 張粵語角色桌卡。</span>

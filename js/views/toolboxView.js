@@ -49,6 +49,8 @@ export function renderToolboxView(container, ctx) {
           <p class="form-hint" style="margin:0.15rem 0 0;">「教師專業專區」已置頂全新三大實戰工具，1 分鐘即開即用。</p>
         </div>
         <div class="flex-wrap-gap">
+          <a href="#teacher/ef" class="btn btn-outline btn-sm">${getIconSvg('brain')}執行功能 EF</a>
+          <a href="#teacher/mindset" class="btn btn-outline btn-sm">${getIconSvg('sprout')}成長型思維</a>
           <a href="#teacher/coop" class="btn btn-outline btn-sm">${getIconSvg('users')}合作學習小組</a>
           <a href="#teacher/vark" class="btn btn-outline btn-sm">${getIconSvg('eye')}多感官與多元智能</a>
           <a href="#teacher/zpd" class="btn btn-outline btn-sm">${getIconSvg('mountain')}ZPD 鷹架設計</a>

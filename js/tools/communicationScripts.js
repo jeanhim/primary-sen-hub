@@ -182,6 +182,7 @@ export function renderCommunicationScripts(container, ctx, mode = 'teacher') {
           <div>
             <h2 style="margin:0;">${escapeHtml(heading)}</h2>
             <p class="form-hint" style="margin:0.2rem 0 0;">${escapeHtml(subheading)}</p>
+            ${isTeacher ? `<div class="mt-1 no-print"><a href="#teacher/mindset" class="btn btn-outline btn-sm">${getIconSvg('sprout')}16 組成長型讚賞轉換卡 →</a></div>` : ''}
           </div>
           <div class="search-input-wrap" style="flex:0 1 280px;">
             ${getIconSvg('search')}

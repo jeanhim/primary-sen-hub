@@ -431,3 +431,81 @@
     border: 2px solid #15803D !important;
   }
 }
+
+@media print {
+  /* Executive Functioning 4-Up Cuttable Desk Checklists (A4 2x2) */
+  body[data-print-mode="ef-cards-4up"] #app-main * { visibility: hidden; }
+  body[data-print-mode="ef-cards-4up"] #ef-cards-sheet,
+  body[data-print-mode="ef-cards-4up"] #ef-cards-sheet * { visibility: visible; }
+  body[data-print-mode="ef-cards-4up"] .print-only-block { display: block !important; }
+  body[data-print-mode="ef-cards-4up"] #ef-cards-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5mm !important;
+  }
+  body[data-print-mode="ef-cards-4up"] .coop-role-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    padding: 5mm !important;
+  }
+
+  /* Executive Functioning A4 Classroom Support Plan */
+  body[data-print-mode="ef-plan-a4"] #app-main * { visibility: hidden; }
+  body[data-print-mode="ef-plan-a4"] #ef-plan-sheet,
+  body[data-print-mode="ef-plan-a4"] #ef-plan-sheet * { visibility: visible; }
+  body[data-print-mode="ef-plan-a4"] #ef-plan-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    padding: 8mm !important;
+    background: #FFFFFF !important;
+    border: 2px solid #15803D !important;
+  }
+
+  /* Growth Mindset Yet Classroom Wall Poster (A4) */
+  body[data-print-mode="mindset-poster-a4"] #app-main * { visibility: hidden; }
+  body[data-print-mode="mindset-poster-a4"] #mindset-poster-sheet,
+  body[data-print-mode="mindset-poster-a4"] #mindset-poster-sheet * { visibility: visible; }
+  body[data-print-mode="mindset-poster-a4"] #mindset-poster-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    padding: 8mm !important;
+    background: #FFFFFF !important;
+    border: 2px solid #15803D !important;
+  }
+  body[data-print-mode="mindset-poster-a4"] .gm-yet-poster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5mm !important;
+  }
+  body[data-print-mode="mindset-poster-a4"] .gm-yet-tile {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Growth Mindset 4-Up Teacher Pocket Praise Cards (A4 2x2) */
+  body[data-print-mode="mindset-cards-4up"] #app-main * { visibility: hidden; }
+  body[data-print-mode="mindset-cards-4up"] #mindset-cards-sheet,
+  body[data-print-mode="mindset-cards-4up"] #mindset-cards-sheet * { visibility: visible; }
+  body[data-print-mode="mindset-cards-4up"] .print-only-block { display: block !important; }
+  body[data-print-mode="mindset-cards-4up"] #mindset-cards-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5mm !important;
+  }
+  body[data-print-mode="mindset-cards-4up"] .coop-role-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    padding: 5mm !important;
+  }
+}

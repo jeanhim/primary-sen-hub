@@ -1,0 +1,404 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2027-01",
+  "complianceNotice": "本執行功能（EF）支援資料庫僅供教師課堂拆解、環境調適與技巧訓練參考，嚴守零學生個人資料（Zero PII）原則，所有觀察快檢及檢核卡輸入均僅於本機瀏覽器記憶體即時運算，絕不上傳或寫入 localStorage。",
+  "pedagogyNote": {
+    "title": "Dawson & Guare／Barkley：把「看不見的大腦執行技巧」外顯化",
+    "body": "香港教育局支援 ADHD 學生校本計劃明確以執行功能理論（EF）為核心依據。學生忘記抄手冊、停筆唔識開工或衝動搶答，很多時並非「懶散」或「頑皮」，而是大腦「總指揮」（工作記憶、抑制控制、計劃組織與情緒調節）正在超負荷。教師應先透過環境調適將時間與步驟外顯化（Externalizing），再配合逐步撤架訓練自主。"
+  },
+  "domains": [
+    {
+      "id": "working_memory",
+      "nameZh": "工作記憶",
+      "nameEn": "Working Memory",
+      "icon": "layers",
+      "themeColor": "#0277BD",
+      "tintBg": "#F0F9FF",
+      "borderColor": "#7DD3FC",
+      "classroomSummary": "在腦中暫存指令、步驟、數字或抄寫內容的能力，一轉念便易「斷線」忘記下一步。",
+      "externalizedSupportTip": "把所有多重指令寫成短清單貼在白板右上角或書桌，避免只靠口頭交代超過 2 步的任務。"
+    },
+    {
+      "id": "inhibition",
+      "nameZh": "抑制控制",
+      "nameEn": "Response Inhibition",
+      "icon": "shield",
+      "themeColor": "#D97706",
+      "tintBg": "#FFFBEB",
+      "borderColor": "#FCD34D",
+      "classroomSummary": "在開口、行動或放棄前「停一停、諗一諗」的煞車能力，弱項常見插嘴、搶答或坐立不安。",
+      "externalizedSupportTip": "建立低壓非口語煞車暗號（如輕拍手勢、便利貼「等陣先講」卡），用可預期的替代動作疏導衝動。"
+    },
+    {
+      "id": "planning_org",
+      "nameZh": "計劃與組織",
+      "nameEn": "Planning & Organization",
+      "icon": "clipboard",
+      "themeColor": "#15803D",
+      "tintBg": "#F0FDF4",
+      "borderColor": "#86EFAC",
+      "classroomSummary": "整理物件、記錄手冊、拆解專題步驟及估計所需時間的規劃能力。",
+      "externalizedSupportTip": "善用「視覺時間（倒數計時鐘）」與顏色分類文件夾，將大型專題切分為有明確截止日的小任務。"
+    },
+    {
+      "id": "task_initiation",
+      "nameZh": "任務啟動",
+      "nameEn": "Task Initiation",
+      "icon": "play",
+      "themeColor": "#4F46E5",
+      "tintBg": "#EEF2FF",
+      "borderColor": "#C7D2FE",
+      "classroomSummary": "在沒有外部催促下克服抗拒、踏出「開始做第一步」的啟動能力。",
+      "externalizedSupportTip": "實施「先陪做頭 1 題／開首 2 分鐘」的微啟動策略，降低開始門檻比事後責備拖延更有效。"
+    },
+    {
+      "id": "emotional_reg",
+      "nameZh": "情緒調節",
+      "nameEn": "Emotional Regulation",
+      "icon": "heart",
+      "themeColor": "#DB2777",
+      "tintBg": "#FDF2F8",
+      "borderColor": "#FBCFE8",
+      "classroomSummary": "在面對挫敗、批評、輸贏或突然轉變時平復情緒並重返任務的能力。",
+      "externalizedSupportTip": "先以冷靜空間或呼吸暗號降溫，情緒未平復前暫停講道理或即時追究責任。"
+    },
+    {
+      "id": "flexibility_monitor",
+      "nameZh": "認知彈性與自我監察",
+      "nameEn": "Flexibility & Self-Monitoring",
+      "icon": "compass",
+      "themeColor": "#0F766E",
+      "tintBg": "#F0FDFA",
+      "borderColor": "#99F6E4",
+      "classroomSummary": "因應突發變化調整方法，以及完成後自行檢查有沒有漏題、粗心或偏離目標的能力。",
+      "externalizedSupportTip": "更改安排前預告至少 3 分鐘，並提供固定 3–4 項「交簿前自檢小清單」取代空泛叫學生「小心啲」。"
+    }
+  ],
+  "quickCheckItems": [
+    { "id": "ef-q-wm1", "domainId": "working_memory", "text": "聽完 2–3 個口頭指示後，常常只做到第一個或完全忘記要做邊頁", "hint": "例如派簿後問「老師頭先話做幾號？」" },
+    { "id": "ef-q-wm2", "domainId": "working_memory", "text": "抄黑板、背口訣或心算進位時容易「斷線」漏字漏數字", "hint": "在書本與黑板之間反覆來回視線極易迷失" },
+    { "id": "ef-q-in1", "domainId": "inhibition", "text": "老師未問完問題就衝動搶答、插嘴或忍不住轉身觸碰同學", "hint": "通常事後明白規矩，但當下難以自己「踩煞車」" },
+    { "id": "ef-q-in2", "domainId": "inhibition", "text": "排隊、輪候或進行討論時難以安靜等待自己回合", "hint": "需要清楚的替代動作或視覺等候提示" },
+    { "id": "ef-q-po1", "domainId": "planning_org", "text": "桌面長期凌亂、常遺漏交功課、漏抄手冊或找不到所需文具", "hint": "缺乏「固定歸位」及執書包步驟視覺提示" },
+    { "id": "ef-q-po2", "domainId": "planning_org", "text": "面對專題研習或長篇作文時唔知點分配時間，臨急才匆忙趕工", "hint": "需要將大任務拆成有小死線的檢查點" },
+    { "id": "ef-q-ti1", "domainId": "task_initiation", "text": "清楚明白老師講甚麼，但派發工作紙後仍呆坐停筆超過 2 分鐘", "hint": "卡在「第一步太龐大或不知從何寫起」" },
+    { "id": "ef-q-ti2", "domainId": "task_initiation", "text": "經常說「好難呀／陣間先做」拖延啟動，但一旦做開了反而跟到", "hint": "核心難點在於跨出啟動門檻而非理解力" },
+    { "id": "ef-q-er1", "domainId": "emotional_reg", "text": "寫錯一個字、比賽輸了或被輕微提醒時即時情緒崩潰、發脾氣或伏枱", "hint": "挫折容忍窗較窄，需預先設計降溫出口" },
+    { "id": "ef-q-er2", "domainId": "emotional_reg", "text": "遇上突然調堂、臨時改規則或聲音嘈雜時情緒急劇緊張", "hint": "可預測的預告與過渡儀式能大大緩衝" },
+    { "id": "ef-q-fm1", "domainId": "flexibility_monitor", "text": "交卷或交功課後常漏做底頁、漏寫單位或未寫姓名，即使能力其實識做", "hint": "空泛提醒「檢查清楚」無效，須靠具象剔選清單" },
+    { "id": "ef-q-fm2", "domainId": "flexibility_monitor", "text": "原本的方法行不通時容易鑽牛角尖，難以切換成第二種解題方法", "hint": "需老師明確給予「B 計劃」選項卡協助轉換" }
+  ],
+  "strategies": [
+    {
+      "id": "ef-wm-01", "domainId": "working_memory", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "idd", "sli"], "supportType": "env_adjust",
+      "title": "白板右上角固定「單頁最多 3 步指令」",
+      "action": "每項活動把口頭指示濃縮成 3 行短句（每句 ≤ 8 字，如「1. 開書 P.14；2. 圈答案；3. 舉手對」），留在原位直至任務完成。",
+      "fadingCue": "熟習課堂節奏後，逐步縮短為關鍵動詞＋頁碼提示。",
+      "zeroCostTip": "只佔白板一角，全程不用重複喊十次指令。"
+    },
+    {
+      "id": "ef-wm-02", "domainId": "working_memory", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "sli"], "supportType": "explicit_teach",
+      "title": "「輕聲覆述一遍」指令啟動法",
+      "action": "講完指令後先抽 1–2 位同學簡述，再叫全班跟鄰座輕聲講一次「今日要做邊兩樣」，協助資料由暫存轉入行動。",
+      "fadingCue": "學生養成習慣後，改為老師只豎起手指問「有幾步？」喚起回憶。",
+      "zeroCostTip": "全班齊聲低音量覆述，零器材兼保護 SEN 學生自尊。"
+    },
+    {
+      "id": "ef-wm-03", "domainId": "working_memory", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "pd"], "supportType": "env_adjust",
+      "title": "「貼身縮印／拍照抄寫」減低抬頭負荷",
+      "action": "需要抄寫黑板重點或家課表時，提供預印重點紙條貼於簿角，或准許用平板拍下重點，免除反覆抬頭斷線。",
+      "fadingCue": "按需要由「全段預印」改為「只印關鍵字留空格」。",
+      "zeroCostTip": "直接印一份教師示範紙條放桌角供對照，比重複補抄慳一半時間。"
+    },
+    {
+      "id": "ef-wm-04", "domainId": "working_memory", "grades": ["P4-P6"], "senCategoryIds": ["adhd", "spld", "2e"], "supportType": "explicit_teach",
+      "title": "數學／閱讀「外顯化草稿框」",
+      "action": "教導學生不要純靠腦袋心算或記住條件，遇應用題立即把數字、進位與關鍵詞寫在題旁小框格中騰空腦容量。",
+      "fadingCue": "當學生穩定主動動筆寫草稿後，撤去預印方框提醒。",
+      "zeroCostTip": "在工作紙右邊預留空白草稿欄，教「唔好估，寫出嚟俾眼睇」。"
+    },
+    {
+      "id": "ef-in-01", "domainId": "inhibition", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "asd", "mi"], "supportType": "env_adjust",
+      "title": "桌面「點子泊車區（Parking Lot）」",
+      "action": "在學生書桌角貼一張便利貼。當他在老師講解時突然想起想講的話，引導他先寫 2 個字或畫個小星號「泊住個諗法」，到提問時段再分享。",
+      "fadingCue": "衝動插嘴明顯減少後，改為讓學生主動在草稿頁右上角留空自設泊車區。",
+      "zeroCostTip": "一塊便利貼即可把「忍住唔講」轉化為具體有得做嘅動作。"
+    },
+    {
+      "id": "ef-in-02", "domainId": "inhibition", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "sli", "idd"], "supportType": "explicit_teach",
+      "title": "「停・數三秒・舉手」共同節奏練習",
+      "action": "教師提問後統一做「雙手輕疊桌面、心中數 1-2-3」手勢才允許全班舉手，讓衝動生練習煞車，同時給思考較慢的學生反應時間。",
+      "fadingCue": "全班建立習慣後，轉為無聲舉起三根手指倒數示意。",
+      "zeroCostTip": "完全零器材，即時減少課室搶答與提升整體思考質素。"
+    },
+    {
+      "id": "ef-in-03", "domainId": "inhibition", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "asd"], "supportType": "env_adjust",
+      "title": "靜音合法小動作／結構化體力任務",
+      "action": "允許學生於聽講時手握靜音減壓小球／擦膠，或在轉堂時合法派簿、收作業，疏導過度活躍能量而非不斷喝止。",
+      "fadingCue": "高小逐步引導學生自行覺察「何時需要用、用完放返筆盒」。",
+      "zeroCostTip": "用橡筋或無聲毛毛球替代會滾落吵耳的塑膠玩具。"
+    },
+    {
+      "id": "ef-in-04", "domainId": "inhibition", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "asd", "mi"], "supportType": "explicit_teach",
+      "title": "私下約定「1 秒眼神／輕點桌面暗號」",
+      "action": "事前私下跟學生約定一個只有師生懂的提醒暗號（如老師輕點枱角兩下＝「留意嘴仔／返返位」），避免當眾點名斥責激化對抗。",
+      "fadingCue": "當學生收到暗號能即時自行調整，逐步減少主動提醒頻率。",
+      "zeroCostTip": "零成本且極度保護學生同儕面子與師生信任。"
+    },
+    {
+      "id": "ef-po-01", "domainId": "planning_org", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "idd", "asd"], "supportType": "env_adjust",
+      "title": "固定「放學前 3 分鐘執書包儀式」",
+      "action": "每日最後一堂提早 3 分鐘啟動，投影「1. 對手冊 → 2. 入工作紙袋 → 3. 執筆盒 → 4. 放水樽」圖示，由學生逐項打剔。",
+      "fadingCue": "連續兩週準確無誤後，由老師逐項口頭讀出轉為只投影圖示讓學生自檢。",
+      "zeroCostTip": "可直接套用下方「書桌執行技巧檢核卡」列印貼於枱角。"
+    },
+    {
+      "id": "ef-po-02", "domainId": "planning_org", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "asd"], "supportType": "env_adjust",
+      "title": "單一「今日功課／要簽通告雙色夾」",
+      "action": "建議統一使用一個 L 型透明膠套（左／正面標註「待做／家長簽」，右／背面標註「已完成準備交」），減少功課散落書包底。",
+      "fadingCue": "建立習慣後，高小生可進階按中／英／數／常四色分類。",
+      "zeroCostTip": "用紅／綠兩條顏色膠紙貼於現有透明文件夾邊緣即可。"
+    },
+    {
+      "id": "ef-po-03", "domainId": "planning_org", "grades": ["P4-P6"], "senCategoryIds": ["adhd", "spld", "2e"], "supportType": "explicit_teach",
+      "title": "專題研習「倒推死線里程碑表」",
+      "action": "教導學生由交功課日倒數拆成 4 個有日期的小目標（定題→搵 2 份料→畫初稿→執整提交），每次只專注眼前的檢查點。",
+      "fadingCue": "經過兩次專題示範後，改由學生先自己試填日期再給老師簽核。",
+      "zeroCostTip": "直接寫在手冊備忘欄或工作紙頁首 4 個小方格。"
+    },
+    {
+      "id": "ef-po-04", "domainId": "planning_org", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "asd", "idd"], "supportType": "env_adjust",
+      "title": "視覺化時間感知（倒數條／沙漏）",
+      "action": "因為 ADHD 學生對「仲有 5 分鐘」缺乏體感，改用投影紅區縮小倒數鐘或實體沙漏，讓剩餘時間「一眼睇到」。",
+      "fadingCue": "高小逐步練習估計時間：「你估呢 3 題要做幾多分鐘？」再對照實際用時。",
+      "zeroCostTip": "免費網頁倒數計時器或手機定時器投影至白板即可。"
+    },
+    {
+      "id": "ef-ti-01", "domainId": "task_initiation", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "mi", "2e"], "supportType": "explicit_teach",
+      "title": "「陪做首 1 分鐘／第一題」暖啟動法",
+      "action": "派紙後不立即離身，先靜靜陪學生圈出題幹及寫下第一個開頭字／第一個數字，打破「面對白紙卡死」的啟動阻力。",
+      "fadingCue": "學生順利啟動並寫完首題後，微笑示意「做得好，跟住 2–3 題你自己試吓，我陣間返嚟睇」。",
+      "zeroCostTip": "老師只需在派紙首 60 秒先走過高需要學生身邊即極見效。"
+    },
+    {
+      "id": "ef-ti-02", "domainId": "task_initiation", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "idd", "mi"], "supportType": "env_adjust",
+      "title": "「只試 2 分鐘」微門檻承諾",
+      "action": "面對抗拒做長任務的學生，溫和約定：「唔使一次做晒，我哋計時只做首 2 題（或首 2 分鐘），到時再決定繼續定唞 30 秒。」",
+      "fadingCue": "一旦跨過開始阻力進入專注狀態，學生往往會願意順勢多做 2–3 題。",
+      "zeroCostTip": "大大減低初期逃避與師生拉鋸戰的時間損耗。"
+    },
+    {
+      "id": "ef-ti-03", "domainId": "task_initiation", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "mi"], "supportType": "env_adjust",
+      "title": "摺紙遮蓋下半頁＋先做最有信心題",
+      "action": "視覺上一次只露出 2 題減少壓迫感，並容許學生先揀「覺得最簡單嗰題」動筆，靠首個微成功點燃動能。",
+      "fadingCue": "啟動速度提升後，逐步放寬至半頁甚至整頁獨立面對。",
+      "zeroCostTip": "請學生用自己的筆記簿遮蓋下半部工作紙即可。"
+    },
+    {
+      "id": "ef-ti-04", "domainId": "task_initiation", "grades": ["P4-P6"], "senCategoryIds": ["adhd", "asd", "2e"], "supportType": "explicit_teach",
+      "title": "開首「30 秒清場準備口訣」",
+      "action": "教導學生在動筆前先做固定 3 件事：「收走無關嘢 → 攞出鉛筆擦膠 → 用手指指住第 1 題」，把「開始」變成肌肉自動反應。",
+      "fadingCue": "數週後只需輕聲問一句「準備三寶齊未？」即可自行啟動。",
+      "zeroCostTip": "貼一張 3 步小條在鉛筆盒頂蓋，每次打開即時見到。"
+    },
+    {
+      "id": "ef-er-01", "domainId": "emotional_reg", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "asd", "mi", "idd"], "supportType": "env_adjust",
+      "title": "合法「3 分鐘冷靜重置角／通行證」",
+      "action": "預先在課室一角設置安靜小空間或提供「去飲水／送文件冷靜證」，讓感覺就快爆煲的學生在崩潰前有體面的暫停出口。",
+      "fadingCue": "教學生在情緒溫度 3/5 級就主動舉卡暫停，無須等到 5/5 失控才介入。",
+      "zeroCostTip": "課室窗邊一張安靜空椅加一張過膠通行卡即可啟動。"
+    },
+    {
+      "id": "ef-er-02", "domainId": "emotional_reg", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "asd", "mi"], "supportType": "explicit_teach",
+      "title": "「情緒溫度計 1–5 級」視覺自我命名",
+      "action": "日常平靜時先教導分辨「1 級好平靜／3 級有啲忟／5 級好爆煲」，讓學生練習用手指比出數字代替尖叫或擲文具。",
+      "fadingCue": "當學生主動說「我而家 3 級，我想靜 1 分鐘」，即代表調節力正大幅成長。",
+      "zeroCostTip": "貼一張手繪五格溫度計於桌角或黑板側邊即可。"
+    },
+    {
+      "id": "ef-er-03", "domainId": "emotional_reg", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "mi", "2e"], "supportType": "explicit_teach",
+      "title": "遇挫「先停 10 秒呼吸・再搵 B 計劃」",
+      "action": "當學生因寫錯或輸比賽想放棄時，先接納感受（「我見到你好唔開心，因為好想贏」），陪做 3 次深呼吸，情緒稍緩才討論下一步。",
+      "fadingCue": "避免於情緒高峰強迫道歉或即刻重做；待平復後共同記下下次降溫方法。",
+      "zeroCostTip": "配合「4 拍吸氣、4 拍呼氣」手指沿方框畫呼吸法，零器材隨時用。"
+    },
+    {
+      "id": "ef-er-04", "domainId": "emotional_reg", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["asd", "adhd", "mi"], "supportType": "env_adjust",
+      "title": "轉堂與改動「5 分鐘→2 分鐘→最後 30 秒」預告",
+      "action": "在結束喜愛活動、轉堂或開始小測前進行階梯式倒數預告，消除「突然俾人搶走／停低」引發的急劇情緒反彈。",
+      "fadingCue": "日常穩固後可只保留「2 分鐘預告＋視覺計時器」。",
+      "zeroCostTip": "比出「仲有 5、2、最後 30 秒」手勢並溫和口頭提醒即可。"
+    },
+    {
+      "id": "ef-fm-01", "domainId": "flexibility_monitor", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "asd", "2e"], "supportType": "env_adjust",
+      "title": "交簿前「具體 4 項自檢剔選卡」",
+      "action": "把空泛的「檢查清楚先交！」改為具體 4 格：「□ 寫咗名日期 □ 翻睇底頁有冇漏 □ 寫咗單位／標點 □ 圈咗關鍵字」。",
+      "fadingCue": "連續數次自行找出遺漏後，轉為問「你自己記唔記得檢查頭兩項？」",
+      "zeroCostTip": "直接套用下方「做完工作紙自檢 4 步卡」剪貼於筆盒或簿面。"
+    },
+    {
+      "id": "ef-fm-02", "domainId": "flexibility_monitor", "grades": ["P4-P6"], "senCategoryIds": ["adhd", "asd", "2e"], "supportType": "explicit_teach",
+      "title": "「A 計劃唔得 → 啟動 B 計劃」彈性卡",
+      "action": "遇到卡關、文具壞掉或同伴改變點子時，先出示兩張具體替代選項卡（如「先跳去做下一題」或「問鄰座借個提示」），減少鑽牛角尖。",
+      "fadingCue": "累積成功經驗後，改由老師反問：「仲有邊個 B 計劃可以試？」",
+      "zeroCostTip": "直接將「B 計劃兩招」寫於便利貼貼在課室牆角。"
+    },
+    {
+      "id": "ef-fm-03", "domainId": "flexibility_monitor", "grades": ["P1-P3", "P4-P6"], "senCategoryIds": ["adhd", "spld", "idd"], "supportType": "explicit_teach",
+      "title": "「一題一色」圈出運算符號與重點",
+      "action": "混合運算或長題目容易睇錯「＋」同「－」，訓練學生落筆前必須先用顏色筆圈出符號，即時提升自我監察精準度。",
+      "fadingCue": "錯誤率穩定下降後，轉由鉛筆加畫底線取代不同顏色筆。",
+      "zeroCostTip": "只需一支紅筆或螢光筆，即刻減少大量粗心扣分。"
+    },
+    {
+      "id": "ef-fm-04", "domainId": "flexibility_monitor", "grades": ["P4-P6"], "senCategoryIds": ["adhd", "asd", "mi", "2e"], "supportType": "explicit_teach",
+      "title": "交卷後「用手指再讀一次」定點覆核",
+      "action": "建立落堂交卷前 60 秒全班「偵探覆核時間」，鼓勵學生只專注找 1 個自己最常犯的粗心漏洞（如漏寫句號或忘記寫單位）。",
+      "fadingCue": "請學生每週更新一次自己的「頭號粗心追蹤目標」，逐步內化自我監察。",
+      "zeroCostTip": "每課統一留 1 分鐘安靜覆核，全班受惠零壓力。"
+    }
+  ],
+  "deskCardTemplates": [
+    {
+      "id": "card-schoolbag",
+      "title": "放學執書包 5 步卡",
+      "subtitle": "計劃與組織 · 每日最後 3 分鐘",
+      "themeColor": "#15803D",
+      "tintBg": "#F0FDF4",
+      "steps": [
+        "打開手冊，逐項對清楚今日功課",
+        "需要做嘅書本與簿放進功課袋",
+        "通告放最前面提醒家長簽名",
+        "收好筆盒、顏色筆、間尺與擦膠",
+        "放回水樽、拉好拉鍊檢查枱底"
+      ],
+      "selfCheck": "□ 我全部執齊，可以放心放學啦！"
+    },
+    {
+      "id": "card-start",
+      "title": "開課任務啟動 4 步卡",
+      "subtitle": "任務啟動與工作記憶 · 跨出第一步",
+      "themeColor": "#4F46E5",
+      "tintBg": "#EEF2FF",
+      "steps": [
+        "收起唔關事嘅嘢，只留書本鉛筆",
+        "用手指指住今日要做嘅第 1 題",
+        "圈出題目入面嘅關鍵詞或數字",
+        "先試做 1 題（卡住就舉黃卡）"
+      ],
+      "selfCheck": "□ 我成功開始咗第一步！"
+    },
+    {
+      "id": "card-check",
+      "title": "交工作紙前自檢 4 步卡",
+      "subtitle": "自我監察 · 減少粗心漏題",
+      "themeColor": "#0F766E",
+      "tintBg": "#F0FDFA",
+      "steps": [
+        "檢查頂端有冇寫班別、學號、日期",
+        "反轉底頁望清楚有冇漏做任何一題",
+        "檢查算式符號（＋－×÷）同單位",
+        "句子結尾有冇標點符號、字跡清楚"
+      ],
+      "selfCheck": "□ 我已做好小偵探覆核！"
+    },
+    {
+      "id": "card-pause",
+      "title": "停一停・冷靜再試 3 步卡",
+      "subtitle": "抑制控制與情緒調節",
+      "themeColor": "#D97706",
+      "tintBg": "#FFFBEB",
+      "steps": [
+        "停低雙手：心中數 1、2、3 踩煞車",
+        "慢呼吸兩次：鼻吸氣、口慢慢呼出",
+        "揀 B 計劃：寫泊車貼／先唞 1 分鐘／舉卡搵老師"
+      ],
+      "selfCheck": "□ 我幫到自己平靜返！"
+    }
+  ],
+  "senCrosswalk": [
+    {
+      "senId": "adhd",
+      "keyDomains": ["working_memory", "inhibition", "task_initiation", "planning_org"],
+      "focusSummary": "ADHD 是最典型受執行功能發展差異影響的類別（Barkley）。支援核心在於「把時間、步驟與提示外顯化」並建立 5–8 分鐘短周期正向回饋。",
+      "pitfallAlerts": [
+        "切勿反覆責備「點解你又唔專心／成日拖」；執行功能弱是技巧發展落後，需靠結構拆解與環境調整。",
+        "評估合規提醒：ADHD 學生不應自動獲加時，須先試行一般調適並有客觀證據及專業意見支持。"
+      ]
+    },
+    {
+      "senId": "asd",
+      "keyDomains": ["flexibility_monitor", "emotional_reg", "planning_org"],
+      "focusSummary": "自閉症學生常在「突發改變轉換」「彈性地改用 B 計劃」與「情緒累積至爆煲」卡關，宜提供可預測的視覺流程與轉堂預告。",
+      "pitfallAlerts": [
+        "避免突然改規則或當眾撤走既有結構提示；須提前預告並保留清晰視覺錨點。",
+        "警惕過度依賴成人逐句念指令，宜盡早轉移至學生自己查看桌卡。"
+      ]
+    },
+    {
+      "senId": "spld",
+      "keyDomains": ["working_memory", "planning_org", "task_initiation"],
+      "focusSummary": "讀寫障礙學生在「邊讀題邊記條件邊寫字」時工作記憶極快耗盡，常被誤以為粗心或拖延。",
+      "pitfallAlerts": [
+        "切勿只叫學生「睇清楚啲」或罰抄，應優先提供縮印抄寫紙條、圈詞框及分段任務減低認知負荷。"
+      ]
+    },
+    {
+      "senId": "sli",
+      "keyDomains": ["working_memory", "task_initiation"],
+      "focusSummary": "言語障礙學生聽取冗長口頭指示時極易漏步，影響任務啟動與完成信心。",
+      "pitfallAlerts": [
+        "每條課堂指令應縮減至簡明短句並配圖示／書面清單，給予充足 5 秒等待時間。"
+      ]
+    },
+    {
+      "senId": "idd",
+      "keyDomains": ["working_memory", "planning_org", "flexibility_monitor"],
+      "focusSummary": "透過高度具體化、每日重複一致的執書包及開課視覺儀式，讓執行步驟變成穩定生活習慣。",
+      "pitfallAlerts": [
+        "一次只聚焦訓練 1 項最實用的執行微步驟，成功穩定數週後才加添下一項。"
+      ]
+    },
+    {
+      "senId": "hi",
+      "keyDomains": ["working_memory", "flexibility_monitor"],
+      "focusSummary": "若環境欠缺字幕、板書與視覺倒數，聽障學生需消耗額外心力猜測口頭指令，加快工作記憶疲勞。",
+      "pitfallAlerts": [
+        "轉堂預告與「交簿 4 步自檢」必須同步視覺化，不可單靠背身口頭提醒。"
+      ]
+    },
+    {
+      "senId": "vi",
+      "keyDomains": ["planning_org", "working_memory"],
+      "focusSummary": "善用固定觸覺擺位、大字／電子行事曆及口頭步驟覆述，讓物件組織與任務規劃自主可控。",
+      "pitfallAlerts": [
+        "桌面與課室教具切勿隨意移動而不通知；檢核卡須同時支援讀屏軟件或點字／放大版本。"
+      ]
+    },
+    {
+      "senId": "pd",
+      "keyDomains": ["planning_org", "task_initiation"],
+      "focusSummary": "體力消耗與書寫速度慢會擠佔計劃與檢查精力，宜以科技與精簡整理工具節省能量。",
+      "pitfallAlerts": [
+        "不應把肢體疲勞導致停筆誤判為拖延或動機低落；預留適切中段休息。"
+      ]
+    },
+    {
+      "senId": "mi",
+      "keyDomains": ["emotional_reg", "task_initiation", "flexibility_monitor"],
+      "focusSummary": "焦慮與情緒困擾會直接「鎖死」工作記憶與啟動功能。先給安全感與微小承諾（「先試 2 分鐘」），大腦才重新開機。",
+      "pitfallAlerts": [
+        "避免在學生高度焦慮時進行倒數催促或公開點名追究未完成原因。"
+      ]
+    },
+    {
+      "senId": "2e",
+      "keyDomains": ["planning_org", "emotional_reg", "task_initiation", "flexibility_monitor"],
+      "focusSummary": "2E 學生常見「高階思維如高中生，但執書包／管理時間／面對錯題如初小」的明顯落差，加上完美主義常觸發啟動拖延。",
+      "pitfallAlerts": [
+        "切勿因學生口頭聰明而認定他是「故意唔交功課」或撤走執行功能鷹架。",
+        "提醒：雙重特殊資優並非獨立官方 SEN 分類，正式評估調適須按並存的官方 SEN 類別辦理。"
+      ]
+    }
+  ]
+}

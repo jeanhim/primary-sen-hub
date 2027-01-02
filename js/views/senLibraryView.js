@@ -460,8 +460,8 @@ function renderCategoryDetail(container, ctx, cat) {
           <div class="card-subtle mb-2 no-print zpd-crosslink-banner">
             <div class="flex-wrap-gap" style="justify-content:space-between;align-items:center;">
               <div style="flex:1 1 260px;min-width:0;">
-                <strong style="color:var(--teacher-accent);">需要為「${escapeHtml(cat.officialNameZh)}」學生設計課堂鷹架、多元表達或共融小組？</strong>
-                <p class="form-hint" style="margin:0.15rem 0 0;">直接帶入此類別進入三大教學支援工具，一鍵組裝 A4 備課單或可剪裁桌卡。</p>
+                <strong style="color:var(--teacher-accent);">需要為「${escapeHtml(cat.officialNameZh)}」學生設計課堂鷹架、執行技巧或成長回饋？</strong>
+                <p class="form-hint" style="margin:0.15rem 0 0;">直接帶入此類別進入教學支援工具，一鍵組裝 A4 備課單或可剪裁桌卡。</p>
               </div>
               <div class="flex-wrap-gap">
                 <a href="#teacher/zpd?sen=${escapeAttr(cat.id)}" class="btn btn-primary btn-sm">
@@ -472,6 +472,12 @@ function renderCategoryDetail(container, ctx, cat) {
                 </a>
                 <a href="#teacher/coop?sen=${escapeAttr(cat.id)}" class="btn btn-outline btn-sm">
                   ${getIconSvg('users')}共融小組合作策略 →
+                </a>
+                <a href="#teacher/ef?sen=${escapeAttr(cat.id)}" class="btn btn-outline btn-sm">
+                  ${getIconSvg('brain')}執行功能 EF →
+                </a>
+                <a href="#teacher/mindset?sen=${escapeAttr(cat.id)}" class="btn btn-outline btn-sm">
+                  ${getIconSvg('sprout')}成長型思維 →
                 </a>
               </div>
             </div>
