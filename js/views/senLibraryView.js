@@ -456,6 +456,19 @@ function renderCategoryDetail(container, ctx, cat) {
 
       <!-- 課堂三層支援 -->
       <section class="detail-tab-panel" data-print-title="課堂三層支援" ${activeTab !== 'classroom' ? 'hidden' : ''}>
+        ${state.role !== 'parent' ? `
+          <div class="card-subtle mb-2 no-print zpd-crosslink-banner">
+            <div class="flex-wrap-gap" style="justify-content:space-between;align-items:center;">
+              <div>
+                <strong style="color:var(--teacher-accent);">需要為「${escapeHtml(cat.officialNameZh)}」學生規劃課堂鷹架與逐步撤架？</strong>
+                <p class="form-hint" style="margin:0.15rem 0 0;">使用 ZPD 區間定位器、5 級提示撤架階梯與 32 項 GRR 鷹架策略，一鍵組裝 A4 設計單。</p>
+              </div>
+              <a href="#teacher/zpd?sen=${escapeAttr(cat.id)}" class="btn btn-primary btn-sm">
+                ${getIconSvg('mountain')}開啟 ZPD 鷹架設計支援 →
+              </a>
+            </div>
+          </div>
+        ` : ''}
         <div class="card mb-2">
           <div class="flex-wrap-gap mb-2" style="justify-content:space-between;">
             <h3 style="margin:0;">第一層支援（全班日常優化教學）</h3>

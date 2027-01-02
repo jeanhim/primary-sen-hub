@@ -55,7 +55,8 @@ const DATA_FILES = [
   { key: 'teacherToolkits', path: './data/teacher_toolkits.json' },
   { key: 'communicationScripts', path: './data/communication_scripts.json' },
   { key: 'inclusiveActivities', path: './data/inclusive_activities.json' },
-  { key: 'varkData', path: './data/vark_strategies.json' }
+  { key: 'varkData', path: './data/vark_strategies.json' },
+  { key: 'zpdData', path: './data/zpd_scaffolding.json' }
 ];
 
 async function fetchJson(path) {
@@ -162,6 +163,21 @@ export async function loadAllData() {
     varkSenCrosswalkById.set(cw.senId, cw);
   }
 
+  const zpdStageById = new Map();
+  for (const st of store.zpdData?.grrStages || []) {
+    zpdStageById.set(st.id, st);
+  }
+
+  const zpdSenById = new Map();
+  for (const cw of store.zpdData?.senCrosswalk || []) {
+    zpdSenById.set(cw.senId, cw);
+  }
+
+  const zpdZoneById = new Map();
+  for (const z of store.zpdData?.zones || []) {
+    zpdZoneById.set(z.id, z);
+  }
+
   return {
     ...store,
     categoryById,
@@ -177,6 +193,9 @@ export async function loadAllData() {
     venueById,
     varkChannelById,
     varkSenCrosswalkById,
+    zpdStageById,
+    zpdSenById,
+    zpdZoneById,
     getSeaLabel(seaCategoryId) {
       if (SEA_CATEGORY_LABELS[seaCategoryId]) return SEA_CATEGORY_LABELS[seaCategoryId];
       if (seaTypeById.has(seaCategoryId)) return seaTypeById.get(seaCategoryId).nameZh;

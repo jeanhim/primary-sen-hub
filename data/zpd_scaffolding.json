@@ -1,0 +1,660 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2027-01",
+  "complianceNotice": "本近側發展區（ZPD）鷹架設計資料庫僅供教師備課、課堂鷹架設計及逐步撤架參考，嚴守零學生個人資料（Zero PII）原則，所有區間定位與設計單輸入均僅於本機瀏覽器記憶體即時運算，絕不上傳或寫入 localStorage。",
+  "pedagogyNote": {
+    "title": "教學核心：適時搭架、看訊號撤架，讓支持指向自主",
+    "body": "根據 Vygotsky「近側發展區（ZPD）」與「漸進釋放責任（GRR：I Do → We Do → You Do Together → You Do Alone）」原則，最有效的課堂支援是落於學生「暫時未能獨力完成、但獲得適切鷹架便可成功」的黃金區間。教師應於搭架同時預先寫下撤架條件，避免學生跌入超負荷挫折區，亦防止長期過度扶助形成提示依賴。"
+  },
+  "zones": [
+    {
+      "id": "independent",
+      "order": 1,
+      "labelZh": "獨立舒適區｜太易／重複",
+      "shortZh": "獨立舒適區",
+      "badgeTone": "neutral",
+      "summary": "學生已可穩定、準確並流暢地獨力完成任務；若長期停留此區，容易感到沉悶、分心，或錯失高階思考成長機會（特別是 2E 學生）。",
+      "classroomSignals": [
+        "無須任何提示即快速準確完成全部題目",
+        "等待他人期間開始聊天、塗鴉或遊神",
+        "能即時口頭解釋解題原因並舉出新例子"
+      ],
+      "teacherAction": "精簡重複操練（前測豁免已精通部分），提升問題層次、加入變因比較或安排同儕小老師任務。",
+      "recommendedStages": ["you_do_together", "you_do_alone"]
+    },
+    {
+      "id": "zpd",
+      "order": 2,
+      "labelZh": "近側發展區 ZPD｜黃金鷹架區",
+      "shortZh": "ZPD 黃金區",
+      "badgeTone": "standard",
+      "summary": "學生暫時難以完全獨立解難，但獲得一句關鍵詞、示範範例或結構化步驟提示後即可成功跨出下一步，正是學習增長最快的區間。",
+      "classroomSignals": [
+        "卡於開首或其中一步，經輕微提示便恍然大悟",
+        "在師生共作或同儕配對下表現投入且準確度高",
+        "願意嘗試修正錯誤，完成後顯露成功感"
+      ],
+      "teacherAction": "啟動精準鷹架（We Do / Together），並同步訂立明確的撤架訊號（Fading Cue），在成功兩次後逐步減少提示。",
+      "recommendedStages": ["we_do", "you_do_together", "you_do_alone"]
+    },
+    {
+      "id": "frustration",
+      "order": 3,
+      "labelZh": "超負荷挫折區｜超出負荷",
+      "shortZh": "超負荷挫折區",
+      "badgeTone": "exempt",
+      "summary": "即使給予口頭提醒或重覆講解仍難以啟動，或同時疊加閱讀／抄寫／情緒負荷，容易觸發逃避行為、停筆發呆或情緒失控。",
+      "classroomSignals": [
+        "看題 30 秒以上仍無從落筆、頻繁擦走或要求放棄",
+        "即使老師重複講解步驟仍反覆出現同一基礎錯誤",
+        "顯現明顯焦慮、伏枱、發脾氣或刻意擾亂轉移注意力"
+      ],
+      "teacherAction": "立即降階減負：先剝離額外障礙（如代讀、減抄寫），退回前置微步驟，由教師高支援示範（I Do）並重建首個成功經驗。",
+      "recommendedStages": ["i_do", "we_do"]
+    }
+  ],
+  "locatorSignals": [
+    {
+      "id": "sig-ind1",
+      "zoneId": "independent",
+      "text": "幾乎不用聽完示範已能自行快速、準確完成基礎題目",
+      "hint": "基礎正確率穩定達約 85%–100%"
+    },
+    {
+      "id": "sig-ind2",
+      "zoneId": "independent",
+      "text": "提早完成後開始感到無聊、四處張望或出現輕微離神",
+      "hint": "留意是否因重複性任務缺乏挑戰"
+    },
+    {
+      "id": "sig-ind3",
+      "zoneId": "independent",
+      "text": "能用自己的語言向同學清楚解釋步驟或找出錯誤原因",
+      "hint": "代表已達理解遷移層次"
+    },
+    {
+      "id": "sig-zpd1",
+      "zoneId": "zpd",
+      "text": "獨力作答會卡在某一步，但給一句提示或圈出關鍵詞便能繼續",
+      "hint": "最典型的 ZPD 黃金訊號"
+    },
+    {
+      "id": "sig-zpd2",
+      "zoneId": "zpd",
+      "text": "觀看老師示範範例或對照句型框後，能順利模仿完成同類任務",
+      "hint": "顯示具學習潛能，只欠暫時性結構支撐"
+    },
+    {
+      "id": "sig-zpd3",
+      "zoneId": "zpd",
+      "text": "在與同伴分工或老師陪同做首兩題時，專注度與成功感明顯提升",
+      "hint": "適合透過 GRR 共作及協作逐步遷移"
+    },
+    {
+      "id": "sig-fru1",
+      "zoneId": "frustration",
+      "text": "望住題目超過 30 秒仍難以啟動、反覆擦改或直接說「唔識做」",
+      "hint": "任務門檻或資訊密度可能過高"
+    },
+    {
+      "id": "sig-fru2",
+      "zoneId": "frustration",
+      "text": "老師重覆給予口頭提示後，依然無法辨認第一步應該做甚麼",
+      "hint": "需回退至更基礎的前置步驟或高支援示範"
+    },
+    {
+      "id": "sig-fru3",
+      "zoneId": "frustration",
+      "text": "出現明顯情緒抗拒（伏枱、急躁、避開眼神或借故離開座位）",
+      "hint": "先穩定情緒與安全感，再降低額外認知負荷"
+    }
+  ],
+  "grrStages": [
+    {
+      "id": "i_do",
+      "order": 1,
+      "labelZh": "階段 1｜教師示範（I Do）",
+      "shortZh": "I Do 示範",
+      "roleFocus": "教師高支援示範",
+      "icon": "teacher",
+      "summary": "將隱形思考步驟外顯化，利用完整範例與微步驟拆解建立清晰心智模型。"
+    },
+    {
+      "id": "we_do",
+      "order": 2,
+      "labelZh": "階段 2｜師生共作（We Do）",
+      "shortZh": "We Do 共作",
+      "roleFocus": "師生共同支撐",
+      "icon": "heart-handshake",
+      "summary": "逐步交棒，透過半成品題目、填充框架與即時回饋，陪同學生安全試錯。"
+    },
+    {
+      "id": "you_do_together",
+      "order": 3,
+      "labelZh": "階段 3｜同儕協作（You Do Together）",
+      "shortZh": "Together 協作",
+      "roleFocus": "社會建構互助",
+      "icon": "users",
+      "summary": "善用結構化角色分工與互檢劇本，讓學生在同儕互動中互相鷹架、內化策略。"
+    },
+    {
+      "id": "you_do_alone",
+      "order": 4,
+      "labelZh": "階段 4｜獨立遷移與逐步撤架（You Do Alone）",
+      "shortZh": "Alone 撤架",
+      "roleFocus": "逐步撤架自主",
+      "icon": "sparkles",
+      "summary": "明確減少提示，配以自檢清單、變式練習與延伸挑戰，驗證學生是否真正獨立掌握。"
+    }
+  ],
+  "scaffoldTypes": [
+    { "id": "task_chunking", "labelZh": "結構拆解" },
+    { "id": "language_frame", "labelZh": "語言句式" },
+    { "id": "visual_anchor", "labelZh": "視覺圖示" },
+    { "id": "peer_social", "labelZh": "同儕協作" },
+    { "id": "fading_check", "labelZh": "撤架自檢" }
+  ],
+  "promptHierarchy": [
+    {
+      "level": 5,
+      "code": "L5",
+      "labelZh": "全程示範與同步帶做（Full Model）",
+      "supportTag": "最高支援",
+      "teacherExample": "「你先睇老師點做一次：第一步我圈數字，第二步寫算式。而家我哋一齊跟住做。」",
+      "whenToUse": "剛引入全新概念，或學生正處於超負荷挫折區、未能辨認任務第一步時。",
+      "fadingRule": "一旦學生能同步跟完首例並講出下一步做甚麼，立即退至 Level 4，切勿一直由成人全程代做。"
+    },
+    {
+      "level": 4,
+      "code": "L4",
+      "labelZh": "結構步驟圖卡／句型鷹架（Structured Scaffold）",
+      "supportTag": "中高支援",
+      "teacherExample": "「望住枱角張 1-2-3 步驟卡（或句型框『因為……所以……』），你先完成第 1 格俾我睇。」",
+      "whenToUse": "學生已明白概念方向，但執行記憶或組織表達仍需要固定外在拐杖協助。",
+      "fadingRule": "當學生連續 2 次毋須成人再讀出卡面文字即自行參照完成時，將圖卡改為關鍵詞版或轉入 Level 3。"
+    },
+    {
+      "level": 3,
+      "code": "L3",
+      "labelZh": "局部線索／關鍵詞提示（Partial Cue）",
+      "supportTag": "中度支援",
+      "teacherExample": "「你已經做好開頭！睇吓題目邊個字提示我要用加定減？」／「試吓留意呢個部首。」",
+      "whenToUse": "學生已掌握大部分流程，只於特定卡點需要一個窄範圍線索喚醒策略。",
+      "fadingRule": "避免直接講出答案；學生經單一線索可自行修正後，下次先給予 5 秒靜默等待，轉試 Level 2 暗號。"
+    },
+    {
+      "level": 2,
+      "code": "L2",
+      "labelZh": "單一暗號／非口語提醒（Gestural / Indirect Cue）",
+      "supportTag": "低度支援",
+      "teacherExample": "（輕輕指一指題目末句／點一下檢查清單，或說：「停 3 秒，自己檢查一次。」）",
+      "whenToUse": "學生已具備解難能力，只需輕微喚起自我監察，培養主動檢查習慣。",
+      "fadingRule": "若學生連續數堂收到眼神或指點便即自行調整，可先完全不作提醒觀察表現，逐步過渡至 Level 1。"
+    },
+    {
+      "level": 1,
+      "code": "L1",
+      "labelZh": "獨立完成與自檢遷移（Independent Mastery）",
+      "supportTag": "完全撤架",
+      "teacherExample": "「今次你自己揀適合嘅方法完成，做完用一句話同我講你點檢查。」",
+      "whenToUse": "評估學生是否真正內化策略並能在無提示下遷移至新題型或生活情境。",
+      "fadingRule": "已成功撤架！如遇新單元難度大幅提升，才按需要短暫借用較高階鷹架，無須長期退回 L4/L5。"
+    }
+  ],
+  "senCrosswalk": [
+    {
+      "senId": "spld",
+      "zpdFocus": "把「高階思考高度」與「文字解碼／抄寫負荷」分開：以語音、圖解及口述維持真實學習挑戰，只針對讀寫卡點搭架。",
+      "startingScaffold": "Level 4 視覺步驟卡＋完成範例（Worked Example）配合讀題／減抄寫框架。",
+      "fadingStrategy": "由「全句填空」漸減至「詞庫提示」，再撤至「獨立選用自己製作的形音義小卡」。",
+      "pitfallAlerts": [
+        "切勿因認讀或書寫速度慢而把整份任務降至過易的重複抄寫，否則會嚴重低估學生的真實 ZPD。",
+        "評估理解力時須將抄寫整潔度與核心學習目標分開處理。"
+      ]
+    },
+    {
+      "senId": "adhd",
+      "zpdFocus": "核心難點在於工作記憶維持與任務啟動；最佳 ZPD 步距是「每 5–8 分鐘可看到一個完成小成果」。",
+      "startingScaffold": "Level 4 微步驟核對清單＋可見計時器＋教師帶做第 1 題建立啟動慣性。",
+      "fadingStrategy": "把「逐題檢查」逐步拉長至「完成 3 題才舉卡回饋」，再交回學生自行使用計時與自檢卡。",
+      "pitfallAlerts": [
+        "避免一次過交代 4 個以上連續指令或派發無分段的長工作紙，否則極易令學生即時跌入挫折區。",
+        "撤架時宜先保留結構提示（視覺清單），不要突然撤走所有時間錨點。"
+      ]
+    },
+    {
+      "senId": "asd",
+      "zpdFocus": "依賴清晰、可預測的規則與結構；需特別設計「看圖自啟動」鷹架，避免習慣等人講一句才做一步。",
+      "startingScaffold": "Level 4 固定格式完成範例＋「做完什麼→接著什麼」視覺流程板。",
+      "fadingStrategy": "優先用視覺／位置提示取代固定口頭提示，逐步把「成人叫名」撤為「學生自己掀卡轉步驟」。",
+      "pitfallAlerts": [
+        "高度警惕「固定口頭提示依賴（Prompt Dependency）」：若每次均由成人念出口令，學生難以發展自主啟動。",
+        "遇上規則或課堂流程改變，須預早透過圖卡預告以防直接觸發超負荷焦慮。"
+      ]
+    },
+    {
+      "senId": "sli",
+      "zpdFocus": "以「短句、關鍵詞突出、具體圖示」降低語言接收門檻，讓學生有足夠鷹架把想法完整組織出來。",
+      "startingScaffold": "Level 4 句型啟動卡（Sentence Frame）＋二選一／詞卡拼句鷹架。",
+      "fadingStrategy": "由「跟讀完整範例句」轉為「只留句首提示詞」，最後撤至「無句架自選 1–2 個重點詞口頭表達」。",
+      "pitfallAlerts": [
+        "切勿在缺乏詞彙預教與 5 秒等待時間下要求學生即時長篇作答，以免陷入沉默逃避。",
+        "每次給予提示只說一句簡明重點，避免不斷換字追問造成雙重聽覺負荷。"
+      ]
+    },
+    {
+      "senId": "idd",
+      "zpdFocus": "強調「微步驟任務分析（Task Analysis）」與跨情境重複演練，每堂聚焦 1–2 個具體可量度小目標。",
+      "startingScaffold": "Level 5 教師具體實物示範 → Level 4 分步相片／圖卡同步帶做。",
+      "fadingStrategy": "先從「手把手／同步做」撤至「指圖示自行做」，成功穩定後再以真實生活道具練習遷移。",
+      "pitfallAlerts": [
+        "切勿跳步過快：未能獨立穩定完成前置步驟前，不宜一次引入抽象符號或多重變因。",
+        "必須搭配即時具體讚賞（指出做對了哪一步），鞏固正確連結。"
+      ]
+    },
+    {
+      "senId": "hi",
+      "zpdFocus": "確保資訊輸入完整透明（嘴型清晰、字幕、重點板書），所有口頭鷹架必須同步視覺化呈現。",
+      "startingScaffold": "Level 4 圖文並列步驟板＋書面關鍵詞庫，配同伴輪流發言提醒。",
+      "fadingStrategy": "待學生熟習流程後，撤去詳細書面解說，保留簡潔標題及重點詞彙提示。",
+      "pitfallAlerts": [
+        "嚴禁背向學生邊寫板邊講示範（Think-Aloud 必須配合字幕、重點詞或面向學生口述）。",
+        "小組協作時需先確立清晰視覺回合暗號，以免聽障學生錯過關鍵推論。"
+      ]
+    },
+    {
+      "senId": "vi",
+      "zpdFocus": "以清晰精準的口述語言、觸覺／立體模型或高對比大字材料取代純視覺示範，維持對等思考深度。",
+      "startingScaffold": "Level 5／4 具體口述步驟拆解配合立體教具觸摸定位，或大字高對比電子範本。",
+      "fadingStrategy": "由「成人逐項口述導引」逐步撤至「學生自行口頭覆述步驟清單並獨立操作」。",
+      "pitfallAlerts": [
+        "切勿只說「看這裡」「照這個顏色填」，所有鷹架與撤架暗號均須轉化為可聽或可觸訊息。",
+        "點字生使用電腦應考或作答時，須留意法定例外（開啟中文輸入法「顯示相關字詞」功能）。"
+      ]
+    },
+    {
+      "senId": "pd",
+      "zpdFocus": "嚴格區分「體能／精細動作負荷」與「認知理解 ZPD」：善用輔助器材或電腦減去非核心書寫壓力。",
+      "startingScaffold": "Level 4 減抄寫工作紙（圈選／排序／鍵盤輸入）＋清楚結構化思路框架。",
+      "fadingStrategy": "撤架對象應為「思考提示」，而非強行撤除學生必須的肢體輔助儀器或中段休息。",
+      "pitfallAlerts": [
+        "切勿將「操作速度慢／手部疲勞」誤判為「理解能力不足」而調低學術目標。",
+        "同儕協作時應安排平等認知角色（如策劃員、記錄員），避免淪為旁觀者。"
+      ]
+    },
+    {
+      "senId": "mi",
+      "zpdFocus": "先建立低壓安全感與「可撤回的微小步距」，讓學生在可控焦慮下逐步累積成功經驗。",
+      "startingScaffold": "Level 4 低風險「首題共做＋靜音求救卡（紅黃綠）」，提供選擇權減低失控感。",
+      "fadingStrategy": "由「個別私下核對首題」逐步遷移至「自主按清單完成一小段」，再邀請於小組內低壓分享。",
+      "pitfallAlerts": [
+        "避免突然點名當眾作答或以高壓計時催促，否則容易即時推入挫折與凍結區。",
+        "如學生正處於情緒波動期，應容許短暫暫停再重返原有 ZPD 步距。"
+      ]
+    },
+    {
+      "senId": "2e",
+      "zpdFocus": "實施「雙軌 ZPD 設計」：優勢思考軌維持高挑戰深度探究（防沉悶失焦），弱項輸出軌提供精準鷹架減負。",
+      "startingScaffold": "高階開放式任務（延伸／比較／變因設計）＋弱項專屬表達鷹架（心智圖／語音／框架）。",
+      "fadingStrategy": "在優勢領域快速撤去重複操練，並引導學生逐步發展自己適用的補償策略與自我調節工具。",
+      "pitfallAlerts": [
+        "切勿因單一輸出弱項（如字跡潦草或粗心）而把學生留在過淺的舒適區，或拒絕提供延伸挑戰。",
+        "提醒：雙重特殊資優並非獨立官方 SEN 分類，正式評估調適須按並存的官方 SEN 類別辦理。"
+      ]
+    }
+  ],
+  "strategies": [
+    {
+      "id": "zpd-i01",
+      "stage": "i_do",
+      "scaffoldType": "visual_anchor",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "idd", "sli", "hi"],
+      "title": "完整範例示範（Worked Example）",
+      "action": "開操練前先展示一題已完成且附步驟編號與顏色標記的範例（保留在板面或工作紙頂端），讓學生先看清「正確終點長什麼樣子」。",
+      "fadingCue": "連續 2 題能對照完成後，改為遮蓋最後一步的半成品範例（We Do）。",
+      "zeroCostTip": "在工作紙最頂印或寫好「範例題 0」，直接省卻口頭反覆重申格式。"
+    },
+    {
+      "id": "zpd-i02",
+      "stage": "i_do",
+      "scaffoldType": "language_frame",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "vi", "adhd", "2e"],
+      "title": "教師思考出聲法（Think-Aloud）",
+      "action": "解題或分析課文時，教師慢速口述自己內心的判斷與自我提問（如：「我先搵關鍵問句，懷疑要用除法，因為見到『平均分』⋯⋯」），同時在旁簡短標記關鍵詞。",
+      "fadingCue": "示範 1–2 題後反問全班：「老師呢一步應該問自己咩問題？」逐步交棒。",
+      "zeroCostTip": "固定使用三句自問口訣：「題目問咩？有咩線索？點樣驗證？」"
+    },
+    {
+      "id": "zpd-i03",
+      "stage": "i_do",
+      "scaffoldType": "task_chunking",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["idd", "adhd", "asd", "mi"],
+      "title": "微步驟任務分析（3–4 步拆解）",
+      "action": "把複雜學習任務（如撰寫段落、直式借位、科學記錄）拆成 3–4 個單一動詞小步驟，一步一示範，確保沒有隱形跳步。",
+      "fadingCue": "當學生能按順序準確複述 3–4 步後，把詳細句子精簡成單字提示（如：圈→列→算→核）。",
+      "zeroCostTip": "直接寫在白板右上角並保留至落堂，全程毋須再逐個重新講解。"
+    },
+    {
+      "id": "zpd-i04",
+      "stage": "i_do",
+      "scaffoldType": "visual_anchor",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "asd", "hi", "sli", "idd"],
+      "title": "正例與反例並排對照（Non-example）",
+      "action": "同時展示一題「正確做法」與一題刻意包含常見迷思的「典型錯誤」，由老師即場示範如何辨識陷阱並修正。",
+      "fadingCue": "學生熟悉錯誤模式後，於 We Do 階段改成由全班舉手「幫老師捉蟲」。",
+      "zeroCostTip": "直接利用歷年常見錯題（去識別化）手寫兩欄在白板，零影印成本。"
+    },
+    {
+      "id": "zpd-i05",
+      "stage": "i_do",
+      "scaffoldType": "language_frame",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["sli", "spld", "hi", "idd", "asd"],
+      "title": "新單元核心詞彙預教與實物連結",
+      "action": "講解主幹概念前 3 分鐘，先用生活例子、實物或簡單圖示預教 3–5 個關鍵術語，掃除「聽不懂詞彙」帶來的理解斷層。",
+      "fadingCue": "完成 1–2 次課堂練習後，逐步撤去圖示，改以學生口頭解釋詞義驗證掌握。",
+      "zeroCostTip": "用課室現成物品（間尺、水樽、紙張）即場示範，免除準備複雜教具。"
+    },
+    {
+      "id": "zpd-i06",
+      "stage": "i_do",
+      "scaffoldType": "task_chunking",
+      "grades": ["P1-P3"],
+      "senCategoryIds": ["idd", "adhd", "sli", "vi"],
+      "title": "「一步示範・一步停頓」慢節奏演練",
+      "action": "每示範完單一步驟即刻意停頓 3–5 秒，讓學生先觀察並消化，待老師確認目光與理解後才進入下一步，防止資訊塞車。",
+      "fadingCue": "學生能預告下一步時，將每步停頓合併成連續兩步示範。",
+      "zeroCostTip": "示範時用明確手勢或輕敲白板標記停頓點，完全零成本。"
+    },
+    {
+      "id": "zpd-i07",
+      "stage": "i_do",
+      "scaffoldType": "visual_anchor",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["2e", "asd", "spld", "hi"],
+      "title": "概念錨圖「先大局後細節」",
+      "action": "教授高小新單元時，先畫出簡單架構圖指出「舊知識 → 今日新重點 → 下堂目標」，助學生把新內容掛鈎於既有知識網絡。",
+      "fadingCue": "單元尾聲撤去填好文字的架構圖，改由學生自行補回關鍵分支。",
+      "zeroCostTip": "一分鐘內在白板畫三個圓圈加箭咀即可完成。"
+    },
+    {
+      "id": "zpd-i08",
+      "stage": "i_do",
+      "scaffoldType": "task_chunking",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["pd", "spld", "adhd", "mi"],
+      "title": "認知目標與書寫／操作負荷預先解耦",
+      "action": "開始示範前向全班講明本課核心目標（例如「今日只評有沒有搵啱因果關係，唔扣寫字快慢」），減輕外在表現焦慮。",
+      "fadingCue": "學生建立安全感後，在後續課堂逐步加入適量書面整理要求。",
+      "zeroCostTip": "口頭清楚宣告並於黑板圈出唯一成功標準（1 行字即可）。"
+    },
+    {
+      "id": "zpd-w01",
+      "stage": "we_do",
+      "scaffoldType": "task_chunking",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "idd", "mi", "2e"],
+      "title": "漸隱式半成品題目（Faded Worked Example）",
+      "action": "派發「題 1 已做好首兩步留尾步 → 題 2 只做首步留兩步 → 題 3 全由學生完成」的三階練習，平滑交出解題責任。",
+      "fadingCue": "當學生於留尾步題目達 80% 正確時，跳至留兩步或直接進入獨立題。",
+      "zeroCostTip": "直接在白板用不同顏色先寫好首步框架，學生只需抄錄關鍵空位即可。"
+    },
+    {
+      "id": "zpd-w02",
+      "stage": "we_do",
+      "scaffoldType": "language_frame",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["sli", "spld", "asd", "hi", "idd"],
+      "title": "句型啟動框＋迷你詞庫（Sentence Frame）",
+      "action": "在閱讀理解、科學解釋或人文討論中，提供句幹（如「我觀察到……，因此我推斷……」）及 4–6 個核心詞選擇。",
+      "fadingCue": "連續完成 2 句後，先遮蓋詞庫只留句首兩字，再撤去整個框架。",
+      "zeroCostTip": "把常用句型寫在 A4 過膠卡貼於課室前方，全年跨科共用。"
+    },
+    {
+      "id": "zpd-w03",
+      "stage": "we_do",
+      "scaffoldType": "visual_anchor",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["asd", "spld", "adhd", "hi", "2e"],
+      "title": "填充式骨架筆記（Guided Notes）",
+      "action": "師生共講時使用印好大綱標題與關鍵句幹的筆記紙，只留 3–5 個關鍵概念空格讓學生共同填上，保留腦力參與思考。",
+      "fadingCue": "熟習課堂節奏後，逐步增加空白位置，由「填單詞」過渡到「寫短句」。",
+      "zeroCostTip": "把教師講義關鍵詞用白紙條遮蓋再影印，3 分鐘完成。"
+    },
+    {
+      "id": "zpd-w04",
+      "stage": "we_do",
+      "scaffoldType": "visual_anchor",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "mi", "spld", "asd"],
+      "title": "首題共做＋「30 秒巡枱快簽」",
+      "action": "明確約定全班完成第 1 題即暫停，老師快速巡視或舉白板確認思路正確後再放行完成餘下題目，杜絕「一錯到底」的挫折感。",
+      "fadingCue": "信心與準確度穩定後，拉長至「每完成 3 題才作一次快速核對」。",
+      "zeroCostTip": "用紅／綠顏色印章或輕點桌面示意「方向啱，繼續」，既快又護自尊。"
+    },
+    {
+      "id": "zpd-w05",
+      "stage": "we_do",
+      "scaffoldType": "language_frame",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "sli", "idd", "vi"],
+      "title": "選擇題式鷹架提問（二選一／縮小範圍）",
+      "action": "當學生對開放式提問沉默時，改用「你覺得這一步要用乘定加？／比較似 A 定 B？」先讓學生成功參與判斷，再追問原因。",
+      "fadingCue": "連續 2 次選對並講出理由後，下一題改回半開放提問。",
+      "zeroCostTip": "完全零器材；注意配合 5 秒等待時間，避免太快搶答。"
+    },
+    {
+      "id": "zpd-w06",
+      "stage": "we_do",
+      "scaffoldType": "task_chunking",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "spld", "adhd", "2e"],
+      "title": "師生共同除錯（Find the Mistake）",
+      "action": "老師故意在板書中隱藏 1 個小錯誤（如漏寫單位、掉轉借位方向），與學生一同圈出並解釋怎樣修正，把「怕錯」轉化為「偵探遊戲」。",
+      "fadingCue": "當學生能主動找出 1–2 個常見錯誤，改請他交換檢查自己或同伴的草稿。",
+      "zeroCostTip": "直接在課堂白板解題時自然埋入小錯，學生參與度極高。"
+    },
+    {
+      "id": "zpd-w07",
+      "stage": "we_do",
+      "scaffoldType": "visual_anchor",
+      "grades": ["P1-P3"],
+      "senCategoryIds": ["idd", "adhd", "spld", "sli", "vi"],
+      "title": "摺紙分窗「一次只露兩題」",
+      "action": "將滿頁練習紙對摺或用空白紙遮住下半頁，與學生先聚焦完成首 1–2 題，降低「一眼望到好多題做唔完」的視覺壓迫。",
+      "fadingCue": "學生養成順暢啟動習慣後，逐步打開至半頁、最後整頁獨立面對。",
+      "zeroCostTip": "善用學生手邊的廢紙或直尺遮擋，完全免影印。"
+    },
+    {
+      "id": "zpd-w08",
+      "stage": "we_do",
+      "scaffoldType": "task_chunking",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["spld", "pd", "sli", "2e"],
+      "title": "先口頭共構大綱・再分步寫句",
+      "action": "作文或專題解說前，師生先用關鍵詞把「起承轉合」或「論點＋例子」口頭定好貼在白板，學生隨後只需按骨架填入核心句子。",
+      "fadingCue": "經過兩次練習後，改由學生自行畫出 3 格簡易大綱再給老師快速核對。",
+      "zeroCostTip": "直接用白板四個方格快速紀錄全班構思點子。"
+    },
+    {
+      "id": "zpd-t01",
+      "stage": "you_do_together",
+      "scaffoldType": "peer_social",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "adhd", "asd", "pd", "hi"],
+      "title": "雙人結構化分工（司機 × 領航員）",
+      "action": "配對完成題目時一人負責「讀題＋講步驟（領航員）」，另一人負責「落筆＋寫算式（司機）」，完成 1 題即對調角色，互相鷹架並減低單一弱項壓力。",
+      "fadingCue": "雙方皆熟習流程後，轉為「各做一題再互相口頭驗證」。",
+      "zeroCostTip": "只需在黑板寫明兩個角色名稱，用舉手轉換指令提醒對調。"
+    },
+    {
+      "id": "zpd-t02",
+      "stage": "you_do_together",
+      "scaffoldType": "peer_social",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["sli", "asd", "hi", "mi"],
+      "title": "輪流發言劇本卡（Talking Tokens）",
+      "action": "小組討論時每位成員發 2 張提示卡或膠粒，發言一句即放一張入中間；確保不善插話或聽障生亦有公平參與機會，防止健談生獨佔對話。",
+      "fadingCue": "組員養成輪流傾聽習慣後，撤走膠粒，保留眼神輪候暗號。",
+      "zeroCostTip": "用廢紙剪成小紙條或每人拿出兩支原子筆作代替物即可。"
+    },
+    {
+      "id": "zpd-t03",
+      "stage": "you_do_together",
+      "scaffoldType": "language_frame",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["asd", "sli", "2e", "spld"],
+      "title": "Think-Pair-Share「互聽再補充」句式",
+      "action": "雙人交流時必須先複述同伴重點再加自己意見（如：「我聽到你話……，我想補充……」），深化同儕認知碰撞與語言組織能力。",
+      "fadingCue": "討論純熟後撤去固定句式，鼓勵學生自由延伸追問「點解你會咁諗？」。",
+      "zeroCostTip": "只須在白板寫上兩句引導詞，即可即時提升小組對話質素。"
+    },
+    {
+      "id": "zpd-t04",
+      "stage": "you_do_together",
+      "scaffoldType": "peer_social",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["idd", "adhd", "spld", "2e"],
+      "title": "異質配對「3 步互檢清單」",
+      "action": "完成練習後與鄰座互換，只針對 3 項具體準則打剔（如：有冇圈關鍵詞？單位啱唔啱？步驟齊唔齊？），避免空泛說「做得好／做得差」。",
+      "fadingCue": "熟悉檢查維度後，撤去鄰座互換，改為學生自行使用該清單自評。",
+      "zeroCostTip": "在黑板列出 3 個符號記號，學生用鉛筆在旁打小剔即可。"
+    },
+    {
+      "id": "zpd-t05",
+      "stage": "you_do_together",
+      "scaffoldType": "task_chunking",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "pd", "asd", "hi", "2e"],
+      "title": "低焦慮明確小組角色卡",
+      "action": "專題或科學實驗預先分配具體任務（計時員、器材員、讀數／核對員、匯報員），確保肢障、自閉症及專注弱生皆有清晰貢獻位置。",
+      "fadingCue": "數次活動後鼓勵學生主動挑選想嘗試的新角色，拓寬能力區。",
+      "zeroCostTip": "口頭指派並寫在白板角落，讓每個組員隨時記得自己負責甚麼。"
+    },
+    {
+      "id": "zpd-t06",
+      "stage": "you_do_together",
+      "scaffoldType": "peer_social",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["2e", "spld", "adhd", "mi"],
+      "title": "同儕小老師「1 分鐘講清一題」",
+      "action": "邀請已掌握（位於獨立舒適區）的學生以 2 人一組教導剛理解的同伴，但規則為「只能給線索，不能代寫答案」，同時提升雙方元認知。",
+      "fadingCue": "當受教生可自行完成下一題時，雙方角色互換核對答案。",
+      "zeroCostTip": "提醒全班「只提示第一步，唔幫手抄答案」，零器材即推行。"
+    },
+    {
+      "id": "zpd-t07",
+      "stage": "you_do_together",
+      "scaffoldType": "visual_anchor",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "mi", "hi", "sli"],
+      "title": "小組迷你白板「先齊商量再齊舉」",
+      "action": "每組共用一塊迷你白板／草稿紙討論出答案後同步舉起，消除個別學生怕自己答錯被全班注視的心理壓力。",
+      "fadingCue": "信心建立後，過渡為各人先寫自己初步想法，再於組內比對統整。",
+      "zeroCostTip": "沒有迷你白板時，把 A4 廢紙套入透明膠袋配合白板筆即可重複使用。"
+    },
+    {
+      "id": "zpd-t08",
+      "stage": "you_do_together",
+      "scaffoldType": "fading_check",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["adhd", "spld", "asd", "2e"],
+      "title": "同伴「先自問 2 條再求師助」守則",
+      "action": "建立「Ask 3 Before Me」簡易規則：卡關時先看步驟卡→再問鄰座 1 條具體問題→仍未解決才舉黃卡找老師，培養主動求助與解難能力。",
+      "fadingCue": "學生逐步習慣主動查閱提示後，自然減少無目標即時叫老師的次數。",
+      "zeroCostTip": "在課室牆貼寫出「1. 睇卡 → 2. 問拍檔 → 3. 找老師」三步圖示。"
+    },
+    {
+      "id": "zpd-a01",
+      "stage": "you_do_alone",
+      "scaffoldType": "fading_check",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "adhd", "spld", "idd", "mi"],
+      "title": "「3 格漸減提示」獨立自檢條",
+      "action": "從完整文字步驟卡過渡到只印有 3 個關鍵圖標或單字的小紙條貼於筆盒角（如「圈・算・核」），學生獨力依序剔選完成。",
+      "fadingCue": "連續 3 堂能全對且不再盯看紙條時，收起紙條改為只作口頭提醒。",
+      "zeroCostTip": "讓學生親自用便利貼寫下自己最易忘記的 2–3 個單字。"
+    },
+    {
+      "id": "zpd-a02",
+      "stage": "you_do_alone",
+      "scaffoldType": "task_chunking",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "idd", "adhd", "2e", "pd"],
+      "title": "無提示「微變式遷移題（Near Transfer）」",
+      "action": "撤走所有範例與句架，出一題只更換數字、人物或生活情境的平行題，驗證學生是「真學會概念」抑或只是「照抄剛才板書」。",
+      "fadingCue": "若成功獨立完成，即可確認已穩固跨出該 ZPD；若卡住即短暫借用 Level 3 單詞線索。",
+      "zeroCostTip": "只需把剛教完的例題改兩個數字或主角即可成為遷移驗證題。"
+    },
+    {
+      "id": "zpd-a03",
+      "stage": "you_do_alone",
+      "scaffoldType": "fading_check",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["adhd", "mi", "asd", "spld"],
+      "title": "先等 5 秒・再自主試做撤架約定",
+      "action": "向學生溫和預告「今題老師唔會先講提示，俾你靜靜諗 5 秒試吓」，配合眼神或輕拍桌子鼓勵自主啟動，刻意打破即時依賴。",
+      "fadingCue": "若能穩定自行開首，逐步拉長自主時間至整道小題完成再核對。",
+      "zeroCostTip": "純教師互動節奏調整，立即降低「過度提醒」的習慣。"
+    },
+    {
+      "id": "zpd-a04",
+      "stage": "you_do_alone",
+      "scaffoldType": "fading_check",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["spld", "asd", "2e", "pd", "hi"],
+      "title": "個人「錯題一句話提示卡」自我建構",
+      "action": "完成獨立練習後，請學生自行總結一句給未來自己的提醒（如：「見到『相差』要大減細」），把老師提供的外在鷹架轉化為個人內在工具。",
+      "fadingCue": "測驗前讓學生用自己寫的提示卡溫習，取代老師派發標準筆記。",
+      "zeroCostTip": "直接寫於簿頁左上角空白處，免額外整理錯題簿。"
+    },
+    {
+      "id": "zpd-a05",
+      "stage": "you_do_alone",
+      "scaffoldType": "language_frame",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["sli", "spld", "idd", "hi", "2e"],
+      "title": "紅綠燈自信度退出券（Exit Ticket）",
+      "action": "落堂前 2 分鐘獨立完成 1 條基礎題，並圈選「綠：我識教人／黃：有少少卡／紅：聽日想再睇一次」，精準捕捉全班明日的 ZPD 起點。",
+      "fadingCue": "連續兩堂選綠且答案正確的學生，明日直接免做重複練習並安排延伸題。",
+      "zeroCostTip": "在練習簿角落畫圓圈填 R/Y/G 即可，連小紙條都可省掉。"
+    },
+    {
+      "id": "zpd-a06",
+      "stage": "you_do_alone",
+      "scaffoldType": "task_chunking",
+      "grades": ["P4-P6"],
+      "senCategoryIds": ["2e", "adhd", "spld"],
+      "title": "開放式「一題多解／變因挑戰」延伸框",
+      "action": "在同一張工作紙底部設自選挑戰框（「如果你已掌握上面 3 題，試找出第二個解法／改變一個條件會點？」），確保資優及 2E 學生維持在合適挑戰區。",
+      "fadingCue": "撤走提示框架，容許以口述、簡圖或算式自由表達高階思維。",
+      "zeroCostTip": "同一份工作紙底部加畫一個星號方框，無須另印差異版紙張。"
+    },
+    {
+      "id": "zpd-a07",
+      "stage": "you_do_alone",
+      "scaffoldType": "fading_check",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["asd", "hi", "mi", "pd"],
+      "title": "從「固定位置提示」遷移至「自主查詢」",
+      "action": "原本貼於書桌的步驟提示卡改放於課室後方公用牆或簿尾；需要時鼓勵學生自行決定何時走去翻閱，培養自我調節意識。",
+      "fadingCue": "紀錄學生主動翻查次數明顯減少後，即可視為成功內化撤架。",
+      "zeroCostTip": "把原本桌面過膠卡移貼壁報板，一秒完成環境撤架。"
+    },
+    {
+      "id": "zpd-a08",
+      "stage": "you_do_alone",
+      "scaffoldType": "fading_check",
+      "grades": ["P1-P3", "P4-P6"],
+      "senCategoryIds": ["spld", "sli", "idd", "vi", "2e"],
+      "title": "「做一次・講得出」口頭後設總結",
+      "action": "學生獨立完成任務後，花 20 秒口頭回答：「你剛才用咗邊招幫自己？下次無提示你會記住邊步？」讓成功經驗變成可遷移策略。",
+      "fadingCue": "能主動說出策略的學生，代表已達 Level 1 完全自主階段。",
+      "zeroCostTip": "落堂收簿時順帶低聲問一句，自然不打斷課堂節奏。"
+    }
+  ]
+}

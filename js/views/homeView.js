@@ -51,7 +51,7 @@ export function renderHomeView(container, ctx) {
         <button type="button" class="role-cta-card role-cta-teacher" id="home-btn-teacher">
           <span class="role-cta-icon">${getIconSvg('teacher')}</span>
           <span class="role-cta-title">我是教師</span>
-          <p class="role-cta-desc">三大任務主軸：日常教學與活動（含 VARK 多感官支援、5 科分層及體育／視藝／旅行共融）、行為與家校溝通話術庫，以及評估合規工具。</p>
+          <p class="role-cta-desc">三大任務主軸：日常教學與活動（含 ZPD 鷹架設計、VARK 多感官、5 科分層及體育／視藝／旅行共融）、行為與家校溝通話術庫，以及評估合規工具。</p>
           <span class="role-cta-arrow">進入教師專業專區 ${getIconSvg('arrow-right')}</span>
         </button>
 
@@ -102,6 +102,10 @@ export function renderHomeView(container, ctx) {
         </div>
       </div>
       <div class="grid-3">
+        <a href="#teacher/zpd" class="tool-mini-card">
+          <strong>${getIconSvg('mountain')} ZPD 近側發展區鷹架設計</strong>
+          <span>3 區間定位器、5 級提示撤架階梯與 32 項 GRR 策略，匯出 Zero-PII A4 設計單。</span>
+        </a>
         <a href="#teacher/vark" class="tool-mini-card">
           <strong>${getIconSvg('eye')} VARK 多感官課堂支援（含觀察快測）</strong>
           <span>12 項課堂觀察快測、10 類 SEN/2E 避坑對照與 32 項策略，即時生成 A4 多感官備課單。</span>

@@ -3408,3 +3408,338 @@ html[data-theme="high-contrast"] .vark-cov-pill.is-covered {
   font-weight: 700;
   color: var(--sheet-accent, var(--primary));
 }
+
+/* =========================================================
+   ZPD Scaffolding & Gradual Release (GRR) Styles
+   Follows Teacher Green (#15803D) / Ivory / High Contrast
+   ========================================================= */
+
+.zpd-crosslink-banner {
+  border-left: 4px solid var(--teacher-accent);
+  background: var(--teacher-tint);
+  border-color: var(--teacher-border);
+}
+html[data-theme="high-contrast"] .zpd-crosslink-banner {
+  background: #0D0D0D;
+  border-color: #FFE600;
+}
+
+.zpd-intro-banner {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  background: var(--primary-tint);
+  border: 1px solid var(--primary-border);
+  border-left: 5px solid var(--primary);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+  color: var(--text-body);
+  font-size: 0.94rem;
+  line-height: 1.55;
+  min-width: 0;
+  max-width: 100%;
+}
+.zpd-intro-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+html[data-theme="high-contrast"] .zpd-intro-banner {
+  background: #0D0D0D;
+  border-color: #FFE600;
+  color: #FFFFFF;
+}
+html[data-theme="high-contrast"] .zpd-intro-icon {
+  background: #1F1F00;
+  color: #FFE600;
+}
+
+/* 3-zone overview strip */
+.zpd-zones-visual {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+@media (min-width: 640px) {
+  .zpd-zones-visual {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.zpd-mini-zone {
+  padding: 0.5rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-size: 0.84rem;
+}
+.zpd-mini-zone span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+.zpd-mini-zone.zpd-zone-independent {
+  border-top: 3px solid #64748B;
+}
+.zpd-mini-zone.zpd-zone-zpd {
+  border-top: 3px solid #15803D;
+  background: #F0FDF4;
+}
+.zpd-mini-zone.zpd-zone-frustration {
+  border-top: 3px solid #B45309;
+  background: #FFFBEB;
+}
+html[data-theme="high-contrast"] .zpd-mini-zone {
+  background: #141400 !important;
+  border-color: #FFE600 !important;
+  color: #FFE600;
+}
+html[data-theme="high-contrast"] .zpd-mini-zone span {
+  color: #FFFFFF;
+}
+
+/* Classroom ZPD Locator */
+.zpd-locator-body {
+  margin-top: 0.9rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border-color);
+  min-width: 0;
+  max-width: 100%;
+}
+.zpd-zone-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+  min-width: 0;
+}
+@media (min-width: 900px) {
+  .zpd-zone-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.zpd-zone-col {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.75rem;
+  min-width: 0;
+}
+.zpd-zone-col.zpd-zone-independent { border-top: 4px solid #64748B; }
+.zpd-zone-col.zpd-zone-zpd { border-top: 4px solid #15803D; }
+.zpd-zone-col.zpd-zone-frustration { border-top: 4px solid #B45309; }
+html[data-theme="high-contrast"] .zpd-zone-col {
+  border-color: #FFE600;
+}
+.zpd-result-box {
+  margin-top: 0.95rem;
+  padding: 0.95rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--primary-border);
+  border-left: 5px solid var(--primary);
+  border-radius: var(--radius-md);
+  min-width: 0;
+}
+
+/* 5-Level Prompt Hierarchy Ladder */
+.zpd-ladder-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  gap: 0.45rem;
+}
+@media (min-width: 640px) {
+  .zpd-ladder-bar {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+.zpd-ladder-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  min-height: 54px;
+  padding: 0.5rem 0.45rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-color);
+  background: var(--bg-subtle);
+  color: var(--text-main);
+  font-family: inherit;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+.zpd-ladder-step:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.zpd-ladder-step[aria-selected="true"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-contrast);
+  box-shadow: var(--shadow-xs);
+}
+.zpd-ladder-code {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.zpd-ladder-tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.92;
+}
+.zpd-ladder-detail {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1rem;
+}
+.zpd-script-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.8rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.zpd-fading-box {
+  background: var(--badge-std-bg);
+  color: var(--badge-std-text);
+  border: 1px solid var(--badge-std-border);
+  border-left: 4px solid var(--badge-std-text);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.8rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+html[data-theme="high-contrast"] .zpd-fading-box {
+  background: #052014;
+  color: #FFE600;
+  border-color: #FFE600;
+}
+
+/* GRR Stage Pills & Coverage Bar */
+.zpd-stage-pill,
+.zpd-cov-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.18rem 0.52rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.25;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+.zpd-stage-pill .icon-svg {
+  width: 12px;
+  height: 12px;
+}
+.zpd-stage-pill.zpd-stage-i_do { background: #FEF3C7; color: #92400E; border-color: #FCD34D; }
+.zpd-stage-pill.zpd-stage-we_do { background: #E0F2FE; color: #075985; border-color: #7DD3FC; }
+.zpd-stage-pill.zpd-stage-you_do_together { background: #EDE9FE; color: #5B21B6; border-color: #C4B5FD; }
+.zpd-stage-pill.zpd-stage-you_do_alone { background: #DCFCE7; color: #166534; border-color: #86EFAC; }
+
+.zpd-cov-pill {
+  border-style: dashed;
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-subtle);
+  opacity: 0.85;
+}
+.zpd-cov-pill.is-covered {
+  opacity: 1;
+  border-style: solid;
+}
+.zpd-cov-pill.is-covered.zpd-stage-i_do { background: #FEF3C7; color: #92400E; border-color: #D97706; }
+.zpd-cov-pill.is-covered.zpd-stage-we_do { background: #E0F2FE; color: #075985; border-color: #0284C7; }
+.zpd-cov-pill.is-covered.zpd-stage-you_do_together { background: #EDE9FE; color: #5B21B6; border-color: #7C3AED; }
+.zpd-cov-pill.is-covered.zpd-stage-you_do_alone { background: #DCFCE7; color: #166534; border-color: #15803D; }
+
+html[data-theme="high-contrast"] .zpd-stage-pill,
+html[data-theme="high-contrast"] .zpd-cov-pill.is-covered {
+  background: #FFE600;
+  color: #000000;
+  border-color: #FFE600;
+}
+
+.vark-cov-status.is-warning {
+  color: var(--badge-exempt-text);
+  font-weight: 700;
+}
+html[data-theme="high-contrast"] .vark-cov-status.is-warning {
+  color: #FFE600;
+}
+.zpd-fading-warning {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--badge-exempt-bg);
+  color: var(--badge-exempt-text);
+  border: 1px solid var(--badge-exempt-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+html[data-theme="high-contrast"] .zpd-fading-warning {
+  background: #1A1A00;
+  color: #FFE600;
+  border-color: #FFE600;
+}
+
+/* 2-Column Responsive Stage Grid (generous card width for 4 GRR stages) */
+.zpd-stage-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  min-width: 0;
+  max-width: 100%;
+}
+@media (min-width: 900px) {
+  .zpd-stage-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Explicit Fading Cue strip inside strategy cards */
+.zpd-fading-cue {
+  background: var(--badge-cond-bg);
+  color: var(--badge-cond-text);
+  border: 1px solid var(--badge-cond-border);
+  border-left: 4px solid var(--badge-cond-text);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.7rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+html[data-theme="high-contrast"] .zpd-fading-cue {
+  background: #0D1B2A;
+  color: #FFE600;
+  border-color: #FFE600;
+}
+
+/* ZPD Lesson Scaffold A4 Sheet */
+.zpd-lesson-sheet {
+  padding: 1rem;
+  border: 1.5px solid var(--primary-border);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+}
+.zpd-plan-body .prep-stage-group li {
+  line-height: 1.55;
+  margin-bottom: 0.55rem;
+}
+.zpd-plan-body .prep-stage-group li .zpd-stage-pill {
+  vertical-align: middle;
+  margin-right: 0.35rem;
+}
