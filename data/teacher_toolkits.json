@@ -115,7 +115,9 @@
           "V",
           "A",
           "K"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "課堂中能正確認讀 4–5 個核心字詞後，由彩色部件提示改為只出示純文字字卡。"
       },
       {
         "id": "chi-02",
@@ -140,7 +142,9 @@
           "V",
           "A",
           "R"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "當學生能穩定跟讀兩段不跳行後，改為自行以手指或普通直尺追蹤段落。"
       },
       {
         "id": "chi-03",
@@ -165,7 +169,9 @@
           "V",
           "A",
           "K"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "連續口述 2 句完整句子後，先撤走動詞卡，只保留四格圖板作提示。"
       },
       {
         "id": "chi-04",
@@ -189,7 +195,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "you_do_alone",
+        "fadingCue": "熟悉思維導圖整理後，撤除老師提供的分支標題，改由學生自行擬定關鍵詞。"
       },
       {
         "id": "chi-05",
@@ -214,7 +222,9 @@
         "varkChannels": [
           "R",
           "K"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "當核心句型掌握穩定，可按手部耐力逐步由純圈選過渡至填寫關鍵詞短句。"
       },
       {
         "id": "chi-06",
@@ -239,7 +249,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "寫作啟動順暢兩次後，先遮蓋開首句框架，只留好詞提示供自主選用。"
       },
       {
         "id": "chi-07",
@@ -263,7 +275,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "學生能用自己的話解釋比喻義後，於閱讀理解改由其自行辨識並畫出引申義。"
       },
       {
         "id": "eng-01",
@@ -288,7 +302,9 @@
         "varkChannels": [
           "V",
           "A"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "能準確拼讀同一音節組 3 個生字後，撤走彩色斜線標記測試純文字認讀。"
       },
       {
         "id": "eng-02",
@@ -313,7 +329,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "連續完成 2–3 句造句後，先撤去 Sentence Frame 句幹，僅保留 Word Bank。"
       },
       {
         "id": "eng-03",
@@ -338,7 +356,9 @@
         "varkChannels": [
           "A",
           "R"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "熟習預覽圈詞習慣後，將每題後的停頓縮短並交由學生自行標示題幹關鍵字。"
       },
       {
         "id": "eng-04",
@@ -362,7 +382,9 @@
         "varkChannels": [
           "K",
           "A"
-        ]
+        ],
+        "zpdStage": "you_do_together",
+        "fadingCue": "與同伴完成 TPR 動作配對 2 輪後，轉為無動作只聽口令舉詞卡或造句。"
       },
       {
         "id": "eng-05",
@@ -386,7 +408,9 @@
         "varkChannels": [
           "V",
           "K"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "書寫 b/d/p/q 鏡像錯誤明顯減少後，收起桌面視覺提示條測試獨立拼寫。"
       },
       {
         "id": "eng-06",
@@ -410,7 +434,9 @@
         "varkChannels": [
           "A",
           "R"
-        ]
+        ],
+        "zpdStage": "you_do_alone",
+        "fadingCue": "掌握文章情節與語音初稿後，引導學生自行用 1–2 條準則覆檢並修正句型。"
       },
       {
         "id": "eng-07",
@@ -434,7 +460,9 @@
         "varkChannels": [
           "A",
           "R"
-        ]
+        ],
+        "zpdStage": "you_do_together",
+        "fadingCue": "小組對話流暢兩次後，撤去固定問答劇本，鼓勵自由追問一個延伸問題。"
       },
       {
         "id": "math-01",
@@ -458,7 +486,9 @@
         "varkChannels": [
           "K",
           "V"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "學生透過實物操作講清原理兩次後，轉入圖像（畫圖），最後才撤至純算式。"
       },
       {
         "id": "math-02",
@@ -483,7 +513,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "連續兩題能自行畫對棒形圖後，改為只在卡點給予單一關鍵詞提示。"
       },
       {
         "id": "math-03",
@@ -507,7 +539,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "直式運算對位穩定後，由彩色位值欄過渡至普通單線格紙獨立計算。"
       },
       {
         "id": "math-04",
@@ -531,7 +565,9 @@
         "varkChannels": [
           "R",
           "K"
-        ]
+        ],
+        "zpdStage": "you_do_alone",
+        "fadingCue": "前測已達標者直接撤去重複操練，於開放探究題僅作後設自檢與分享。"
       },
       {
         "id": "math-05",
@@ -556,7 +592,9 @@
         "varkChannels": [
           "R",
           "V"
-        ]
+        ],
+        "zpdStage": "you_do_alone",
+        "fadingCue": "完成星號必做題並解釋思路後，邀請學生自選 1 題進階題測試遷移能力。"
       },
       {
         "id": "math-06",
@@ -580,7 +618,9 @@
         "exampleTip": "亦可附上「步驟檢查表」（列式→計算→寫單位），培養自我監控習慣。",
         "varkChannels": [
           "R"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "當答句結構已內化，先撤去預印填空答句框，由學生自行補寫單位及結論。"
       },
       {
         "id": "math-07",
@@ -604,7 +644,9 @@
         "varkChannels": [
           "V",
           "K"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "學生能獨立對齊刻度讀數後，轉由其自行選擇合適輔助尺規完成量度。"
       },
       {
         "id": "hum-01",
@@ -629,7 +671,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "能按先後排列關鍵事件後，撤去相片提示改由學生以關鍵詞口述時序。"
       },
       {
         "id": "hum-02",
@@ -655,7 +699,9 @@
           "V",
           "A",
           "K"
-        ]
+        ],
+        "zpdStage": "you_do_together",
+        "fadingCue": "熟習表達立場後，撤去理由選項卡，改由組員先複述再補充個人論點。"
       },
       {
         "id": "hum-03",
@@ -680,7 +726,9 @@
           "V",
           "A",
           "K"
-        ]
+        ],
+        "zpdStage": "you_do_together",
+        "fadingCue": "組員完成兩次順利協作後，輪換新角色並逐步減少老師的報時介入。"
       },
       {
         "id": "hum-04",
@@ -704,7 +752,9 @@
         "varkChannels": [
           "V",
           "A"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "完成 2 組「以前 vs 今日」對照後，撤走句型卡測試獨立口頭比較。"
       },
       {
         "id": "hum-05",
@@ -733,7 +783,9 @@
           "A",
           "R",
           "K"
-        ]
+        ],
+        "zpdStage": "you_do_alone",
+        "fadingCue": "熟悉分段檢核後，改由學生於下一次專題自行訂立進度日期與自評標準。"
       },
       {
         "id": "hum-06",
@@ -757,7 +809,9 @@
         "varkChannels": [
           "R",
           "V"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "能準確抽取段落重點後，撤去預先標示的段落提示，測試獨立篩選資料。"
       },
       {
         "id": "hum-07",
@@ -781,7 +835,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "學生熟習外出流程後，改由其自行對照預告單提醒同行夥伴下一站安排。"
       },
       {
         "id": "sci-01",
@@ -808,7 +864,9 @@
           "V",
           "A",
           "K"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "全班熟習靜止暗號兩次後，改以無聲手勢提醒，減少老師重複口頭警告。"
       },
       {
         "id": "sci-02",
@@ -836,7 +894,9 @@
           "V",
           "R",
           "K"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "熟悉 POE 流程後，撤去 E 欄原因詞庫，改由學生自行寫出或口述推論。"
       },
       {
         "id": "sci-03",
@@ -861,7 +921,9 @@
         "varkChannels": [
           "K",
           "V"
-        ]
+        ],
+        "zpdStage": "you_do_together",
+        "fadingCue": "完成安全分工合作後，鼓勵學生在下個實驗主動挑選想挑戰的新操作角色。"
       },
       {
         "id": "sci-04",
@@ -884,7 +946,9 @@
         "varkChannels": [
           "K",
           "A"
-        ]
+        ],
+        "zpdStage": "you_do_alone",
+        "fadingCue": "撤去探究步驟提示，讓學生自行設計單一變因測試並以簡短方式匯報結果。"
       },
       {
         "id": "sci-05",
@@ -910,7 +974,9 @@
         "varkChannels": [
           "V",
           "A"
-        ]
+        ],
+        "zpdStage": "you_do_alone",
+        "fadingCue": "連環圖標註穩固後，引導學生為箭嘴補充一句完整科學解釋句作進階遷移。"
       },
       {
         "id": "sci-06",
@@ -935,7 +1001,9 @@
         "varkChannels": [
           "V",
           "R"
-        ]
+        ],
+        "zpdStage": "we_do",
+        "fadingCue": "核心術語配對正確率達標後，遮去圖鑑例句改以生活新例子測試獨立辨識。"
       },
       {
         "id": "sci-07",
@@ -960,7 +1028,9 @@
           "V",
           "A",
           "R"
-        ]
+        ],
+        "zpdStage": "i_do",
+        "fadingCue": "學生能提前留意重點字幕後，逐步減少播放前的細部預告，保留字幕輔助。"
       }
     ]
   },
@@ -1131,7 +1201,10 @@
           "teacherAction": "於默書前最少 5 日清楚標示目標字詞或段落，避免臨時加默或改動範圍。",
           "parentGuide": "將範圍貼在顯眼位置，每日只溫習一小部分，避免最後一晚通宵死背。",
           "complianceType": "standard",
-          "complianceNote": "屬日常教學支援與家校配合，適用所有年級。"
+          "complianceNote": "屬日常教學支援與家校配合，適用所有年級。",
+          "zpdLevel": 2,
+          "zpdLevelLabel": "L2 環境減負",
+          "zpdFadingTip": "屬公平預備安排，可持續保留，毋須急於撤除。"
         },
         {
           "id": "pre-chunk-study",
@@ -1147,7 +1220,10 @@
           "teacherAction": "為家長提供按日劃分的微溫習格（Day 1 至 Day 4），協助學生建立起步節奏。",
           "parentGuide": "用計時器每晚溫習 10 分鐘，完成 3–4 詞即打勾鼓勵，保持正面情緒。",
           "complianceType": "standard",
-          "complianceNote": "屬良好學習策略，不改變考核性質。"
+          "complianceNote": "屬良好學習策略，不改變考核性質。",
+          "zpdLevel": 4,
+          "zpdLevelLabel": "L4 結構鷹架",
+          "zpdFadingTip": "連續 2 次達標後，可嘗試由每晚 3–4 詞逐步增至 5–6 詞。"
         },
         {
           "id": "pre-chi-radical",
@@ -1162,7 +1238,10 @@
           "teacherAction": "默前課堂用不同顏色標出重點部首、易漏筆畫及字形結構口訣（如左窄右寬）。",
           "parentGuide": "與孩子用手在空氣中寫字、用顏色筆描出部首，或用貼紙覆蓋難字再猜寫。",
           "complianceType": "standard",
-          "complianceNote": "屬多感官識字教學法，適用所有年級。"
+          "complianceNote": "屬多感官識字教學法，適用所有年級。",
+          "zpdLevel": 4,
+          "zpdLevelLabel": "L4 結構鷹架",
+          "zpdFadingTip": "熟習常用偏旁結構後，逐步改為只標示最易混淆的 1–2 個部件。"
         },
         {
           "id": "pre-eng-phonics",
@@ -1177,7 +1256,10 @@
           "teacherAction": "提供已分音節與標示母音組合的詞彙表，引導學生邊讀音邊拼寫而非逐個字母死記。",
           "parentGuide": "溫習時先和孩子拍手數音節，讀準發音後再默寫，可把易錯組合塗上螢光色。",
           "complianceType": "standard",
-          "complianceNote": "屬英語拼讀教學策略，適用所有年級。"
+          "complianceNote": "屬英語拼讀教學策略，適用所有年級。",
+          "zpdLevel": 4,
+          "zpdLevelLabel": "L4 結構鷹架",
+          "zpdFadingTip": "掌握音節規律後，逐步撤走色彩拆音標記，練習辨認純文字生詞。"
         },
         {
           "id": "pre-eng-audio",
@@ -1192,7 +1274,10 @@
           "teacherAction": "於校內安全學習平台發放詞語與句子慢速朗讀錄音，確保聽覺與字形同步配對。",
           "parentGuide": "讓孩子跟讀 2 次再默寫，有助改善發音分辨與聽覺記憶。",
           "complianceType": "standard",
-          "complianceNote": "屬標準溫習資源支援。"
+          "complianceNote": "屬標準溫習資源支援。",
+          "zpdLevel": 3,
+          "zpdLevelLabel": "L3 局部線索",
+          "zpdFadingTip": "由跟讀錄音逐步過渡至「先自行試讀、遇困難才播音檔核對」。"
         }
       ],
       "duringDictation": [
@@ -1210,7 +1295,10 @@
           "teacherAction": "觀察學生停筆情況，放慢語速、逐詞停頓，並按相同標準多讀 1 次重點詞組。",
           "parentGuide": "家居練習時亦用穩定平和的語速，等孩子寫完一詞再讀下一詞。",
           "complianceType": "standard",
-          "complianceNote": "教育局指引明列之標準評估調適（不改變考核性質）。"
+          "complianceNote": "教育局指引明列之標準評估調適（不改變考核性質）。",
+          "zpdLevel": 2,
+          "zpdLevelLabel": "L2 環境減負",
+          "zpdFadingTip": "屬標準公平調適，可按需要長期維持，避免因趕速度導致挫敗。"
         },
         {
           "id": "dur-wide-grid",
@@ -1226,7 +1314,10 @@
           "teacherAction": "提供格線較寬或行距較疏的默書紙（象牙色紙可減少反光），並標示每行序號。",
           "parentGuide": "家居練習可使用相同寬格或象牙色紙張，幫助孩子習慣穩定的空間感。",
           "complianceType": "standard",
-          "complianceNote": "屬試卷編排標準調適，適用各級及呈分試。"
+          "complianceNote": "屬試卷編排標準調適，適用各級及呈分試。",
+          "zpdLevel": 2,
+          "zpdLevelLabel": "L2 環境減負",
+          "zpdFadingTip": "屬標準視覺／書寫減負，可長期保留而不影響考核本質。"
         },
         {
           "id": "dur-double-line",
@@ -1242,7 +1333,10 @@
           "teacherAction": "容許學生隔行書寫以免字跡擠迫；只要字詞部件正確可辨認，絕不因美觀或手震扣分。",
           "parentGuide": "在家默書時先著重「寫對結構／拼法」，切勿因字體不夠漂亮而叫孩子擦掉重寫。",
           "complianceType": "standard",
-          "complianceNote": "符合無障礙評分公平性原則。"
+          "complianceNote": "符合無障礙評分公平性原則。",
+          "zpdLevel": 2,
+          "zpdLevelLabel": "L2 環境減負",
+          "zpdFadingTip": "屬標準排版調適，可持續保留讓學生專注於字形回憶而非壓迫排版。"
         },
         {
           "id": "dur-extra-time",
@@ -1258,7 +1352,10 @@
           "teacherAction": "於默書結束後預留額外時間供學生補全思考及自行覆核漏字／標點。",
           "parentGuide": "家溫時練習先寫完有信心的詞語，留最後 2 分鐘覆核一次。",
           "complianceType": "standard",
-          "complianceNote": "屬標準時間調適（呈分試如屬正式評估需按專業建議及校本機制執行）。"
+          "complianceNote": "屬標準時間調適（呈分試如屬正式評估需按專業建議及校本機制執行）。",
+          "zpdLevel": 2,
+          "zpdLevelLabel": "L2 環境減負",
+          "zpdFadingTip": "屬標準評估時間調適，若客觀需要可持續沿用，不建議強行撤除。"
         },
         {
           "id": "dur-front-seat",
@@ -1274,7 +1371,10 @@
           "teacherAction": "安排免干擾座位並確保關窗減噪，方便學生聽清朗讀及看見口型。",
           "parentGuide": "在家默書前先清理桌面雜物並關掉電視，營造寧靜環境。",
           "complianceType": "standard",
-          "complianceNote": "屬考室環境標準調適，成績表不宜註明。"
+          "complianceNote": "屬考室環境標準調適，成績表不宜註明。",
+          "zpdLevel": 2,
+          "zpdLevelLabel": "L2 環境減負",
+          "zpdFadingTip": "屬標準課室環境支援，可穩定保留以減低環境干擾。"
         },
         {
           "id": "dur-face-read",
@@ -1290,7 +1390,10 @@
           "teacherAction": "切忌背向學生或邊行邊讀；聽障學生須確保助聽器／調頻系統正常運作並避免背光。",
           "parentGuide": "家中練習時坐在孩子對面清晰讀音，讓孩子能配合口型辨音。",
           "complianceType": "standard",
-          "complianceNote": "屬聽覺友善標準調適。"
+          "complianceNote": "屬聽覺友善標準調適。",
+          "zpdLevel": 2,
+          "zpdLevelLabel": "L2 環境減負",
+          "zpdFadingTip": "屬良好教學與聽障友善常規，建議長期維持。"
         },
         {
           "id": "dur-visual-cue",
@@ -1306,7 +1409,10 @@
           "teacherAction": "每讀新一句時於白板標記題號，必要時按約定手勢提醒學生轉入下一句（絕不涉及答案提示）。",
           "parentGuide": "可用手指輕指默書格位，協助孩子保持專注不漏空。",
           "complianceType": "standard",
-          "complianceNote": "屬客觀專注提醒標準調適。"
+          "complianceNote": "屬客觀專注提醒標準調適。",
+          "zpdLevel": 3,
+          "zpdLevelLabel": "L3 局部線索",
+          "zpdFadingTip": "當學生能穩定跟上句子節奏後，可由每次輕拍改為只在換段時提示。"
         },
         {
           "id": "dur-allow-skip",
@@ -1322,7 +1428,10 @@
           "teacherAction": "事前與學生約定「唔識就畫個小圓圈留空，繼續跟下一句」，防止整段卡死崩潰。",
           "parentGuide": "提醒孩子「留空唔等於失敗，最重要係完成後面識寫嘅字」。",
           "complianceType": "standard",
-          "complianceNote": "屬考試情緒管理與作答策略支援。"
+          "complianceNote": "屬考試情緒管理與作答策略支援。",
+          "zpdLevel": 3,
+          "zpdLevelLabel": "L3 局部線索",
+          "zpdFadingTip": "屬有效自我調節策略；熟習後鼓勵學生自行在難字旁畫圈跳過。"
         },
         {
           "id": "dur-mod-core-words",
@@ -1338,7 +1447,10 @@
           "teacherAction": "按學生能力精選核心目標詞彙，維持成功感及學習動機；須記錄於學生支援摘要。",
           "parentGuide": "與學校協調鎖定同一份核心範圍，集中火力熟記而非全面轟炸。",
           "complianceType": "modification",
-          "complianceNote": "改動了考核範圍，屬校內進展性調適，不適用於呈分試／公開試；高小須向家長清楚解釋銜接安排。"
+          "complianceNote": "改動了考核範圍，屬校內進展性調適，不適用於呈分試／公開試；高小須向家長清楚解釋銜接安排。",
+          "zpdLevel": 5,
+          "zpdLevelLabel": "L5 降階減量",
+          "zpdFadingTip": "校內進展性調適：核心字詞穩定達標兩次後，每次增加 2 個進階詞；小五／小六須檢視呈分試銜接。"
         },
         {
           "id": "dur-mod-chi-hints",
@@ -1353,7 +1465,10 @@
           "teacherAction": "將整段默寫改為「填寫重點字詞」或附干擾項供詞選擇，減輕輸出負荷。",
           "parentGuide": "在家先練習認讀整句，再試著遮蓋目標字詞自行填充。",
           "complianceType": "modification",
-          "complianceNote": "改動了考核形式與難度，屬校內專用調適，須經支援會議議決並向家長說明與呈分試之分別。"
+          "complianceNote": "改動了考核形式與難度，屬校內專用調適，須經支援會議議決並向家長說明與呈分試之分別。",
+          "zpdLevel": 5,
+          "zpdLevelLabel": "L5 降階減量",
+          "zpdFadingTip": "校內進展性調適：由「供詞填充」逐步撤至「首字／部首提示」，目標過渡至無提示標準默書。"
         },
         {
           "id": "dur-mod-eng-wordbank",
@@ -1368,7 +1483,10 @@
           "teacherAction": "在默書紙上給予首字母與字母底線（如 a _ _ _ _）或簡易選詞庫，保留詞義與聽音連結。",
           "parentGuide": "溫習時引導孩子先聽首音與尾音，建立自主猜拼信心。",
           "complianceType": "modification",
-          "complianceNote": "改動了考核形式與難度，屬校內專用調適，不適用於呈分試／公開試。"
+          "complianceNote": "改動了考核形式與難度，屬校內專用調適，不適用於呈分試／公開試。",
+          "zpdLevel": 5,
+          "zpdLevelLabel": "L5 降階減量",
+          "zpdFadingTip": "校內進展性調適：由「完整 Word Bank」撤至「首字母＋字數底線」，再逐步過渡至標準默書。"
         },
         {
           "id": "dur-mod-positive-score",
@@ -1384,7 +1502,10 @@
           "teacherAction": "計算寫對字詞給予肯定分數（如每寫對一字加分、錯字不倒扣至零分），避免挫敗。",
           "parentGuide": "與孩子數算「今次比上次多寫啱幾多個字」，強調進步而非扣咗幾多分。",
           "complianceType": "modification",
-          "complianceNote": "若僅個別學生用給分制而全級用扣分制，則屬改變評分準則；須按校本政策於成績表註明及不適用呈分試。"
+          "complianceNote": "若僅個別學生用給分制而全級用扣分制，則屬改變評分準則；須按校本政策於成績表註明及不適用呈分試。",
+          "zpdLevel": 4,
+          "zpdLevelLabel": "L4 結構鷹架",
+          "zpdFadingTip": "校內計分改動：如全級用扣分制而個別改給分制，須於成績表註明，並配合目標進步逐步檢討銜接。"
         }
       ],
       "postDictation": [
@@ -1402,7 +1523,10 @@
           "teacherAction": "以「每錯字只訂正 1–2 次＋圈出易錯部位」替代罰抄一整行，保護寫作動機。",
           "parentGuide": "訂正時陪孩子講出「呢個字邊一劃最容易漏」，用紅筆圈起即可，不作長篇罰抄。",
           "complianceType": "standard",
-          "complianceNote": "屬正向回饋及有效學習習慣，不影響成績公平性。"
+          "complianceNote": "屬正向回饋及有效學習習慣，不影響成績公平性。",
+          "zpdLevel": 2,
+          "zpdLevelLabel": "L2 環境減負",
+          "zpdFadingTip": "屬高效學習策略，建議長期以精準訂正代替無效機械罰抄。"
         },
         {
           "id": "post-highlight-correct",
@@ -1418,7 +1542,10 @@
           "teacherAction": "批改時先以綠色勾號或印章肯定學生寫對或寫對一半的部件，再挑 2–3 個最常見錯字作下週重點。",
           "parentGuide": "回家檢視默書簿時，先稱讚孩子做對的地方，再一起挑選 1–2 個字做明日小挑戰。",
           "complianceType": "standard",
-          "complianceNote": "屬正向評估回饋策略。"
+          "complianceNote": "屬正向評估回饋策略。",
+          "zpdLevel": 1,
+          "zpdLevelLabel": "L1 自主遷移",
+          "zpdFadingTip": "建立正向動機後，可進一步讓學生自行數出並圈出「今日新記實的字」。"
         },
         {
           "id": "post-specific-praise",
@@ -1434,7 +1561,10 @@
           "teacherAction": "於默書簿寫上簡短具體評語（如「今日全段無留空、聽詞比上次專心！」），不與全班比較排名。",
           "parentGuide": "肯定孩子運用過的方法（如「你有用部首法記住呢個字，好叻！」）。",
           "complianceType": "standard",
-          "complianceNote": "屬促進學習的評估回饋。"
+          "complianceNote": "屬促進學習的評估回饋。",
+          "zpdLevel": 1,
+          "zpdLevelLabel": "L1 自主遷移",
+          "zpdFadingTip": "引導學生由聽取老師肯定，過渡至自己說出「邊招幫我記住呢個字」。"
         },
         {
           "id": "post-oral-review",
@@ -1450,7 +1580,10 @@
           "teacherAction": "對手部易疲勞或書寫焦慮學生，翌週小測可輔以簡短口頭重溫確認已掌握詞義與讀音。",
           "parentGuide": "用「你讀我寫」或閃卡抽抽樂複習錯字，讓修正過程變得輕鬆。",
           "complianceType": "standard",
-          "complianceNote": "屬多元化溫習跟進。"
+          "complianceNote": "屬多元化溫習跟進。",
+          "zpdLevel": 3,
+          "zpdLevelLabel": "L3 局部線索",
+          "zpdFadingTip": "口頭重溫穩定後，請學生自行挑選 2 個最難字試寫一次作獨立驗證。"
         }
       ]
     }

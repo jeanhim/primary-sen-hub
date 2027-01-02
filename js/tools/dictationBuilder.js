@@ -20,7 +20,15 @@ export function renderDictationBuilder(container, ctx) {
   let activePresetId = '';
   let customTeacherNote = '';
   let customParentNote = '';
+  let customFadingGoal = '';
   const selectedIds = new Set(['pre-advance-list', 'pre-chi-radical', 'dur-slow-read', 'dur-wide-grid', 'post-no-copy-drill', 'post-highlight-correct']);
+
+  const FADING_SUGGESTIONS = [
+    '連續 2 次達標後，由供詞填充改為首字／部首提示',
+    '熟習 Phonics 音節後，逐步撤走色彩拆音標記',
+    '核心字詞穩定後，每次增加 2 個進階詞彙',
+    '維持標準調適（大格／加時）保障公平，不急於撤除'
+  ];
 
   const STAGE_META = [
     { key: 'preDictation', title: '一、默前溫習鷹架' },
@@ -48,6 +56,11 @@ export function renderDictationBuilder(container, ctx) {
     defaults.forEach((id) => selectedIds.add(id));
     render();
     announce(`已套用「${preset.labelZh}」預設調適方案`);
+  }
+
+  function renderZpdBadge(o) {
+    if (!o || !o.zpdLevel) return '';
+    return `<span class="zpd-level-badge zpd-lvl-${escapeAttr(o.zpdLevel)}">${escapeHtml(o.zpdLevelLabel || `L${o.zpdLevel}`)}</span>`;
   }
 
   function renderComplianceBanner(picked) {
@@ -88,6 +101,8 @@ export function renderDictationBuilder(container, ctx) {
     const sheet = container.querySelector('#dictation-preview-sheet');
     if (!sheet) return;
     const picked = getSelectedOptions();
+    const modOpts = picked.filter((o) => o.complianceType === 'modification');
+    const highestLevel = picked.reduce((acc, o) => Math.max(acc, o.zpdLevel || 0), 0);
     const subjectLabel = subjects.find((s) => s.id === subjectId)?.labelZh || '默書';
     const displayName = nickname.trim() || '（暱稱／代號）';
 
@@ -102,6 +117,7 @@ export function renderDictationBuilder(container, ctx) {
               <li>
                 <strong>${escapeHtml(o.label)}</strong>
                 ${o.complianceType === 'modification' ? '<span class="badge badge-exempt" style="margin-left:0.35rem;font-size:0.74rem;padding:0.1rem 0.45rem;">校內進展性</span>' : '<span class="badge badge-standard" style="margin-left:0.35rem;font-size:0.74rem;padding:0.1rem 0.45rem;">標準</span>'}
+                ${renderZpdBadge(o)}
                 <div>${escapeHtml(o.teacherAction)}</div>
               </li>
             `).join('')}
@@ -123,13 +139,27 @@ export function renderDictationBuilder(container, ctx) {
       `;
     }).join('');
 
+    const showZpdSection = modOpts.length > 0 || customFadingGoal.trim().length > 0;
+    const zpdSectionHtml = showZpdSection ? `
+      <div class="dict-sheet-section">
+        <h4>三、ZPD 逐步撤架與升階銜接指引</h4>
+        ${highestLevel > 0 ? `<p style="margin:0 0 0.4rem;font-size:0.88rem;"><strong>目前最高支援層級：</strong>L${highestLevel}${modOpts.length > 0 ? '（含校內進展性高支援鷹架，建議隨能力提升逐步撤架至標準調適）' : '（屬標準／自主層級調適）'}</p>` : ''}
+        ${modOpts.length > 0 ? `
+          <ul style="margin:0 0 0.45rem;padding-left:1.2rem;font-size:0.88rem;">
+            ${modOpts.map((m) => `<li><strong>${escapeHtml(m.label)}</strong>：${escapeHtml(m.zpdFadingTip || '')}</li>`).join('')}
+          </ul>
+        ` : ''}
+        ${customFadingGoal.trim() ? `<p class="dict-custom-note"><strong>本階段撤架與銜接計劃：</strong>${escapeHtml(customFadingGoal.trim())}</p>` : ''}
+      </div>
+    ` : '';
+
     sheet.innerHTML = `
       <div class="dict-sheet-head">
         <div>
           <h3 style="margin:0;color:#15803D;">家校${escapeHtml(subjectLabel)}調適配合單（A4）</h3>
           <p style="margin:0.2rem 0 0;font-size:0.88rem;color:#475569;">學生代號：<strong>${escapeHtml(displayName)}</strong>　｜　年級：<strong>${escapeHtml(gradeBand)}</strong></p>
         </div>
-        ${picked.some((o) => o.complianceType === 'modification')
+        ${modOpts.length > 0
           ? `<span class="badge badge-exempt">${getIconSvg('alert')}含校內進展性調適</span>`
           : picked.length > 0
             ? `<span class="badge badge-standard">${getIconSvg('check-circle')}標準評估調適</span>`
@@ -151,6 +181,8 @@ export function renderDictationBuilder(container, ctx) {
         ${customParentNote.trim() ? `<p class="dict-custom-note"><strong>給家長的話：</strong>${escapeHtml(customParentNote.trim())}</p>` : ''}
       </div>
 
+      ${zpdSectionHtml}
+
       <div class="signoff-grid" style="margin-top:0.9rem;">
         <div class="signoff-field">科任教師／日期：________________</div>
         <div class="signoff-field">家長閱悉／簽署：________________</div>
@@ -166,6 +198,13 @@ export function renderDictationBuilder(container, ctx) {
   function render() {
     container.innerHTML = `
       ${renderZeroPiiBanner('dict-clear-all')}
+      <div class="zpd-dict-banner no-print mb-2">
+        <div style="flex:1 1 260px;min-width:0;">
+          <strong>${getIconSvg('mountain')} 已連結 ZPD 5 級提示撤架理念</strong>
+          <p class="form-hint" style="margin:0.15rem 0 0;">高支援的 <code>L5/L4</code> 校內進展性調適，應隨學生達標逐步撤架至 <code>L3/L2</code> 標準調適與 <code>L1</code> 自主策略。</p>
+        </div>
+        <a href="#teacher/zpd" class="btn btn-outline btn-sm">${getIconSvg('mountain')}查看 ZPD 5 級提示撤架階梯 →</a>
+      </div>
       ${renderPreviewJumpBar('dictation-preview-sheet')}
 
       <div class="builder-layout">
@@ -227,6 +266,7 @@ export function renderDictationBuilder(container, ctx) {
                           <span class="badge ${isMod ? 'badge-exempt' : 'badge-standard'}" style="font-size:0.75rem;padding:0.1rem 0.5rem;">
                             ${isMod ? '校內進展性調適' : '標準調適'}
                           </span>
+                          ${renderZpdBadge(o)}
                         </span>
                         <span class="form-hint" style="display:block;margin-top:0.15rem;">${escapeHtml(o.teacherAction)}</span>
                       </span>
@@ -244,6 +284,13 @@ export function renderDictationBuilder(container, ctx) {
           <div class="form-field">
             <label for="dict-note-p">給家長的配合備註（選填）</label>
             <textarea id="dict-note-p" class="textarea" style="min-height:68px;" placeholder="例如：如溫習超過 20 分鐘出現疲勞，可隨時停下並於手冊留言">${escapeHtml(customParentNote)}</textarea>
+          </div>
+          <div class="form-field">
+            <label for="dict-zpd-fading">ZPD 逐步撤架與銜接計劃（選填，特別適用於校內進展性調適）</label>
+            <textarea id="dict-zpd-fading" class="textarea" style="min-height:68px;" placeholder="例如：連續 2 次達標後，由供詞填充撤減為首字提示…">${escapeHtml(customFadingGoal)}</textarea>
+            <div class="chip-row mt-1">
+              ${FADING_SUGGESTIONS.map((tip) => `<button type="button" class="chip chip-sm" data-fading-append="${escapeAttr(tip)}">+ ${escapeHtml(tip)}</button>`).join('')}
+            </div>
           </div>
         </section>
 
@@ -293,6 +340,17 @@ export function renderDictationBuilder(container, ctx) {
       });
     });
 
+    container.querySelectorAll('[data-fading-append]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.fadingAppend;
+        const cur = customFadingGoal.trim();
+        customFadingGoal = cur ? (cur.includes(val) ? cur : `${cur}；${val}`) : val;
+        const ta = container.querySelector('#dict-zpd-fading');
+        if (ta) ta.value = customFadingGoal;
+        updatePreview();
+      });
+    });
+
     const gradeEl = container.querySelector('#dict-grade');
     if (gradeEl) gradeEl.addEventListener('change', () => { gradeBand = gradeEl.value; updatePreview(); });
     const nickEl = container.querySelector('#dict-nickname');
@@ -301,6 +359,8 @@ export function renderDictationBuilder(container, ctx) {
     if (noteTEl) noteTEl.addEventListener('input', () => { customTeacherNote = noteTEl.value; updatePreview(); });
     const notePEl = container.querySelector('#dict-note-p');
     if (notePEl) notePEl.addEventListener('input', () => { customParentNote = notePEl.value; updatePreview(); });
+    const fadeEl = container.querySelector('#dict-zpd-fading');
+    if (fadeEl) fadeEl.addEventListener('input', () => { customFadingGoal = fadeEl.value; updatePreview(); });
 
     const clearBtn = container.querySelector('#dict-clear-all');
     if (clearBtn) {
@@ -310,6 +370,7 @@ export function renderDictationBuilder(container, ctx) {
         nickname = '';
         customTeacherNote = '';
         customParentNote = '';
+        customFadingGoal = '';
         render();
         announce('已清空默書調適方案的所有輸入');
       });

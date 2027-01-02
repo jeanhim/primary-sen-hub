@@ -22,14 +22,26 @@ export function renderSubjectDifferentiation(container, ctx) {
     { id: 'K', shortZh: '動覺 K', icon: 'zap' }
   ];
 
+  const ZPD_STAGE_META = [
+    { id: 'i_do', shortZh: 'I Do 示範', icon: 'teacher' },
+    { id: 'we_do', shortZh: 'We Do 共作', icon: 'heart-handshake' },
+    { id: 'you_do_together', shortZh: 'Together 協作', icon: 'users' },
+    { id: 'you_do_alone', shortZh: 'Alone 撤架', icon: 'sparkles' }
+  ];
+
   let activeSubject = subjects[0]?.id || 'chinese';
   let activeGrade = 'all';
   let activeVark = 'all';
+  let activeZpd = 'all';
   let activeDifficulty = 'all';
   let activeSen = 'all';
   let keyword = '';
   let lessonTopic = '';
   const selectedIds = new Set();
+
+  function getZpdMeta(id) {
+    return ZPD_STAGE_META.find((m) => m.id === id) || null;
+  }
 
   function getFiltered() {
     const q = keyword.trim().toLowerCase();
@@ -37,10 +49,11 @@ export function renderSubjectDifferentiation(container, ctx) {
       if (st.subjectId !== activeSubject) return false;
       if (activeGrade !== 'all' && !(st.grades || []).includes(activeGrade)) return false;
       if (activeVark !== 'all' && !(st.varkChannels || []).includes(activeVark)) return false;
+      if (activeZpd !== 'all' && st.zpdStage !== activeZpd) return false;
       if (activeDifficulty !== 'all' && !(st.difficultyIds || []).includes(activeDifficulty)) return false;
       if (activeSen !== 'all' && !(st.senCategoryIds || []).includes(activeSen)) return false;
       if (q) {
-        const hay = `${st.title} ${st.action} ${st.exampleTip || ''}`.toLowerCase();
+        const hay = `${st.title} ${st.action} ${st.exampleTip || ''} ${st.fadingCue || ''}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -50,11 +63,14 @@ export function renderSubjectDifferentiation(container, ctx) {
   function buildPlainTextSheet() {
     const picked = strategies.filter((s) => selectedIds.has(s.id));
     if (picked.length === 0) return '';
+    const zpdCounts = { i_do: 0, we_do: 0, you_do_together: 0, you_do_alone: 0 };
+    picked.forEach((p) => { if (zpdCounts[p.zpdStage] !== undefined) zpdCounts[p.zpdStage] += 1; });
     const lines = [
       '【本課堂分層調適備課單｜Primary SEN Support Hub】',
       `課題／單元：${lessonTopic.trim() || '（未填寫）'}`,
       `年級範圍：${activeGrade === 'all' ? 'P1–P6' : activeGrade}`,
       `已選策略數量：${picked.length} 項`,
+      `ZPD 階段覆蓋：I Do:${zpdCounts.i_do} / We Do:${zpdCounts.we_do} / Together:${zpdCounts.you_do_together} / Alone:${zpdCounts.you_do_alone}`,
       ''
     ];
     for (const stage of stages) {
@@ -64,9 +80,12 @@ export function renderSubjectDifferentiation(container, ctx) {
       group.forEach((p, idx) => {
         const sub = data.subjectById.get(p.subjectId);
         const varkTag = Array.isArray(p.varkChannels) && p.varkChannels.length > 0 ? ` [${p.varkChannels.join('+')}]` : '';
-        lines.push(`${idx + 1}. [${sub ? sub.nameZh : p.subjectId}]${varkTag} ${p.title}`);
+        const zm = getZpdMeta(p.zpdStage);
+        const zpdTag = zm ? ` [${zm.shortZh}]` : '';
+        lines.push(`${idx + 1}. [${sub ? sub.nameZh : p.subjectId}]${varkTag}${zpdTag} ${p.title}`);
         lines.push(`   - 做法：${p.action}`);
         if (p.exampleTip) lines.push(`   - 貼士：${p.exampleTip}`);
+        if (p.fadingCue) lines.push(`   - 撤架訊號：${p.fadingCue}`);
       });
       lines.push('');
     }
@@ -76,16 +95,24 @@ export function renderSubjectDifferentiation(container, ctx) {
 
   function renderPrepSheet() {
     const picked = strategies.filter((s) => selectedIds.has(s.id));
+    const zpdLinkHref = `#teacher/zpd${activeSen !== 'all' ? `?sen=${encodeURIComponent(activeSen)}` : ''}`;
     if (picked.length === 0) {
       return `
         <div class="card-subtle" id="lesson-prep-sheet">
           <div class="flex-wrap-gap" style="justify-content:space-between;">
             <strong style="color:var(--text-main);">${getIconSvg('clipboard')} 本課堂備課調適單（已選 0 項）</strong>
-            <span class="form-hint">勾選下方任意策略，即可匯出純文字貼入教案或列印 A4</span>
+            <div class="flex-wrap-gap no-print">
+              <span class="form-hint">勾選下方任意策略，即可匯出純文字貼入教案或列印 A4</span>
+              <a href="${escapeAttr(zpdLinkHref)}" class="btn btn-outline btn-sm">${getIconSvg('mountain')}前往 ZPD 鷹架與撤架指南 →</a>
+            </div>
           </div>
         </div>
       `;
     }
+
+    const zpdCounts = { i_do: 0, we_do: 0, you_do_together: 0, you_do_alone: 0 };
+    picked.forEach((p) => { if (zpdCounts[p.zpdStage] !== undefined) zpdCounts[p.zpdStage] += 1; });
+    const missingFading = zpdCounts.you_do_alone === 0;
 
     const groupedHtml = stages.map((stage) => {
       const group = picked.filter((p) => p.stage === stage.id);
@@ -96,11 +123,14 @@ export function renderSubjectDifferentiation(container, ctx) {
           <ul>
             ${group.map((p) => {
               const sub = data.subjectById.get(p.subjectId);
+              const zm = getZpdMeta(p.zpdStage);
               return `
                 <li>
                   <span class="badge badge-neutral" style="margin-right:0.35rem;">${escapeHtml(sub ? sub.nameZh : '')}</span>
+                  ${zm ? `<span class="zpd-stage-pill zpd-stage-pill-sm zpd-stage-${escapeAttr(zm.id)}" style="margin-right:0.35rem;vertical-align:middle;">${getIconSvg(zm.icon)}<span>${escapeHtml(zm.shortZh)}</span></span>` : ''}
                   <strong>${escapeHtml(p.title)}</strong>：${escapeHtml(p.action)}
                   ${p.exampleTip ? `<div class="form-hint" style="margin-top:0.15rem;">${escapeHtml(p.exampleTip)}</div>` : ''}
+                  ${p.fadingCue ? `<div class="form-hint" style="margin-top:0.1rem;color:var(--badge-cond-text);"><strong>撤架訊號：</strong>${escapeHtml(p.fadingCue)}</div>` : ''}
                 </li>
               `;
             }).join('')}
@@ -117,10 +147,23 @@ export function renderSubjectDifferentiation(container, ctx) {
             <p class="form-hint" style="margin:0.15rem 0 0;">僅於本機瀏覽器暫存，關閉分頁即清除，請勿填入學生全名。</p>
           </div>
           <div class="flex-wrap-gap no-print">
+            <a href="${escapeAttr(zpdLinkHref)}" class="btn btn-outline btn-sm">${getIconSvg('mountain')}前往 ZPD 鷹架與撤架指南 →</a>
             <button type="button" id="prep-copy-btn" class="btn btn-secondary btn-sm">${getIconSvg('copy')}一鍵複製純文字</button>
             <button type="button" id="prep-print-btn" class="btn btn-primary btn-sm">${getIconSvg('printer')}列印 A4 備課單</button>
             <button type="button" id="prep-clear-btn" class="btn btn-outline btn-sm">${getIconSvg('trash')}清空勾選</button>
           </div>
+        </div>
+
+        <div class="vark-cov-bar mb-1">
+          <div class="vark-cov-pills" aria-label="ZPD 四階段覆蓋燈號">
+            ${ZPD_STAGE_META.map((zm) => {
+              const cnt = zpdCounts[zm.id] || 0;
+              return `<span class="zpd-cov-pill zpd-stage-${escapeAttr(zm.id)} ${cnt > 0 ? 'is-covered' : ''}">${escapeHtml(zm.shortZh)} ${cnt > 0 ? `✓ (${cnt})` : '○'}</span>`;
+            }).join('')}
+          </div>
+          <span class="vark-cov-status ${missingFading ? 'is-warning' : ''}">
+            ${missingFading ? '提醒：尚未選取「Alone 撤架」階段策略，建議規劃退場條件避免提示依賴' : '已包含逐步撤架設計（Alone 階段）'}
+          </span>
         </div>
 
         <div class="form-field mt-1 no-print" style="max-width:460px;">
@@ -186,6 +229,17 @@ export function renderSubjectDifferentiation(container, ctx) {
               `).join('')}
             </div>
           </div>
+          <div class="filter-track-header mt-1">
+            <span class="filter-track-label">ZPD 鷹架階段</span>
+            <div class="chip-row" role="group" aria-label="ZPD 鷹架階段">
+              <button type="button" class="chip chip-sm" data-sub-zpd="all" aria-pressed="${activeZpd === 'all'}">全部階段</button>
+              ${ZPD_STAGE_META.map((zm) => `
+                <button type="button" class="chip chip-sm" data-sub-zpd="${escapeAttr(zm.id)}" aria-pressed="${activeZpd === zm.id}">
+                  ${getIconSvg(zm.icon)}<span>${escapeHtml(zm.shortZh)}</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
         </div>
 
         <div class="filter-track">
@@ -221,7 +275,7 @@ export function renderSubjectDifferentiation(container, ctx) {
 
       <div class="results-meta">
         <span>${escapeHtml(currentSubject ? currentSubject.nameZh : '')}共找到 <strong>${filtered.length}</strong> 項分層調適策略（可跨科目同時勾選加入上方備課單）</span>
-        ${(activeGrade !== 'all' || activeVark !== 'all' || activeDifficulty !== 'all' || activeSen !== 'all' || keyword) ? `
+        ${(activeGrade !== 'all' || activeVark !== 'all' || activeZpd !== 'all' || activeDifficulty !== 'all' || activeSen !== 'all' || keyword) ? `
           <button type="button" id="sd-reset-filters" class="btn btn-outline btn-sm">${getIconSvg('refresh')}重設篩選</button>
         ` : ''}
       </div>
@@ -246,6 +300,8 @@ export function renderSubjectDifferentiation(container, ctx) {
                   if (!meta) return '';
                   return `<span class="vark-pill vark-pill-sm vark-pill-${code.toLowerCase()}" title="${escapeAttr(meta.shortZh)}">${getIconSvg(meta.icon)}<span>${escapeHtml(code)}</span></span>`;
                 }).join('');
+                const zm = getZpdMeta(st.zpdStage);
+                const zpdPill = zm ? `<span class="zpd-stage-pill zpd-stage-pill-sm zpd-stage-${escapeAttr(zm.id)}">${getIconSvg(zm.icon)}<span>${escapeHtml(zm.shortZh)}</span></span>` : '';
                 return `
                   <article class="diff-card ${checked ? 'is-selected' : ''}">
                     <label class="diff-card-check" for="st-${escapeAttr(st.id)}">
@@ -253,12 +309,14 @@ export function renderSubjectDifferentiation(container, ctx) {
                       <span class="diff-card-title">${escapeHtml(st.title)}</span>
                     </label>
                     <div class="cat-badges mb-1">
+                      ${zpdPill}
                       ${varkPills}
                       ${(st.grades || []).map((g) => `<span class="badge badge-neutral">${escapeHtml(g)}</span>`).join('')}
                       ${senLabels.map((lbl) => `<span class="badge badge-tier">${escapeHtml(lbl)}</span>`).join('')}
                     </div>
                     <p style="margin:0 0 0.45rem;font-size:0.92rem;">${escapeHtml(st.action)}</p>
                     ${st.exampleTip ? `<div class="diff-tip"><strong>實戰貼士：</strong>${escapeHtml(st.exampleTip)}</div>` : ''}
+                    ${st.fadingCue ? `<div class="zpd-fading-cue mt-1"><strong>撤架訊號：</strong>${escapeHtml(st.fadingCue)}</div>` : ''}
                   </article>
                 `;
               }).join('') : `<div class="empty-state" style="padding:1.25rem;"><p style="margin:0;font-size:0.9rem;">此階段暫無符合篩選條件的策略。</p></div>`}
@@ -328,6 +386,12 @@ export function renderSubjectDifferentiation(container, ctx) {
         render();
       });
     });
+    container.querySelectorAll('[data-sub-zpd]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeZpd = btn.dataset.subZpd;
+        render();
+      });
+    });
     const diffSel = container.querySelector('#sd-difficulty');
     if (diffSel) diffSel.addEventListener('change', () => { activeDifficulty = diffSel.value; render(); });
     const senSel = container.querySelector('#sd-sen');
@@ -350,6 +414,7 @@ export function renderSubjectDifferentiation(container, ctx) {
       resetBtn.addEventListener('click', () => {
         activeGrade = 'all';
         activeVark = 'all';
+        activeZpd = 'all';
         activeDifficulty = 'all';
         activeSen = 'all';
         keyword = '';
